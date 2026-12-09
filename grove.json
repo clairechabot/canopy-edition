@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:53:35.199847+01:00",
+ "generated_at": "2026-12-09T17:28:18.593799+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,625 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Dana Margolin – “Hail On The Motorway”",
+   "note": "Rain-streaked windshields and a long, lonely stretch of road, held together by a melody that hums like tires on wet asphalt.",
+   "url": "https://www.youtube.com/embed/cNVO78wa6rg",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Dana-Margolin.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Modern Baseball Announce Holy Ghost (10 Year Anniversary Edition) With Unreleased Tracks",
+   "note": "A decade-old record reopened like a dusty photo album, its unreleased tracks glowing with the bittersweet ache of late-night basement nostalgia.",
+   "url": "https://www.youtube.com/embed/IDlAKFCDdSo",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-09T102747.923.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "cozy",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "GIFT – “The Fly”",
+   "note": "Restless, buzzing guitars that dart around the room like a fly you can't quite swat, leaving you jittery and wide awake.",
+   "url": "https://www.youtube.com/embed/-1m5mENEFz0",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GIFT.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "In The Deep End With Isobel Campbell",
+   "note": "A warm, rambling conversation over a pint in a Glasgow pub, where memories of the city drift in like rain against old brick windows.",
+   "url": "https://www.youtube.com/embed/15qZB91T5aM",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/77480005-1.JPG",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "THROUGH THE LENS: ND Photographers’ Favorite Roots Music Concerts of 2026",
+   "note": "A scrapbook of sweaty, unforgettable nights in dim clubs and open-air venues, glowing with the gratitude of people who still chase the music.",
+   "url": "https://nodepression.org/through-the-lens-nd-photographers-favorite-roots-music-concerts-of-2026/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/11/CharleyCrockett_-NormanVIPettyPerformingArts_LizaOrozco_1.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Energize",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "BEST OF BLUES: November 2026",
+   "note": "A smoky, late-night bar crawl through blues's wilder corners, where outlaw swagger and soulful grit trade places all month long.",
+   "url": "https://nodepression.org/best-of-blues-november-2026/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/11/Eddie-9-V.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Hurray for the Riff Raff Plots 2027 Tour",
+   "note": "A road-trip itinerary that promises intimate, sweat-soaked nights and the thrill of catching a restless folk-rock band before the crowds arrive.",
+   "url": "https://pitchfork.com/story/hurray-for-the-riff-raff-plots-2027-tour/",
+   "image": "https://media.pitchfork.com/photos/6b196ade47353910a379325a/master/pass/hurray-riff-raff-tour.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+   "note": "A cozy peek into a famous listener's private playlist, glowing with late-night headphone warmth and a hopeful, expansive sense of discovery.",
+   "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+   "image": "https://media.pitchfork.com/photos/6b193e895a20114930159b02/master/pass/obama-2026-playlist.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut Thanks to GTA VI",
+   "note": "A neon-soaked, sun-drenched summer fantasy where a shimmering pop anthem spills out of a video game's open-world glow.",
+   "url": "https://pitchfork.com/story/carly-rae-jepsens-run-away-with-me-makes-hot-100-debut-thanks-to-gta-vi/",
+   "image": "https://media.pitchfork.com/photos/6b0c9785a4cbb93337a2aa45/master/pass/GettyImages-2304051122.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Makaya McCraven :: Four EPs",
+   "note": "Smoky, loose-limbed jazz captured live in a crowded room, where grooves swell and fracture like a tide you can feel in your chest.",
+   "url": "https://aquariumdrunkard.com/2026/12/09/makaya-mccraven-four-eps/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/4.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Jim O’Rourke & Haruomi Hosono :: Close To You",
+   "note": "A playful, sun-faded daydream of Bacharach standards bent into eccentric, dreamlike shapes, like a lazy afternoon spent in a strange, delightful garden.",
+   "url": "https://aquariumdrunkard.com/2026/12/07/jim-orourke-haruomi-hosono-close-to-you/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/jim.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Aquarium Drunkard Book Club :: Chapter 39",
+   "note": "A quiet, rain-soaked afternoon curled up in an armchair with a stack of dog-eared books and a fresh pot of coffee.",
+   "url": "https://aquariumdrunkard.com/2026/12/04/aquarium-drunkard-book-club-chapter-39/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/BookClub-39.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Entire History of COPENHAGEN",
+   "note": "This 50-minute walkthrough traces Copenhagen from its early harbour settlement to the modern city, organized around the wars, fires, and royal ambitions that reshaped it. The creator pairs historical sources and restored archive footage with AI-assisted reconstructions, so you get a visual sense of how the streets looked at specific points in time. It's a good pick if you want a full-arc city history rather than a single episode.",
+   "url": "https://www.youtube.com/watch?v=k0RdyFyQbAI",
+   "image": "https://img.youtube.com/vi/k0RdyFyQbAI/mqdefault.jpg",
+   "source": "Matt Reconstructs History",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "the ancient mystery of The Phaistos Disk",
+   "note": "At 23 minutes, fig tree works through the Phaistos Disk, the undeciphered clay disk from Bronze Age Crete, and frames the question around how the object could have been made and used. The description cites scholarship on Bronze Age administration at Pylos, which signals the argument is grounded in how Aegean bureaucracies actually worked. It's a focused, mystery-driven watch for anyone who has wondered why this artifact has resisted decipherment for over a century.",
+   "url": "https://www.youtube.com/watch?v=BfA9Zz8vl5U",
+   "image": "https://img.youtube.com/vi/BfA9Zz8vl5U/mqdefault.jpg",
+   "source": "fig tree",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Obelisk & the Monsters We Can't Remember",
+   "note": "Wendigoon's 99-minute video is a long, essayistic look at the monsters we half-remember from childhood and why they stick, and it's presented as a follow-up to the Obelisk series, so the description recommends watching that first. The runtime rewards patience, and the payoff is in the storytelling rather than quick hits. Expect a deep dive that treats folklore and internet-era monster lore with real curiosity.",
+   "url": "https://www.youtube.com/watch?v=9u5MviEEhRU",
+   "image": "https://img.youtube.com/vi/9u5MviEEhRU/mqdefault.jpg",
+   "source": "Wendigoon",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Stealth is so much weirder than I thought...",
+   "note": "Veritasium asks whether 20 tonnes of flying metal can actually be hidden from radar, and uses that question to unpack how stealth aircraft work and why the physics is stranger than most people assume. The 37-minute runtime gives room for the underlying radar principles rather than just surface-level claims about invisibility. It's a strong pick for anyone who likes learning how a technology truly functions, not just what it's called.",
+   "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+   "image": "https://img.youtube.com/vi/A_5xGnBny0k/mqdefault.jpg",
+   "source": "Veritasium",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Mr. Amodei, tear down this wall",
+   "note": "Dwarkesh Patel and his guest examine the growing gap between the most capable internal AI models and what the public gets to use, and argue that this gap will widen by default. The chapter list points to concrete claims, including that the real world is the only alignment evaluation available and that AI labs should be treated more like utilities. It's a concise 25-minute argument with a companion essay if you want to follow the reasoning on paper.",
+   "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+   "image": "https://img.youtube.com/vi/f-D4266zN_U/mqdefault.jpg",
+   "source": "Dwarkesh Patel",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Enchiridion by Epictetus | The Stoic Handbook | Full Audiobook",
+   "note": "This is a complete, unabridged audiobook of Epictetus's Enchiridion, the short Stoic handbook built on the distinction between what is in our power and what is not. Opinions, desires, and aims belong to us, while health, wealth, and reputation do not, and that split is the practical core you can apply to daily frustrations. At about 47 minutes, it's an easy way to hear the whole text in one sitting.",
+   "url": "https://www.youtube.com/watch?v=ux7PUzpyFRM",
+   "image": "https://img.youtube.com/vi/ux7PUzpyFRM/mqdefault.jpg",
+   "source": "Classic Masterworks",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him",
+   "note": "Jelly Roll's $500,000 gift to St. Jude honors a young patient's memory by funding the research that gives other children a better chance at survival. It's a reminder that one person's story can ripple outward into help for many families who will never know its origin.",
+   "url": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/workspaceartifactsimagine_images4c35cfb2-e8d1-4524-b122-6100eec0-2-1.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Zach Galifianakis bursts into tears when a nonverbal fan asks if he’s ever felt misunderstood because of his role in ‘The Hangover’",
+   "note": "A moment of unguarded kindness, where a fan's thoughtful question gives a famous comedian space to be vulnerable and be seen. It shows how a simple, sincere conversation can build connection even across the gap between celebrity and audience.",
+   "url": "https://www.upworthy.com/zach-galifianakis-bursts-into-tears-when-a-nonverbal-fan-asks-if-hes-ever-felt-misunderstood-because-of-his-role-in-the-hangover/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/zach-galifianakis-the-hangover-.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "What We’re Reading: Can We End Factory Farming?",
+   "note": "Serious conversations about whether factory farming can be ended are gaining ground, pointing toward a food system that treats animals and the land with more care. Seeing the question taken seriously is a hopeful sign that change in how we produce food is genuinely being imagined.",
+   "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/shutterstock_2048336225-scaled.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "World’s largest wildlife crossing opens over LA freeway",
+   "note": "The world's largest wildlife crossing gives animals a safe route over a busy six-lane highway, reconnecting habitat that roads had cut apart. It's a practical, lasting fix that shows how thoughtful design can help wildlife and people share the same landscape.",
+   "url": "https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/Annenberg-Wildlife-Crossing-2000x1500-1.webp",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+   "note": "Two brick sanctuaries stand in the middle of Quy Nhon's modern blocks, their curved pyramidal roofs borrowing the Angkor style from across the border. It is a quiet reminder that a civilization can outlast its own skyline.",
+   "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+   "image": "https://img.atlasobscura.com/yqP6YyRJtdbVJ7iVgP5YcwNJ3mLh7v4JG1Ypaf4_yHA/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84ZGM3/ZDg5YS1iMzYzLTQz/NjYtYWU3MC04ZWMz/NzMzMTBjMzViMzI3/YjkxMTJkMmZmZTk3/ZjVfMTAwMDAxMTEx/OC5wbmc.png",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Madaq boat window in Leiden, Netherlands",
+   "note": "A chocolatier on a Leiden canal has quietly built its business around passing boats, serving sweets to sailors who never need to leave the water. Some shops wait for customers to find them; this one simply sits where the traffic already is.",
+   "url": "https://www.atlasobscura.com/places/madaq-boat-window",
+   "image": "https://img.atlasobscura.com/xwBKCu10yMgE4JLxz8QkUP3wSG0IfYq926dqpq-kfwg/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81ZjYy/NmI2My1mNWQ0LTQ2/NmItOTc1Ny03YzE5/ZDY2NjUxYzkzODc2/NTIxMjIxMDAxN2E0/MWNfMTAwMDI0MDE3/OC5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Zhuhai Fisher Girl in Zhuhai, China",
+   "note": "Zhuhai's beloved Fisher Girl was commissioned as a piece of political promotion, yet the town has embraced her so fully that the origins barely matter now. Whatever she was meant to signal, she has become a local keepsake.",
+   "url": "https://www.atlasobscura.com/places/zhuhai-fisher-girl-2",
+   "image": "https://img.atlasobscura.com/e7WKW29VDlp27aWT9XknCLEs9iLsrOOyG32y61nzEpc/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85YTYz/NGMwNC04ZTRkLTQ5/NDAtOTQwZi05MDNk/MzI3MGEzMjkxYzA3/MTZmOGQ3OTUxYmY1/YmRfWmh1aGFpX0Zp/c2hlcl9HaXJsX3N0/YXR1ZV9kbGx1Lmpw/Zw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "East Buxton Lime Kilns in Buxton, England",
+   "note": "The lime kilns sit cold beside a railway once called Britain's most scenic line, and the stone they burned has long since gone to work elsewhere. There is something faintly haunting about industry that has gone quiet among such lovely hills.",
+   "url": "https://www.atlasobscura.com/places/east-buxton-lime-kilns",
+   "image": "https://img.atlasobscura.com/SGV5J8FcWXGjs5GH5_5MqVAY6mfWz2zE0CyelLuExt8/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81YzRh/MWU3Zi1mNmM1LTQy/ZGUtYWMyMy1iMGRl/OGQyMDViMGU0NDFk/M2Y1NDdkMTE0YTZk/ZTJfMDAwMy5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "'Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction",
+   "note": "A bronze Thinker, rarely seen and never sold, spent nearly a century in a single Swiss family's keeping, a fragment of Rodin's Gates of Hell that waited in an apartment for its moment. Now it may finally find a buyer willing to pay millions to ponder it.",
+   "url": "https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/HWEXck-Fupa2C-Bb9X8emTTj5YI=/fit-in/1600x0/filters:focal(512x344:513x345)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/04/56/0456bf1e-42d2-4881-970d-1619a5560d7b/gettyimages-2306977727.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+   "note": "Paper wasps tell one another apart by face, using nerve cells tuned to faces much as primates do. It is a startling bit of kinship from an insect with a very small brain and a very large social memory.",
+   "url": "https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/Ky53fMcoVtx5nd8dmntdqJ-tlYE=/fit-in/1600x0/filters:focal(570x326:571x327)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/f3/b2f32c18-77a6-4795-9d7c-aff73a2e9297/1123_wasp1.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook",
+   "note": "A $40,000 lunar rover wheel vanished from NASA's Artemis program and resurfaced for sale on Facebook, a bit of earthbound comedy at the edge of the Moon. The rover project, already stalled by delays, now has a missing piece to explain.",
+   "url": "https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/HrpplxOfanlPjEa4mRhxuEMe5TU=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/40/01/40016f6d-2de2-4a4a-a434-4caaf286804d/smithsonian_feature_images_35.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Using apps to detect skin cancer? Proceed with caution",
+   "note": "Ten AI skin-scanning apps were put to the test, and none could reliably tell a cancerous mole from a harmless one. For a tool that might be checking your skin in your own hands, that is a sobering thing to learn.",
+   "url": "https://www.sciencenews.org/article/apps-skin-cancer-scan-ai-mole-benign",
+   "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120426_MR_AI-skincancer_main.jpg",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+   "note": "Bruno Taut dreamed of reshaping the Alps into architecture, a utopian plan drawn entirely on paper and never meant to be built. Some of the most ambitious cities exist only in ink, waiting for mountains that will never agree.",
+   "url": "https://publicdomainreview.org/collection/alpine-architecture",
+   "image": "https://pdr-assets.b-cdn.net/collections/alpine-architecture/alpine-architecture-thumb-2.jpg",
+   "source": "The Public Domain Review",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Inspire",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Ólafur Brynjúlfsson’s Illustrations of the Icelandic Edda (1760)",
+   "note": "Ólafur Brynjúlfsson's 1760 illustrations bring the gods of the Icelandic Edda into vivid, slightly uncanny focus. Centuries later, these figures still look as if they might step off the page and into the cold northern light.",
+   "url": "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
+   "image": "https://pdr-assets.b-cdn.net/collections/olafur-brynjulfsson-edda/PrE-Nks1867-DRL-097v-thumb.jpg",
+   "source": "The Public Domain Review",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "wonder",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Real History of Hitchcock’s Bodega Bay",
+   "note": "Before Hitchcock made Bodega Bay synonymous with birds turning on the townspeople, it was simply a working coastal town with its own quiet history. A new photo archive lets that ordinary past surface beneath the Hollywood shadow.",
+   "url": "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/the_real_history_of_hitchcocks_bodega_bay_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The 2026 Northern Lights Photographer of the Year Winners Capture a World Aglow",
+   "note": "The ninth annual Northern Lights Photographer of the Year has crowned twenty-five images that capture the sky in full, shimmering bloom. It is hard to look at them without feeling a little small under so much light.",
+   "url": "https://www.thisiscolossal.com/2026/12/2026-northern-lights-photographer-of-the-year-winners/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/northern-lights-1.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "wonder"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Unromantic Nudity: The Offline Pleasures of Life Drawing",
+   "note": "Thursday mornings at a local art association become a quiet case for the pleasures of analog attention, as a writer sketches the unglamorous, unposed reality of the human body. It is a gentle argument for putting the phone down and picking up a charcoal stick.",
+   "url": "https://www.theparisreview.org/blog/2026/12/09/unromantic-nudity-sam-mckinniss/",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/img009-scaled.jpg",
+   "source": "The Paris Review",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "note": "Physics suggests we might be disembodied brains drifting at the universe's end, and this essay asks what it means that we need a theory to rule that out. Settle in for a bracing tour of cosmic absurdity and the surprisingly useful measuring stick it provides.",
+   "url": "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Watch Anne Carson’s stirring Nobel acceptance speech.",
+   "note": "Anne Carson, the poet who has made the Greek classics feel newly strange and alive, delivered her Nobel Prize acceptance speech, and it is now available to watch. Pour a cup of tea and listen to one of the most singular minds in contemporary letters speak in her own voice.",
+   "url": "https://lithub.com/watch-anne-carsons-stirring-nobel-acceptance-speech/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-26.png",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Intellectual Debt After Generative AI",
+   "note": "When a machine can produce the answer, what do we owe the thinking we no longer have to do ourselves? This essay examines the quiet accounts we run up with every outsourced idea, and it is well worth an unhurried half-hour for anyone uneasy about their own mind.",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+   "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+   "source": "Noema",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Everyone Needs a Wife",
+   "note": "The Atlantic's provocative title promises a wry, sharp-edged argument about domestic labor, ambition, and the impossible promise that women, and men too, can have it all. Read it with a raised eyebrow and a willingness to be unsettled by its cheerfully uncomfortable logic.",
+   "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "What Pope Francis’s Diary Reveals",
+   "note": "Pope Francis's private diary reveals a man far more preoccupied with his own smallness than his public role would suggest, and this essay lingers on that tender, unexpected vulnerability. It is an intimate portrait of humility wrestling with power, best savored slowly with a cup of something warm.",
+   "url": "https://www.theatlantic.com/culture/2026/12/pope-francis-diary/689703/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "evening",
+   "edition": "2026-12-09-evening.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
   {
    "section": "music",
    "title": "Should “Weird Al” Be In The Rock & Roll Hall Of Fame?",
