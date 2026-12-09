@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:52:13.812697+01:00",
+ "generated_at": "2026-12-09T03:53:35.199847+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,708 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Should “Weird Al” Be In The Rock & Roll Hall Of Fame?",
+   "note": "A tongue-in-cheek debate that lands with the grin of a parody song sneaking into the museum's front hall.",
+   "url": "https://www.youtube.com/embed/w0boOGLXyGk",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/weird-al.png?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Phish’s Page McConnell Announces New Solo Album Dirty Keys Feat. Iggy Pop On Two Tracks",
+   "note": "Jam-band wanderlust meets a rowdy cameo, like a late-night noodle session that suddenly invites a rock icon to the mic.",
+   "url": "https://www.youtube.com/embed/XPqlL4E_7oI",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Dirty-Keys-Final.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Vevo Shutting Down After 17 Years",
+   "note": "A wistful farewell to the era of music videos, with the glow of an old TV screen going dark for the last time.",
+   "url": "https://stereogum.com/2531671/vevo-shutting-down-after-17-years/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-866982282.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "QUEER COUNTRY: ‘Don’t Fence Me In’ Doc Rounds Up Queer Country Trailblazers",
+   "note": "Warm, defiant, and tender, like rhinestone boots kicked up on a stage where queer artists finally get to stand tall.",
+   "url": "https://www.youtube.com/embed/bfk4EUXV0fw",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Don-t-Fence-Me-In.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Vote for Your Favorite Roots Music Albums of 2026 in ND's Reader Poll",
+   "note": "A year-end ballot box buzzing with the friendly chatter of a roots-music community trading favorite records over the holidays.",
+   "url": "https://nodepression.org/vote-for-your-favorite-roots-music-albums-of-2026-in-nds-reader-poll/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/2026-Reader-Poll-Graphic.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "ALBUM REVIEW: On ‘Heirloom,’ Nathan Evans Fox Balances the Beauty and Brutality of Being",
+   "note": "Weathered and intimate, like a worn porch swing at dusk where heavy truths get passed around gently.",
+   "url": "https://nodepression.org/album-review-on-heirloom-nathan-evans-fox-balances-the-beauty-and-brutality-of-being/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Nathan-Evans-Fox_Heirloom-Cover.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Vevo Is Shutting Down After 17 Years",
+   "note": "A terse, somber notice that feels like the lights dimming on a once-buzzing video channel one March evening.",
+   "url": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
+   "image": "https://media.pitchfork.com/photos/6b185b06d0e648601846171c/master/pass/GettyImages-2252885319.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Beck Lines Up 2027 Tour",
+   "note": "Dusty highway energy that makes you picture a hand out the window and a setlist built for big-sky stretches.",
+   "url": "https://pitchfork.com/story/beck-lines-up-2027-tour/",
+   "image": "https://media.pitchfork.com/photos/6b183167d0e64860184615e3/master/pass/beck-2027-tour.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "NewJeans to Continue as a Duo After Label Fallout",
+   "note": "Bittersweet and defiant, like two friends walking on after a fallout, carrying the group's sparkle down a new road.",
+   "url": "https://pitchfork.com/story/newjeans-to-continue-as-a-duo-after-label-fallout/",
+   "image": "https://media.pitchfork.com/photos/6b182131697129720b548f30/master/pass/newjeans-new-album-duo-2027.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Lola Woch :: Lucid for Warbler",
+   "note": "Hushed and homemade, glowing like a cassette recorded under a blanket fort with the lamp turned low.",
+   "url": "https://aquariumdrunkard.com/2026/12/08/lola-woch-lucid-for-warbler/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/Lucid-for-Warbler-.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Bill Evans :: The Tokyo Concert (January 20, 1973)",
+   "note": "A smoky late-night club set where the trio trades glances and quiet swing like old friends finishing each other's phrases.",
+   "url": "https://aquariumdrunkard.com/2026/12/08/bill-evans-the-tokyo-concert-january-20-1973/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/10/bill_evans_the_tokyo_concert.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Cameron Winter :: Heavy Metal Redux (Harrington Dub)",
+   "note": "Mischievous and hazy, like a dub-soaked echo chamber where familiar songs come back wearing a playful grin.",
+   "url": "https://aquariumdrunkard.com/2026/12/07/cameron-winter-heavy-metal-redux-harrington-dub/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/a0458461604_10.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Salt Pork - The Ration of Soldiers, Sailors, & Pioneers",
+   "note": "Max Miller traces how salt pork became a staple ration for soldiers, sailors, and pioneers, explaining why a heavily salted, long-lasting meat mattered so much before refrigeration. He also cooks it, so you see the process as well as the history. A recipe is linked in the description if you want to try it yourself.",
+   "url": "https://www.youtube.com/watch?v=AgKn_LrZ2Yc",
+   "image": "https://img.youtube.com/vi/AgKn_LrZ2Yc/mqdefault.jpg",
+   "source": "Tasting History with Max Miller",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Battle Of Plataea: The Bloodiest Clash Of The Greco-Persian Wars",
+   "note": "This 80-minute deep dive covers the Battle of Plataea in 479 BCE, the land battle that ended the Persian invasion of mainland Greece. It's a long format built for viewers who want the full campaign, troop movements, and aftermath rather than a summary. Settle in with it when you have time to follow the detail.",
+   "url": "https://www.youtube.com/watch?v=nsOc617WLsg",
+   "image": "https://img.youtube.com/vi/nsOc617WLsg/mqdefault.jpg",
+   "source": "The Ancients",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "THG Podcast: Counterfactuals - The Battle of the Bulge at Elsenborn Ridge",
+   "note": "The History Guy's podcast episode asks what might have happened at Elsenborn Ridge, where outnumbered Allied units held against veteran German divisions during the Battle of the Bulge. The counterfactual framing turns a little-discussed engagement into a question about why the defence succeeded and what could have changed the outcome. It's a good listen if you already know the Bulge's broad outline and want the lesser-known part.",
+   "url": "https://www.youtube.com/watch?v=Vg2uT_xREzw",
+   "image": "https://img.youtube.com/vi/Vg2uT_xREzw/mqdefault.jpg",
+   "source": "The History Guy: History Deserves to Be Remembered",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why Did Elizabeth I Execute Robert Devereux?",
+   "note": "Historic Royal Palaces examines why Elizabeth I turned against Robert Devereux, her last great favourite, after he repeatedly pushed her patience with disobedience and reckless arrogance. The video follows the escalation to his execution at the Tower of London for rebellion. At just over fifty minutes, it offers a clear account of how a royal favour could collapse entirely.",
+   "url": "https://www.youtube.com/watch?v=15L8qyNf8z4",
+   "image": "https://img.youtube.com/vi/15L8qyNf8z4/mqdefault.jpg",
+   "source": "Historic Royal Palaces",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Recreating The Ugliest Hairstyles in History",
+   "note": "Karolina Żebrowska attempts to recreate some of the most extreme hairstyles shown in historical paintings, working from the artworks themselves. The result is a fast, funny watch at just over eleven minutes, made in collaboration with the National Gallery of Art. It's a good pick for anyone curious how these looks were actually constructed.",
+   "url": "https://www.youtube.com/watch?v=VnfR8KQs2Os",
+   "image": "https://img.youtube.com/vi/VnfR8KQs2Os/mqdefault.jpg",
+   "source": "Karolina Żebrowska",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Ghost Tape Number 10",
+   "note": "This short Vsauce installment from the Ghost Tape series runs under three minutes and is built around an unsettling audio mystery. Its brevity makes it an easy watch between other things. Go in without much context, since the appeal is in the puzzle itself.",
+   "url": "https://www.youtube.com/watch?v=sU3DYEJ1br0",
+   "image": "https://img.youtube.com/vi/sU3DYEJ1br0/mqdefault.jpg",
+   "source": "Vsauce",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "25 Terrible Geology Conspiracy Theories - DEBUNKED",
+   "note": "Miniminuteman works through the geology section of Conservapedia's \"Counterpoints to an Old Earth\" list, checking claims such as whether a global flood shaped the rock record and whether plate tectonics is real. Each claim is examined against the evidence, making this a methodical take on science denial. At nearly an hour, it's best for viewers who want thorough, source-based rebuttals.",
+   "url": "https://www.youtube.com/watch?v=-9qUReQcWBE",
+   "image": "https://img.youtube.com/vi/-9qUReQcWBE/mqdefault.jpg",
+   "source": "Miniminuteman",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Decorating our French Chateau For Christmas",
+   "note": "The team at How To Renovate A Chateau shows how they dress their French chateau for Christmas, with a focus on the decorating choices and the room-by-room process. It's a slow, atmospheric watch, which suits anyone who enjoys restoration projects and seasonal interiors. Expect a fair amount of product promotion alongside the decorating.",
+   "url": "https://www.youtube.com/watch?v=bfcYcPyB1wU",
+   "image": "https://img.youtube.com/vi/bfcYcPyB1wU/mqdefault.jpg",
+   "source": "How To Renovate A Chateau",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Should kids still believe in Santa?",
+   "note": "Jessica Kellgren-Fozard and Claudia work through viewer questions on holiday parenting, including when to put the tree up and whether a five-year-old should still believe in Santa. The advice is practical and conversational, so it suits parents who want a few workable answers rather than a lecture. The section on managing big family gatherings is the most broadly useful part.",
+   "url": "https://www.youtube.com/watch?v=8e4SGK9x6ms",
+   "image": "https://img.youtube.com/vi/8e4SGK9x6ms/mqdefault.jpg",
+   "source": "Jessica Kellgren-Fozard",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I wrote a book, and I can finally talk about it.",
+   "note": "Jared Henderson announces his book, The Work of Philosophy: Reclaiming the Life of the Mind, which is available for preorder with it due out February 2, 2027. He walks through what the book is about and where to buy it, with timestamped chapters. The video is mostly a personal update, so it's most relevant if you follow his work.",
+   "url": "https://www.youtube.com/watch?v=Hd4KWd7tgwo",
+   "image": "https://img.youtube.com/vi/Hd4KWd7tgwo/mqdefault.jpg",
+   "source": "Jared Henderson",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+   "note": "A holiday film built around a lasting friendship and plain, shared joy offers a gentle reminder that warmth between people is often the best part of a gathering. It is a simple pleasure to look forward to with family this season.",
+   "url": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/mission-joy-1-1.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "5-year-old found his mom unconscious. The ‘6-7’ meme helped him get paramedics to the door.",
+   "note": "A young boy kept his head in a frightening moment, and a meme he already knew helped him get the attention of paramedics who could save his mother. It shows how quick thinking and everyday knowledge can make a real difference when it matters most.",
+   "url": "https://www.upworthy.com/pn-5-year-old-6-7-meme-paramedics-unconscious-mom/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/young-boy-phone.png?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "What We’re Reading: An Access-Centered Rave",
+   "note": "This reading roundup points toward writing and ideas that make public spaces and nightlife more welcoming to everyone, including people with disabilities. Seeing those conversations gain attention suggests that more people are working to design a world that fits them all.",
+   "url": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/shutterstock_124582687-scaled.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Jennifer Barreto is the first mother to win Miss Universe",
+   "note": "Jennifer Barreto's Miss Universe win, as the first mother to take the crown, broadens who gets to be seen as a standard-bearer for beauty and ambition. It is a quiet but meaningful sign that motherhood and public achievement need not be treated as opposites.",
+   "url": "https://www.optimistdaily.com/2026/12/jennifer-barreto-is-the-first-mother-to-win-miss-universe/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/Jennifer_Barreto_of_Puerto_Rico_won_Miss_Universe_2026_cropped-e1796689122623.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+   "note": "Two oversized Adirondack chairs keep watch over Frenchman Bay from a hilltop, asking nothing of you but a seat and a moment of appreciation. It is hard to imagine a more agreeable way to be photographed beside a national park.",
+   "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+   "image": "https://img.atlasobscura.com/zaTz_3gDBvGMbLuCAZgUiZk4kUqifLZl9EG55JSp04s/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kMzJl/NTIxOC03NDU5LTQz/NDYtOGU1Ni0wYzRk/OWFjY2IzNmQ1ZmNl/ZjhhNzlkMTZhMzRk/NTBfSU1HXzc1OTYu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
+   "note": "A 14th-century temple in the Kingdom of Gampola shelters Hindu and Buddhist iconography side by side, a reminder that faith once shared its walls more generously than we often remember. The architecture is quietly ecumenical.",
+   "url": "https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya",
+   "image": "https://img.atlasobscura.com/Om9T9L4LHeTEQa5riVdXTWzJBE1Vzdb1tKdq_oM3ZK8/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9jZDQ3/MTY5ZS0wM2YzLTRi/NjYtYWZiNS02ZDcz/MGQ1ODAzZmY5ZjZm/MTM0ZmQ3ZjViMmVi/NmVfTGFua2F0aGls/YWthX1ZpaGFyYXlh/XzU5LkpQRw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Museum of the Metropolitan Cathedral of Athens in Athens, Greece",
+   "note": "The dome of Athens' Metropolitan Cathedral is built from marble salvaged from 72 churches that were abandoned or torn down. Somewhere in its curve, a congregation of ghosts has been quietly reassembled.",
+   "url": "https://www.atlasobscura.com/places/museum-of-the-metropolitan-cathedral-of-athens",
+   "image": "https://img.atlasobscura.com/wdQnSfJF3vAsKjIpsAIXmKEwIC0-jyNvdp-eHZ99qGI/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9lMTNl/N2I4ZS1mOWZhLTQw/M2YtYmI4NS02ZTU3/ZWExMWMzM2I4NTk5/Zjg2ODUyNWM3OTI1/MzhfMTQuanBn.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Marsden Grotto and Marsden Rock in South Shields, England",
+   "note": "Jack the Blaster, a homeless lead miner, carved himself a dwelling into the foot of the Marsden Cliffs with explosives. The result is a grotto with a name that sounds like a legend, and a history that is far more human than mythical.",
+   "url": "https://www.atlasobscura.com/places/marsden-rock",
+   "image": "https://img.atlasobscura.com/o2JuIE3yYuFFJtxYY-EFgl4cn5ivLz8dynEqUI3QPeE/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80NDdm/NDJiNS0zZjkzLTQ0/MWUtODhhYy04Mzcz/MDAwZTc2MjhlODM1/N2FkMjc3YWE4ZDdi/NDBfMTI2MDgwNl8x/MTU1NzAzNi5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Rare Tropical Sea Snake Washed Ashore in California—and El Niño Might Bring Even More of the Vibrantly Colored Creatures",
+   "note": "A tropical sea snake, one of only eight ever documented in California, washed up on a northern shore, pulled by unusually warm waters. Its vivid colors are a striking reminder of how far the ocean's moods can carry its creatures.",
+   "url": "https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/OOpvbvk0KU9O5OYlMjRfAGF7Aks=/fit-in/1600x0/filters:focal(719x431:720x432)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a4/e8/a4e8f8e7-8ac4-479c-9d2d-e23328b5432b/hydrophis_platurus_32924548.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+   "note": "Six new windows now glow in Notre-Dame, a bold contemporary answer to a cathedral that survived its fire with its old glass largely intact. The debate over whether to renew or to preserve is, in its own way, the cathedral's oldest tradition.",
+   "url": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/tkrEyR6zS1NPhFHVhD4fiph6oWw=/fit-in/1600x0/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/57/3c/573c2453-01d3-48b4-a547-26e43c889b75/gettyimages-2308127722.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "wonder",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Carrier snails are picky decorators",
+   "note": "Carrier snails, it turns out, are discerning decorators who choose which bits of their surroundings deserve a permanent place on their shells. Their taste in accessories is more deliberate than anyone had guessed.",
+   "url": "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
+   "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_EG_snails_main.jpg",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Semaglutide could help manage obesity in young children",
+   "note": "In a two-year trial, semaglutide, the active ingredient in Ozempic and Wegovy, helped lower BMIs in young children with obesity when paired with lifestyle changes. It is a quietly significant result for families who have long been waiting for better options.",
+   "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+   "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_SW_GLP1-kids_main.jpg",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Looking Back at 30 Years of AIDS Activism Through ‘Day With(out) Art’",
+   "note": "A new book gathers three decades of work from Visual AIDS and Day With(out) Art, where artists turned grief and urgency into a durable public record. Some of the most enduring memorials are made of paint, paper, and defiance.",
+   "url": "https://www.thisiscolossal.com/2026/12/visual-aids-day-without-art-book/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/aids-4.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "Inspire",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "The Trump Show No More",
+   "note": "A quieter Kennedy Center Honors turns out to be a surprisingly useful gauge of how far a president's cultural clout actually reaches. Pour something warm and consider what happens when the spectacle declines to applaud on cue.",
+   "url": "https://www.theatlantic.com/culture/2026/12/trump-kennedy-center-honors/689707/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Dead Poet Society",
+   "note": "Can a society of millions still produce poetry worth reading, or does mass democracy flatten the art into noise? It's a question that rewards a slow afternoon and an open mind.",
+   "url": "https://asteriskmag.com/issues/16/dead-poet-society",
+   "image": "https://asteriskmag.com/media/pages/issues/16/dead-poet-society/a4e5553fa3-1796672223/dead-poet-society-owen-yingling-2-1600x900-crop-sharpen50.png",
+   "source": "Asterisk",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The whole of capitalism",
+   "note": "The economic order that built the modern world, this essay argues, was shaped as much in Asia as in Europe, and today's markets can't be understood without that longer history. It's a generous corrective to the familiar Western origin story, and well worth a patient half-hour.",
+   "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+   "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Physicist “Squeeze” Largest Object Yet Into a Quantum State",
+   "note": "Physicists have coaxed the largest object yet into a quantum state, which is Schrödinger's cat run in reverse: instead of a creature both alive and dead, a big thing is pulled out of the everyday world. It's a delightfully strange read about where classical reality seems to stop.",
+   "url": "https://nautil.us/physicist-squeeze-largest-object-yet-into-a-quantum-state-1287475/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2617676773.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Someone else’s war",
+   "note": "Like many young Nepalis who leave home for work abroad, the writer found that the job they went overseas to do was bound up with Russia's war. It's an intimate, sobering account of how distant conflicts reach into ordinary lives and labor.",
+   "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+   "image": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Announcing Our Winter Issue",
+   "note": "The Paris Review's winter issue opens with a line that makes a fine promise: that the best writing is always a rescue from the brink. Give yourself a quiet evening with its pages and see whether you agree.",
+   "url": "https://www.theparisreview.org/blog/2026/12/08/announcing-our-fall-issue-258/",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/tpr-wide-bookshot-2026-issuecolor-yellow-1000px.png",
+   "source": "The Paris Review",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "skillet pierogi with mushrooms",
+   "note": "These skillet pierogi with mushrooms are a cozy way to bring caramelized onions and earthy vegetables to the table, perfect for cooking your way through the autumn chill.",
+   "url": "https://smittenkitchen.com/2026/10/skillet-pierogi-with-mushrooms/",
+   "image": "https://i0.wp.com/smittenkitchen.com/wp-content/uploads/2026/10/skillet-pierogi-with-mushrooms-9-scaled.jpg?fit=1200%2C800&quality=89&ssl=1",
+   "source": "Smitten Kitchen",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Joanna Gaines’ Vintage-Inspired Finds Are So Cute for Holiday Hosting (Starting at $10)",
+   "note": "Joanna Gaines' vintage-inspired finds prove that a little charm goes a long way for holiday hosting, and they're thoughtful enough to double as gifts.",
+   "url": "https://www.thekitchn.com/magnolia-holiday-kitchen-finds-2026-23858010?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Caroline Schiff’s Black Forest Trifle from ‘Daily Dessert’",
+   "note": "Caroline Schiff's Black Forest trifle from Daily Dessert is a tempting read for anyone who likes their party desserts both showy and comforting.",
+   "url": "https://www.eater.com/cookbooks-eater-at-home/1005835/caroline-schiffs-black-forest-trifle-from-daily-dessert",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/EATER-Daily-Dessert-Caroline-Schiff-04272.jpg?quality=90&strip=all&crop=0%2C10.737186221038%2C100%2C78.525627557924&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Our Editors’ 13 Favorite Cookbooks of 2026",
+   "note": "Saveur's roundup of its favorite cookbooks from 2026 covers a lovely range of cuisines and entertaining ideas, making it a handy shelf-filler for the year ahead.",
+   "url": "https://www.saveur.com/shopping-reviews/best-cookbooks-2026/",
+   "image": "https://www.saveur.com/uploads/2026/12/gift_guide_26_books16.jpg?auto=webp",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-09",
+   "ampm": "morning",
+   "edition": "2026-12-09-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
   {
    "section": "music",
    "title": "NPR Music's 50 best songs of 2026",
