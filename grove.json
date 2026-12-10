@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:41:54.154005+01:00",
+ "generated_at": "2026-12-11T00:13:10.870519+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,583 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Tiny Desk Radio: Damian 'Jr. Gong' Marley, Corinne Bailey Rae, Sting and Shaggy",
+   "note": "A sun-warmed sampler of reggae grooves and soulful storytelling, like a porch-side afternoon where the speakers do all the talking.",
+   "url": "https://www.youtube.com/embed/id28fCyYgIU",
+   "image": "https://media.npr.org/assets/img/2019/07/09/sting-and-shaggy-cpollack_wide-38cfd6a6d8b6e4feae861bd7abf0b7badf387881.jpg?s=1400&c=85&f=webp",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Olivia Dean: Tiny Desk Concert",
+   "note": "A hushed, close-up hour in a small room where one British voice fills every corner, the kind of set that makes the whole office go still.",
+   "url": "https://www.npr.org/2026/12/10/g-s1-155513/olivia-dean-tiny-desk-concert",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1125+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc2%2F58%2F11640cb9459e81ab0455f5ced84d%2F20260924-oliviadean-credit-zayrharodriguez-9.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sampa The Great Covers Gorillaz For Like A Version",
+   "note": "Playful and genre-bending, as if Gorillaz' cartoon gloom got a sunlit, sharp-tongued makeover.",
+   "url": "https://www.youtube.com/embed/ckKWRDOv-hY",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/ckKWRDOv-hY-HD.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "playful",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Faith No More Announce First Reunion Show For Next Week",
+   "note": "Buzzing with the thrill of a long-dormant amp suddenly humming back to life, pure reunion-night electricity.",
+   "url": "https://stereogum.com/2534880/faith-no-more-announce-first-reunion-show-for-next-week/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SnapInsta-Ai_4049281507661866550.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Don McLean Dead At 81",
+   "note": "A quiet hush falls over the room as a songbook's last page turns, heavy with the weight of a generation's lost voice.",
+   "url": "https://www.youtube.com/embed/D5YfuN0AM4k",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Dom-McLean.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Colors Changing Hue: Don McLean and the Enduring Power of 'Vincent'",
+   "note": "Wistful and reverent, like an old record played slow on a rainy evening, with a painter's shimmer hanging in the air.",
+   "url": "https://nodepression.org/colors-changing-hue-don-mclean-and-the-enduring-power-of-vincent/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/don-mclean_ndwinter2019-1.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Calm Down",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+   "note": "A bittersweet farewell that feels like the crackle of a vinyl needle lifting off the last track of a long American summer.",
+   "url": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
+   "image": "https://media.pitchfork.com/photos/6b1b1b04f88b51af71467dc6/master/pass/Don-Mclean.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "goat (jp) Plot 2027 North American Tour",
+   "note": "Restless and hypnotic, promising a sweaty, sprawling road trip of noise carried from Osaka to the sidewalks of North America.",
+   "url": "https://pitchfork.com/story/goat-jp-plot-2027-north-american-tour/",
+   "image": "https://media.pitchfork.com/photos/6b1b15d1be1ad41f0e4e2c47/master/pass/111%20photo%20by%20Yoshikazu%20Inoue.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Lindsey Buckingham Is an Indie Rock Artist Now",
+   "note": "A wry, slightly mischievous shift that suggests a familiar face slipping on a leather jacket and walking into a bright new scene.",
+   "url": "https://www.youtube.com/embed/L1VEgMfagBM",
+   "image": "https://media.pitchfork.com/photos/6b1afc6f0818b893686016ee/master/pass/Lindsey-Buckingham.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Mark Eric :: A Midsummer’s Day Dream",
+   "note": "Golden-hour nostalgia drifting off the sand, a hazy 1960s sunset dripping with sun-bleached harmonies and longing for summers that never quite stay.",
+   "url": "https://aquariumdrunkard.com/2026/12/10/mark-eric-a-midsummers-day-dream/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/Mark-Eric-cover-scaled_4f7b7051_thumbnail_4096-copy.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Romantic",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Naomie Klaus :: Can I Be Your Geisha?",
+   "note": "A languid, late-night haze where a dub groove drifts through neon-lit dreams, tropical and uncanny at once.",
+   "url": "https://aquariumdrunkard.com/2026/12/03/naomie-klaus-can-i-be-your-geisha/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/Naomie-Klaus-.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Calm Down",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Transmissions :: Le Guess Who?",
+   "note": "A cozy, end-of-season wind-down with the hum of late-night radio, a warm nod to wandering the foggy streets of Utrecht.",
+   "url": "https://aquariumdrunkard.com/2026/12/02/transmissions-le-guess-who/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/LeGuessWho-copy.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Unwritten History of Special Relativity",
+   "note": "This two-hour history challenges the standard story that Einstein single-handedly built special relativity, tracing the theory's earlier roots and the other figures who shaped it. It's a long commitment, so it's best for viewers who already know the basics and want the messier backstory. The claim that Einstein contributed little is a strong thesis, so watch for how carefully the evidence is weighed.",
+   "url": "https://www.youtube.com/watch?v=lcef-pVClBQ",
+   "image": "https://img.youtube.com/vi/lcef-pVClBQ/mqdefault.jpg",
+   "source": "Dialect",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Islamic Messiah Who Inspired Dune | The Mahdi Explained",
+   "note": "This video explains who the Mahdi is in Islamic belief and how the figure ties into Frank Herbert's messianic storyline in *Dune*. It goes beyond the novel to show how Mahdist movements have overthrown empires and given rise to new religious communities. Its focus on the Hidden Imam helps viewers understand why this belief still carries real weight for Muslims today.",
+   "url": "https://www.youtube.com/watch?v=r3vPDhA3E2g",
+   "image": "https://img.youtube.com/vi/r3vPDhA3E2g/mqdefault.jpg",
+   "source": "ReligionForBreakfast",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What Is the Deepest Number in Mathematics?",
+   "note": "The video makes a playful question concrete by using continued fractions to show why some irrational numbers are harder to approximate than others. It then links these ideas to the Fibonacci sequence and explains why the golden ratio is often called the 'most irrational' number. The math is developed step by step, so it rewards viewers who want to follow the reasoning, not just hear the conclusion.",
+   "url": "https://www.youtube.com/watch?v=zjqS_KTroMo",
+   "image": "https://img.youtube.com/vi/zjqS_KTroMo/mqdefault.jpg",
+   "source": "Physics Explained",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "BREAKING DOWN Every Use of AI in The Further Mis-Adventures of Cliff Booth",
+   "note": "Rather than arguing in the abstract about AI in film, this essay goes scene by scene to catalog every generative AI use in *The Further Adventures of Cliff Booth*. It also takes on David Fincher's stated reasons for using the technology, which gives the backlash a specific context. At under 13 minutes, it's a tight, evidence-driven piece for anyone who has heard the controversy but not the details.",
+   "url": "https://www.youtube.com/watch?v=84G8lNmJn68",
+   "image": "https://img.youtube.com/vi/84G8lNmJn68/mqdefault.jpg",
+   "source": "Lucas Blue",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+   "note": "A medieval sculpture long lost to a notorious art thief has been returned, a reminder that patient detective work can reunite cultural treasures with the people who cherish them. It is a small but satisfying win for history and for anyone who believes stolen beauty can find its way home.",
+   "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-13th-century-Virgin-pictured-during-its-handover-in-London-at-the-Embassy-of-Spain-Courtesy-Ministry-of-Foreign-Affairs-European-Union.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Woman shares her $37.90 hourly wage working at Costco, and people are rethinking their choices",
+   "note": "A frank look at what a Costco wage actually buys has sparked honest conversations about fair pay and the value of working people. Public attention like this can nudge employers and policymakers to take a closer look at what a decent living requires.",
+   "url": "https://www.upworthy.com/woman-reveals-costco-pay-per-hour-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/08/origin-162.png?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Uber Drivers Are Flocking to EVs",
+   "note": "Rideshare drivers, who spend hours on the road every day, are switching to electric vehicles, which cut fuel and maintenance costs and bring cleaner air to busy city streets. It is a practical shift that helps both workers' wallets and the environment.",
+   "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_2839488249-scaled.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Light Circus Nevada Neon Museum in Reno, Nevada",
+   "note": "Will Durham's signs, once glowing over Nevada's main streets, now hang in a bowling stadium, which is a lovely reminder that neon was never meant to stay in the dark. The collection quietly keeps a state's changing character lit up for anyone who wanders in.",
+   "url": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
+   "image": "https://img.atlasobscura.com/svUH3HP1HvHMstF9_kA0SblQm1IqYUQqxTaMeNwas8I/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mYmU2/ZjNlMS0zMTQ5LTRl/N2EtODI4Zi0zYzJi/NGViNTNhYTgyMTdj/Y2U3ZWI0NjgxYjEz/OWFfSU1HXzk0OTEu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
+   "note": "For centuries this carved Virgin was hidden inside the very church where pilgrims now kneel before her, a piece of devotion that spent part of its life out of sight. Her blackened wood has a way of keeping her secrets, and so does the shrine she was first carried from.",
+   "url": "https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica",
+   "image": "https://img.atlasobscura.com/p_i76dQSx40SBo11RIjgkl23L9bTQeEnmJkeIiD1-Xs/rt:fit/w:600/c:1592:1061:nowe:1152:1780/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xM2Ey/ZDE2OS0xODBhLTQw/ODMtYmNmYy01NDEy/ZjA0NTIwNjQyZDgz/NTM3N2I1NjdmMjEy/ODNfMTAwMDA2MTEw/Mi5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+   "note": "A dress that spent decades in a wooden chest in Scotland has now fetched $7.2 million, the priciest fashion garment ever sold at auction. Its silence in that trunk seems almost as dramatic as the rumors that once made it famous.",
+   "url": "https://www.smithsonianmag.com/smart-news/princess-dianas-iconic-revenge-dress-sat-in-a-wooden-chest-in-scotland-for-decades-it-just-sold-for-a-record-7-million-at-auction-180990019/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/V5OC0MiKAA4p1n4oq6e__CVCY3A=/fit-in/1600x0/filters:focal(3074x2050:3075x2051)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/3a/c13a7e89-bb22-4318-b8cf-2b0f515ca9b0/princess_dianas_revenge_dress_sothebys_new_york_luxury_week_-4f151bb365a2663402ddda57b4e505c6.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+   "note": "Invisible ripples crossing the Pacific are slowly lifting California's shoreline, and the next one is already on its way. It is a quiet reminder that the sea keeps its own schedule, and it is rarely in a hurry to tell us about it.",
+   "url": "https://www.smithsonianmag.com/smart-news/el-nino-has-been-sending-sea-level-raising-kelvin-waves-to-californias-coast-and-another-one-might-arrive-next-week-180990017/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/yrlOwUdbF2-oVWhn8hBGYj7G1_E=/fit-in/1600x0/filters:focal(2973x2067:2974x2068)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/43/9b/439b8bfc-6de0-45ff-8d94-fae231348094/kelvin-wave.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Small, Smushed Reptile Skull From More Than 270 Million Years Ago Could Hold the Earliest Evidence of an Eardrum Among Land Animals",
+   "note": "A skull no bigger than a thumbnail, flattened by time, may preserve the earliest known eardrum among land animals, more than 270 million years old. Araeoscelis was listening for the world long before anything else on land had learned how.",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/PFPIHH6sGMbyzUvqdyetOQAoWVw=/fit-in/1600x0/filters:focal(5100x3400:5101x3401)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6b/c8/6bc8aee6-b49e-4abd-87d7-6023391a7b7b/a1_-_kelsey_jenkins_-_7_lateral_skull_no_labels_3_crop.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Future of Techno Is Being Forged in Monterrey",
+   "note": "A steel foundry in Monterrey now throbs with techno, its old concrete pits turned into a dance floor where thousands sway under a shifting glow. The industrial past hasn't vanished so much as learned a new rhythm.",
+   "url": "https://www.atlasobscura.com/articles/mexico-foundry-electronic-music-festival",
+   "image": "https://img.atlasobscura.com/HMV5BMJt_LBT4FWppcAOco0fLR9COdpl7pBQ2ZoResk/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS8y/MDI2LzExLzIzLzE5/LzU5LzM2LzFmMTU0/NjAwLTY4ZjAtNGU0/MC04NmE4LTNkMWM3/NzI4MTU2Zi9GVVRV/Uk1YMjAyNl9MVUlT/X0I5XzI1LmpwZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Andrew Phung’s Favorite Calgary Spots",
+   "note": "Andrew Phung talks about Calgary with the affection of someone who knows its streets by heart, and his story about a dinner invitation reveals how a city can feel small even when it isn't. Calgary, it seems, has a way of getting you where you're going faster than you expect.",
+   "url": "https://www.atlasobscura.com/articles/podcast-andrew-phung-favorite-calgary-spots",
+   "image": "https://img.atlasobscura.com/trcFprI3Z5QPl833ghrVUIZaIAL-0YQD9HgRew1G3ks/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8wNzIxNmRkOS04/ZjVlLTQ1NWItYjhj/My1lNDYxMjAwMDVm/MTQ5MzJiMjE3NWI2/MjcwOTU1YTdfYTI2/LTA0MTAxOC5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Chris Wolston’s Cheeky Wicker Chairs Have a Flair for Drama",
+   "note": "Chris Wolston coaxes emotion out of wicker, giving ordinary chairs the moods of characters on a stage. It's a reminder that even the humblest furniture can have a bit of theater in it.",
+   "url": "https://www.thisiscolossal.com/2026/12/chris-wolston-wicker-chairs/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/wolston-2.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "playful"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "How Ursula K. Le Guin Remade Magic",
+   "note": "Le Guin didn't just write fantasy; she rewrote what magic is allowed to mean, trading spectacle for balance, names, and moral weight. This long look at how she reshaped the genre is worth a quiet evening, especially if you've ever wondered why her spells feel so different.",
+   "url": "https://www.theatlantic.com/books/2026/12/wizard-behind-modern-fantasy-fiction/689653/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "What Makes Someone Tone-Deaf?",
+   "note": "When an opera singer's stroke left her unable to hear pitch, she became a rare window into how the brain assembles melody from sound. Settle in for a close look at what it means to lose a note and still hear the music.",
+   "url": "https://www.theatlantic.com/science/2026/12/opera-singer-stroke-tone-deafness/689710/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "A Brief History of Our Place in the Universe",
+   "note": "It's a striking claim that the restless, self-making ideals of the German Romantics seeded the social movements of the Bay Area. Set aside a half-hour to trace how a two-century-old philosophy of longing turned into California's characteristic habits of reinvention.",
+   "url": "https://asteriskmag.com/issues/16/a-brief-history-of-our-place-in-the-universe",
+   "image": "https://asteriskmag.com/media/pages/issues/16/a-brief-history-of-our-place-in-the-universe/242ad450bd-1794183093/german-romantics-toby-shorin-1600x900-crop-sharpen50.png",
+   "source": "Asterisk",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Ani",
+   "note": "In a Tibetan nunnery, the work of helping the dead toward rebirth is quiet and unglamorous: chanting, labor, and a lamp kept burning day and night. This short film offers a patient, unhurried look at devotion as a daily practice of keeping watch.",
+   "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+   "image": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "How Humpback Whale Fins Act Like Radiators",
+   "note": "Humpback whales, it turns out, use their fins as biological radiators, shedding or taking in heat as they shuttle between cold and warm waters. It's a compact, delightful piece of natural engineering that will make you look at a whale's flipper differently.",
+   "url": "https://nautil.us/how-humpback-whale-fins-act-like-radiators-1287504/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/AdobeStock_245234474.jpeg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "What an ancient Chinese parable tells us about caring well",
+   "note": "How do you care well for someone who cannot tell you what they need, whether an infant or an animal? This essay, drawing on an ancient Chinese parable, argues for a humble 'know-how of not-knowing' that's worth a slow, thoughtful read.",
+   "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+   "image": "https://images.aeonmedia.co/images/19c6891e-beda-4af6-96d2-74ebcae6544a/final-dp-16225-003.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "10 Winter Salads That Steal the Show",
+   "note": "These winter salads are the kind of bright, fresh bowls worth making when the weather turns cold, a welcome bit of color and crunch to brighten a chilly evening.",
+   "url": "https://www.101cookbooks.com/winter-salads/",
+   "image": "https://images.101cookbooks.com/winter-salad-recipes.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy",
+    "Energize"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect",
+   "note": "A new M&M flavor after sixteen years is a small event for candy lovers, and a fun read for anyone who likes to know what's landing in the snack bowl next.",
+   "url": "https://www.thekitchn.com/new-mm-dark-chocolate-pretzel-review-23857667?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The Best and Worst Restaurant Trends of 2026",
+   "note": "Eater's look back at 2026's restaurant trends, from the lines people queued for to the cozy tavern booths they settled into, makes for a satisfying glimpse of how we ate this year.",
+   "url": "https://www.eater.com/dining-out/1008462/the-best-and-worst-food-trends-2026",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/Best_Worst_Final.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Flourless Peanut Butter Cookies",
+   "note": "Flourless peanut butter cookies rolled in raw sugar are a neat trend to watch, balancing sweet and salty in a gluten-free bake that's easy to love.",
+   "url": "https://www.saveur.com/article/recipes/gluten-free-peanut-butter-cookies/",
+   "image": "https://www.saveur.com/uploads/2014/02/flourless-peanut-butter-cookes_4x5-scaled.jpg?auto=webp&width=1600&height=2000",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-11",
+   "ampm": "morning",
+   "edition": "2026-12-11-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
   {
    "section": "music",
    "title": "KATSEYE Finally Get Some Good News As Sophia Announces Her Return",
