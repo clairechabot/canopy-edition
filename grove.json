@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:28:18.593799+01:00",
+ "generated_at": "2026-12-10T06:58:34.994430+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,648 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Or Best Offer – “Ruins”",
+   "note": "Shadowy, fuzzed-out guitars drift through the haze like a half-remembered dream you can't quite shake off.",
+   "url": "https://stereogum.com/2533141/or-best-offer-ruins/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Or-Best-Offer.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Racing Mount Pleasant Announce New Album The New Contender: Hear “Swimmers”",
+   "note": "Warm, sun-bleached indie rock that sounds like windows rolled down on a long drive toward someplace that doesn't matter yet.",
+   "url": "https://racingmountpleasant.bandcamp.com/album/the-new-contender",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/the-new-contender_album-artwork.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sinkane – “Let Me Know”",
+   "note": "Smooth, groove-heavy grooves that loosen your shoulders and make a slow-moving evening feel like it's floating.",
+   "url": "https://www.youtube.com/embed/Y9Lcy6bB8Xc",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-09T095236.587.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Calm Down",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sylvie's Top 5 Songs Right Now",
+   "note": "A handpicked playlist of right-now favorites, perfect for a lazy afternoon with a fresh cup of coffee and nowhere to be.",
+   "url": "https://nodepression.org/sylvies-top-5-songs-right-now/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Sylvie-by-Katie-Kupillas-3.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "A Twin Peaks Video Game Is Coming",
+   "note": "Lynch's uncanny red-curtain world is about to get a playable makeover, promising eerie small-town mystery you can step into yourself.",
+   "url": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
+   "image": "https://media.pitchfork.com/photos/6b19e49d0cc0c4095cbf1221/master/pass/GettyImages-85377781.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Modern Baseball Announce 10th Anniversary Reissue of Holy Ghost",
+   "note": "A bittersweet look back at a decade-old emo record, with bonus demos that feel like finding old handwritten letters tucked inside a favorite book.",
+   "url": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/",
+   "image": "https://media.pitchfork.com/photos/6b198a01faf6eab242482816/master/pass/unnamed%20(25).jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Romantic",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Underscores Reboots Canceled Shows for 2027",
+   "note": "A tour gets pulled back to make room for a bigger stage, a quiet ache beneath the hustle of a rising artist's calendar.",
+   "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+   "image": "https://media.pitchfork.com/photos/6b16f306a6650034eb10749f/master/pass/Underscores.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Aquarium Drunkard Show: SIRIUS/XMU (7pm PST, Channel 35)",
+   "note": "A late-night broadcast from a Los Angeles neighborhood, weirdly welcoming, like tuning into a radio signal from a friend's cluttered garage.",
+   "url": "https://aquariumdrunkard.com/2026/12/09/the-aquarium-drunkard-show-sirius-xmu-7pm-pst-channel-35-156/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/savadota_riga013-1.jpeg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Boris With Michio Kurihara :: Live At Fever 20181229",
+   "note": "Crushing, hypnotic Japanese psych that swells and dissolves like a storm rolling over a dark, neon-lit stage.",
+   "url": "https://aquariumdrunkard.com/2026/12/04/boris-with-michio-kurihara-live-at-fever-20181229/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/cvbnm.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "wonder",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Warehouse: Songs and Stories At 40 – A Premature End to an Era of Possibilities",
+   "note": "A melancholy, reflective revisit to a sprawling punk record that feels like the last bright flicker before a band's long goodbye.",
+   "url": "https://aquariumdrunkard.com/2026/12/03/warehouse-songs-and-stories-at-40-a-premature-end-to-an-era-of-possibilities/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/images.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Romantic",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Dune: Part Three Review: A Technical Masterpiece In Need of Some Heart",
+   "note": "Sweeping desert visuals and thunderous sound design, but the emotional heart stays buried under the sand, leaving a cool, awe-struck distance.",
+   "url": "https://consequence.net/2026/12/dune-part-three-review-denis-villeneuve/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/dune-part-three-timothee-chalamet_427274.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement",
+   "note": "A fresh wave of chaotic, sun-soaked hype with a darkly comic aftertaste, like a sequel nobody asked for but everyone will be watching.",
+   "url": "https://consequence.net/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Marine Biologist Answers Deep Sea Questions",
+   "note": "Marine biologist David Gruber takes on a set of audience-submitted deep-sea questions, including what lives in the deepest parts of the ocean and why animals on the seafloor have eyes at all. It's a practical pick if you want quick, expert answers to specific curiosities rather than a general documentary overview. At about 17 minutes, it's a tight watch.",
+   "url": "https://www.youtube.com/watch?v=UinjqyICyZ0",
+   "image": "https://img.youtube.com/vi/UinjqyICyZ0/mqdefault.jpg",
+   "source": "WIRED",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Japanese moon bear scales a mountain with its extraordinary curved claws | Animal Instincts",
+   "note": "This short clip follows a mother Japanese moon bear and her cubs as they climb through the Ashio Mountain Range, a region that was heavily mined and has since regrown into forest. The story of how the landscape recovered and drew back one of Japan's most elusive animals gives the footage more weight than a typical wildlife clip. At under five minutes, it's an easy, focused watch.",
+   "url": "https://www.youtube.com/watch?v=2V0Qr8KnmcM",
+   "image": "https://img.youtube.com/vi/2V0Qr8KnmcM/mqdefault.jpg",
+   "source": "DOKBOX",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The REAL reason China built so much",
+   "note": "Johnny Harris starts from the assumption that China's infrastructure boom is simply the result of top-down authority, then sets out to test whether the real explanation is more interesting. The video is long at about 50 minutes, but he links his full source list in the description, so you can check his claims as you go. It's best suited to viewers who want a researched argument rather than a quick hot take.",
+   "url": "https://www.youtube.com/watch?v=axRhjqd-rus",
+   "image": "https://img.youtube.com/vi/axRhjqd-rus/mqdefault.jpg",
+   "source": "Johnny Harris",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "How to Make ANY Knife Razor Sharp",
+   "note": "TriggTube breaks down the anatomy of a sharp blade and then walks through four distinct sharpening stages, so you come away with a repeatable process rather than just tips. He's candid about his preferred tool, the HORL rolling sharpener, which he's tested against many other systems. It's a useful watch for home cooks who want to sharpen their own knives properly.",
+   "url": "https://www.youtube.com/watch?v=zvLVm2TbqOM",
+   "image": "https://img.youtube.com/vi/zvLVm2TbqOM/mqdefault.jpg",
+   "source": "TriggTube",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Good News in History, November 26",
+   "note": "Looking back at past days when people made real progress is a useful reminder that change has happened before and can happen again. It's a steadying way to start the week.",
+   "url": "https://www.goodnewsnetwork.org/events061125-2/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "A 1996 ad tried to predict the crazy high prices in 2026. It got one of them right.",
+   "note": "A 1996 ad guessing at 2026 prices and landing one prediction is a light, humbling reminder that the future is hard to forecast, and that the things we worry about may not unfold as we fear. It's a small reason to take the headlines a little less seriously.",
+   "url": "https://www.upworthy.com/pn-1996-ad-predicted-2026-prices-burger-car-scorecard/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/car-sticker-price.png?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+   "note": "Heat insurance that pays workers to stay home during dangerous temperatures treats extreme weather as the real risk it is, and gives people a way to protect their health without losing their income. As heatwaves grow more common, it's a practical model that could keep many workers safer.",
+   "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Salt-Pan-workers-in-Gujarat-have-to-work-in-the-open-without-any-shade-to-harvest-salt.-Pic-courtesy-SEWA.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Inspire",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "5 small habits that keep holiday stress in check",
+   "note": "Simple, sustainable habits offer a realistic way to ease the pressure of the holiday season without overhauling your life. Small changes like these can make the busy weeks feel calmer and more enjoyable.",
+   "url": "https://www.optimistdaily.com/2026/12/5-small-habits-that-keep-holiday-stress-in-check/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/young-man-sits-table-warm-Depositphotos_757732038_S.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Stone Knoll Henge in Chapel Hill, North Carolina",
+   "note": "A stone henge tucked behind a North Carolina subdivision, built by an architect who believed neighborhoods should invite stillness as much as homes. It is the sort of quiet ritual that makes you wonder who else was meant to gather there.",
+   "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
+   "image": "https://img.atlasobscura.com/E57gJigrG6LulWE8E73LDcpd2KzaTPqcb4k9_nAXe9o/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wZWU0/YzNkYy03ZDQzLTRi/MWYtOTU1Zi1iMDU5/Y2E5MjljMGM5OTJm/NTQzNzYyZjI5YzZl/NDBfU3RvbmVfS25v/bGwsX2FrYV9fSGFy/dGxleWhlbmdlLF9f/Tm9ydGhfQ2Fyb2xp/bmEuanBn.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "38 Oxley Road in Singapore, Singapore",
+   "note": "Singapore's founding father once lived at 38 Oxley Road, now a national monument, yet the house has been caught in a family dispute over its future. It is a rare case of a nation's origin story being argued over in its own front yard.",
+   "url": "https://www.atlasobscura.com/places/38-oxley-road",
+   "image": "https://img.atlasobscura.com/zP9T2daINEqiEoDmj1Oq7BG73s6_pokIWt__iv1kMlY/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83NjM2/MGRmOS1kMmZlLTQz/YzAtYTA0MS1hZGJl/YTBlZjY5ZjFkMTcz/ODIxOGY0Y2EyMDUx/YTlfSU1HXzgyMTQu/Q1IyLmpwZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+   "note": "A museum has rebuilt a quarter century of internet art as a sprawling desktop, so visitors wander through browser windows made of brick and light. It is a strangely fitting way to haunt a gallery with the ghosts of old web pages.",
+   "url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/wuEMkeBDuLpe7zzbWqqNZnAHaBg=/fit-in/1600x0/filters:focal(1072x786:1073x787)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/7f/f27f7361-1752-48d5-9a4a-c5356697e845/wmaa188186_26_artport_collage_0713.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+   "note": "A gilded saber carried through the battle of Marengo has stayed in one family for two centuries, and it is about to leave them for the first time. Few objects keep their secrets so elegantly, or sell for so much.",
+   "url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/_9m0J5AvNgCZifxn858bTHoLMJA=/fit-in/1600x0/filters:focal(400x305:401x306)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bd/ccbda604-7417-427c-851d-19b1d5924f5f/n3.jfif",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits",
+   "note": "Alfred Stieglitz turned his cloud photographs into self-portraits, treating the sky as a mirror for the mind. Standing before them, you may find the weather looking back at you.",
+   "url": "https://www.smithsonianmag.com/arts-culture/clouds-have-inspired-great-artists-for-centuries-this-photographer-turned-his-snapshots-of-them-into-stunning-self-portraits-180990009/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/QH8juVrULv5iwmpltU-JyJraqiU=/fit-in/1600x0/filters:focal(2700x2134:2701x2135)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/10/bb/10bb502c-bf32-4f03-99c3-1dcc006194a7/equivalent_alfred_stieglitz_1924_chasing_clouds_1.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "wonder",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "AI found a weakness in internet security. Here’s what that could mean",
+   "note": "Researchers have reportedly found a crack in the encryption that guards much of the internet, and the suspicion lands on elliptic curves. The unsettling part is how little is public, which leaves the locks of our digital lives quietly uncertain.",
+   "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+   "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_EC_ellipticcurve_main.jpg",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "13 Retro Diners Serving Up Classic Americana",
+   "note": "Some diners have been serving hash browns since the 1939 World's Fair, and a few still carry the kitsch of Route 66 in every booth. Their reliability is the real marvel, a steady comfort that has outlasted nearly everything around it.",
+   "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
+   "image": "https://img.atlasobscura.com/PCmaN0IT9UaInLJpzm72LImUFROHjc88T5zbJXXzqpI/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9iNzNlN2I3OC03/MGZkLTQ0NDEtYWE0/Ny1iZWRiNGY3YmQx/MDI5ZThlZTUwYTEx/OWY1OGRmODBfU2Ny/ZWVuc2hvdCAyMDI2/LTEyLTAxIGF0IDEy/LjMyLjE0IFBNLnBu/Zw.png",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Chasing Auroras in Northern Alberta",
+   "note": "Northern Alberta's auroras unfurl in green and luminous blue curtains that seem to vanish and then quietly return. The author's childhood memory of them makes the sky feel like something you once knew by heart.",
+   "url": "https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta",
+   "image": "https://img.atlasobscura.com/oQrrhY7VjHQw2ELrserfTikyzlnFsi1VBwACCGCJLEc/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kYjNjYmFhYy0w/MmIzLTQ0OGYtODhm/My02YjlhYzlkZTAw/MzQ1NDYwN2VhMTBi/NjYxNTc4MzZfYTI0/LTAzNjI1NC5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "wonder",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "note": "A dormant corner of mathematical physics has stirred back to life, with AI helping crack part of the Yang-Mills millennium problem. The researchers are not just solving puzzles but rebuilding their own methods as they go.",
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+   "source": "Quanta Magazine",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
+   "note": "In a 17th-century Luxembourg abbey courtyard, Sangmin Oh has hung monumental textiles that bring forgotten labor back into view. The cloth seems to remember the hands that once made it.",
+   "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Niche and Notable: Colossal’s Must-Read Books of 2026",
+   "note": "Colossal's nine picks for 2026 are niche in the best sense, the kind of books that linger in the mind long after the last page. Consider this a quiet invitation to a well-chosen shelf.",
+   "url": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/2-960x540.png",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "NASA Delivered a View of the Universe Unlike Any Other",
+   "note": "The Nancy Grace Roman Telescope's view of the cosmos is so vivid that it lets those of us stuck on Earth feel, briefly, how deep space actually goes. Set aside a quiet half-hour to see what it reveals and what it makes you wonder.",
+   "url": "https://www.theatlantic.com/science/2026/12/roman-telescope-images/689696/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "An Impressively Audacious Holiday Blockbuster",
+   "note": "This review asks whether a film can be both audacious and bewildering, and whether Dune: Part Three's sprawling ambition earns its confusions. It's a thoughtful look at a holiday blockbuster that refuses to be easy.",
+   "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "We Are All Playable Characters",
+   "note": "Asterisk takes apart \"main character syndrome,\" that modern habit of treating our own lives as the central story, and asks what it does to how we see everyone else. It's a sharp, self-aware essay that will make you reconsider who you think is the protagonist.",
+   "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+   "image": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png",
+   "source": "Asterisk",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The mystery of ‘Green Arabia’",
+   "note": "Aeon's piece follows the traces of a green, watered Arabia buried beneath the Empty Quarter, and asks what ancient people were searching for when they moved toward it. The answer, it suggests, was something more than good weather.",
+   "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+   "image": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper",
+   "note": "A roboticist explains why machines can handle a backflip yet struggle with the simple, delicate work of touch, from changing a diaper to everyday caregiving. It's a quietly humbling look at how much skill lives in what we take for granted.",
+   "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_1614869377.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Karl Ove Knausgård: writing for myself",
+   "note": "Psyche explores how Karl Ove Knausgård turned his own vulnerabilities into material, guided by his rule to \"go where it burns\" and writing for himself. It's an intimate portrait of the risk and release that come with honest self-exposure.",
+   "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
+   "image": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "Inspire",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Holiday Baking Beyond Cookies",
+   "note": "Gather your mixing bowls for this cozy round-up of winter bakes beyond cookies, where the ultra fragrant gingerbread cake alone is reason enough to preheat the oven.",
+   "url": "https://www.101cookbooks.com/holiday-baking-beyond-cookies/",
+   "image": "https://images.101cookbooks.com/holiday-baking-ideas-h.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": []
+  },
+  {
+   "section": "food",
+   "title": "I Tried Everything at Sam’s Club’s Food Court and Found My New Favorite Snack (It’s Just $1)",
+   "note": "Proof that a great find doesn't need a fancy price tag, this Sam's Club food court discovery is a delightfully thrifty read for anyone who appreciates a bargain with a bite.",
+   "url": "https://www.thekitchn.com/sams-club-cafe-review-23838810?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": []
+  },
+  {
+   "section": "food",
+   "title": "Comedian Heather McMahan’s Hottest Takes About Dining in Las Vegas",
+   "note": "Comedian Heather McMahan pulls up a chair at Peter Luger in Caesars Palace, and her candid take on Las Vegas dining makes for a lively, laugh-filled lunch companion.",
+   "url": "https://www.eater.com/food-culture/1007916/comedian-heather-mcmahan-las-vegas-peter-luger-steak-house-lunch",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/EAT_LDL_013_THUMB_SYN.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": []
+  },
+  {
+   "section": "food",
+   "title": "Frosted Sugar Cookie Gretas",
+   "note": "Named for Milk Bar pastry chef Christina Tosi's mom, these cakelike frosted sugar cookie gretas are a charming bit of baking history that's as easy to love as they are to make.",
+   "url": "https://www.saveur.com/recipes/frosted-sugar-cookie-gretas/",
+   "image": "https://www.saveur.com/uploads/2026/12/photo-scott-semler_food-styling-jason-schreiber_prop-styling-maggie-dimarco_.20261013_Saveur_Holiday_03-Frosted-Sugar-Cookie-Gretas_0215-scaled.jpg?auto=webp&width=1600&height=2000",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-10",
+   "ampm": "morning",
+   "edition": "2026-12-10-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
   {
    "section": "music",
    "title": "Dana Margolin – “Hail On The Motorway”",

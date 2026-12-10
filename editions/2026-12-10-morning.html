@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Curated Canopy — Full Edition</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EFE7D6;--paper-deep:#E5DCC4;--surface:#FCF7EB;
+    --ink:#1B2716;--ink-soft:#3C4433;--ink-mute:#79735C;
+    --forest:#1E2E1A;--forest-deep:#162313;
+    --brass:#C09433;--brass-deep:#A87E28;--brass-soft:#D9B968;
+    --clay:#B6541F;--clay-deep:#984417;
+    --line:#DCD0B4;--line-on-dark:rgba(216,185,104,0.32);
+    --cream:#F2EAD6;--cream-mute:#C6C3A6;--radius:10px;
+    --display:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+    --serif:'Newsreader',Georgia,'Times New Roman',serif;
+    --sans:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  /* Canvas matches the paper page, so overscroll and pinch-zoom-out show cream on the
+     sides/top rather than a band of forest. The sticky footer (below) keeps the footer
+     flush at the bottom, so no dead space returns beneath it. */
+  html{scroll-behavior:smooth;background:var(--paper);overflow-x:clip;}
+  body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column;overflow-wrap:break-word;}
+  /* Sticky footer: the tab deck absorbs any slack so the footer sits flush at the
+     bottom even when an edition is short — no dead cream space beneath the banner. */
+  main{flex:1 0 auto;}
+  /* Keep the flex column from letting the horizontal card decks blow out the page
+     width: fill the viewport rather than shrink-to-content, and let the .grid
+     scrollers shrink so their own overflow-x scroll takes over. */
+  body>*{width:100%;min-width:0;}
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 40px;}
+  .eyebrow{font-size:11px;font-weight:600;letter-spacing:0.24em;text-transform:uppercase;color:var(--brass-deep);}
+
+  /* ---- ornaments ---- */
+  .flr{display:inline-flex;color:var(--brass-deep);line-height:0;}
+  .flr svg{display:block;}
+  .rule-flr{display:flex;justify-content:center;padding:30px 0;}
+  .eyebrow.orn{display:inline-flex;align-items:center;gap:11px;}
+  .eyebrow.orn::before,.eyebrow.orn::after{content:"";width:6px;height:6px;background:var(--brass);transform:rotate(45deg);flex:none;}
+
+  /* ---- image placeholders ---- */
+  .img,.photo{position:relative;width:100%;overflow:hidden;}
+  .img{background:linear-gradient(135deg,rgba(255,255,255,0.16),rgba(255,255,255,0) 60%),repeating-linear-gradient(135deg,rgba(27,39,22,0.04) 0 2px,transparent 2px 11px),linear-gradient(160deg,var(--ph-a,#C9CBB0),var(--ph-b,#9DA882));}
+  .img::after{content:attr(data-label);position:absolute;left:12px;bottom:11px;font-family:var(--sans);font-size:9px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(247,242,230,0.92);background:rgba(22,35,19,0.42);padding:3px 9px;}
+  .img.t0{--ph-a:#D7CBA8;--ph-b:#AE9C6A;} .img.t1{--ph-a:#D8A87C;--ph-b:#9E5A2E;}
+  .img.t2{--ph-a:#A9BB83;--ph-b:#5E6E3A;} .img.t3{--ph-a:#6E7E5C;--ph-b:#33472A;}
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .play{position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;border:1.5px solid rgba(247,242,230,0.92);background:rgba(22,35,19,0.22);display:flex;align-items:center;justify-content:center;transition:transform .25s ease,background .25s ease;}
+  .play::after{content:"";margin-left:3px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent rgba(247,242,230,0.95);}
+
+  /* ---- masthead (forest + gilt frame) ---- */
+  .cover{position:relative;background:var(--forest);color:var(--cream);text-align:center;padding:66px 40px 56px;overflow:hidden;}
+  .cover::before{content:"";position:absolute;inset:14px;border:1px solid var(--line-on-dark);pointer-events:none;}
+  .cover::after{content:"";position:absolute;inset:19px;border:1px solid rgba(216,185,104,0.14);pointer-events:none;}
+  .cover-in{position:relative;}
+  .cover .eyebrow{color:var(--brass-soft);margin-bottom:20px;}
+  .cover .eyebrow.orn::before,.cover .eyebrow.orn::after{background:var(--brass-soft);}
+  .cover h1{font-family:var(--display);font-weight:600;font-size:clamp(54px,9vw,108px);line-height:0.94;letter-spacing:0.005em;color:var(--cream);}
+  .cover .tagline{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(19px,2.7vw,27px);color:var(--cream-mute);margin-top:14px;}
+  .cover .flr{color:var(--brass-soft);margin-top:22px;}
+  .cover .meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:15px;margin-top:24px;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--cream-mute);}
+  .cover .meta .dot{width:4px;height:4px;border-radius:50%;background:var(--brass-soft);}
+
+  /* ---- Fern's note (drop cap) ---- */
+  .fern{max-width:740px;margin:46px auto 0;padding:0 40px;display:flex;gap:24px;align-items:flex-start;}
+  .monogram{flex-shrink:0;width:54px;height:54px;border-radius:50%;border:1px solid var(--brass);color:var(--brass-deep);font-family:var(--display);font-weight:600;font-size:27px;display:flex;align-items:center;justify-content:center;margin-top:8px;box-shadow:0 0 0 4px var(--paper),0 0 0 5px rgba(192,148,51,0.35);}
+  .fern .eyebrow{margin-bottom:11px;}
+  .fern p{font-family:var(--serif);font-size:20px;line-height:1.62;color:var(--ink-soft);}
+  .fern p.lead::first-letter{font-family:var(--display);font-weight:600;font-size:3.9em;line-height:0.8;float:left;color:var(--brass-deep);margin:0.04em 0.11em 0 0;}
+  .fern .sign{font-family:var(--display);font-style:italic;font-size:1.15em;color:var(--forest);}
+
+  .history-link{display:inline-block;clear:both;margin-top:18px;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--clay-deep);}
+
+  /* ---- Fern's daily puzzle ---- */
+  .puzzle{max-width:740px;margin:0 auto;padding:26px 40px 4px;}
+  .puzzle .eyebrow{margin-bottom:12px;}
+  .puzzle p{font-family:var(--serif);font-size:18px;line-height:1.62;color:var(--ink-soft);white-space:pre-line;}
+  .puzzle .hint{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-mute);margin-top:12px;}
+  .puzzle details{margin-top:16px;}
+  .puzzle summary{display:inline-block;cursor:pointer;font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 18px;border:1px solid var(--brass);color:var(--brass-deep);transition:all .18s ease;list-style:none;}
+  .puzzle summary::-webkit-details-marker{display:none;}
+  .puzzle summary:hover{background:var(--brass);color:var(--forest-deep);}
+  .puzzle details[open] summary{display:none;}
+  .puzzle .answer{font-family:var(--display);font-style:italic;font-size:21px;color:var(--forest);border-left:2px solid var(--brass);padding-left:16px;}
+  .puzzle .prev{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;line-height:1.55;color:var(--ink-soft);}
+  .puzzle .prev .lbl{display:block;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:4px;}
+  .puzzle .prev b{color:var(--brass-deep);font-weight:600;}
+  .puzzle .source{margin-top:10px;font-family:var(--sans);font-size:10.5px;letter-spacing:0.06em;color:var(--ink-mute);}
+  /* Desktop: Fern's note sits in a reading-width frame (the puzzle beside it was
+     removed 2026-12-07). Phone keeps the stacked single-column look (below). */
+  @media (min-width:821px){
+    .intro{max-width:860px;margin:0 auto;padding:46px 40px 0;display:flex;gap:56px;align-items:flex-start;}
+    .intro .fern{flex:1.4 1 0;min-width:0;max-width:none;margin:0;padding:0;}
+    .intro .puzzle{flex:1 1 0;min-width:0;max-width:none;margin:0;padding:0 0 0 56px;border-left:1px solid var(--line);}
+  }
+
+  /* ---- FIP live radio bar (gilt double frame + diamond accents) ---- */
+  .radio-bar{position:relative;display:flex;align-items:center;gap:18px;background:var(--forest);border:1px solid var(--brass);color:var(--cream);padding:18px 30px;margin-bottom:30px;flex-wrap:wrap;}
+  .radio-bar::before{content:"";position:absolute;inset:5px;border:1px solid rgba(216,185,104,0.30);pointer-events:none;}
+  .radio-bar::after{content:"";position:absolute;right:14px;top:50%;width:6px;height:6px;margin-top:-3px;background:var(--brass-soft);transform:rotate(45deg);pointer-events:none;}
+  .radio-orn{position:absolute;left:14px;top:50%;width:6px;height:6px;margin-top:-3px;background:var(--brass-soft);transform:rotate(45deg);pointer-events:none;}
+  @media (max-width:700px){.radio-bar::after,.radio-orn{display:none;}.radio-bar{padding:14px 18px;}}
+  .radio-play{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--brass-soft);background:transparent;color:var(--brass-soft);font-size:15px;line-height:1;cursor:pointer;transition:all .18s ease;display:flex;align-items:center;justify-content:center;padding-left:3px;}
+  .radio-play:hover{background:var(--brass);border-color:var(--brass);color:var(--forest-deep);}
+  .radio-info{flex:1;min-width:200px;}
+  .radio-name{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.1;color:var(--cream);}
+  .radio-live{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--brass-soft);margin-left:12px;vertical-align:middle;}
+  .radio-live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--brass-soft);margin-right:7px;vertical-align:middle;}
+  body.radio-on .radio-live::before{animation:onair 1.4s ease-in-out infinite;}
+  @keyframes onair{0%,100%{opacity:1;}50%{opacity:0.25;}}
+  @media (prefers-reduced-motion:reduce){body.radio-on .radio-live::before{animation:none;}}
+  .radio-tag{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--cream-mute);margin-top:3px;}
+  .radio-link{flex:none;font-family:var(--sans);font-size:10.5px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--brass-soft);transition:color .15s ease;}
+  .radio-link:hover{color:var(--cream);}
+  @media (max-width:600px){.radio-link{display:none;}.radio-bar{gap:14px;padding:14px 16px;}}
+
+  /* ---- hero + feature ---- */
+  .hero{margin-top:14px;}
+  .hero-grid,.feature-read{display:grid;border-top:1px solid var(--brass);border-bottom:1px solid var(--brass);}
+  .hero-grid{grid-template-columns:1.5fr 1fr;}
+  .feature-read{grid-template-columns:1fr 1.5fr;margin-top:8px;}
+  .hero-grid .cell,.feature-read .cell{min-height:430px;border-right:1px solid var(--line);}
+  .feature-read .cell{min-height:350px;}
+  .hero-text{padding:46px 50px;display:flex;flex-direction:column;justify-content:center;}
+  .hero-text .eyebrow{margin-bottom:18px;}
+  .hero-text h2{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1.06;letter-spacing:0.005em;color:var(--forest);}
+  .hero-text p{font-family:var(--serif);font-size:16.5px;color:var(--ink-soft);margin-top:16px;max-width:42ch;}
+  .textlink{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--clay-deep);}
+  .textlink .arr{transition:transform .2s ease;color:var(--brass-deep);} .textlink:hover .arr{transform:translateX(5px);}
+
+  /* ---- sticky tabs ---- */
+  .tabbar{position:sticky;top:0;z-index:50;background:rgba(239,231,214,0.9);backdrop-filter:blur(10px) saturate(120%);border-bottom:1px solid var(--brass);margin-top:8px;}
+  .tabbar-inner{max-width:1120px;margin:0 auto;padding:0 40px;display:flex;align-items:center;gap:28px;height:62px;}
+  .tabs{display:flex;gap:6px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;}
+  .tabs::-webkit-scrollbar{display:none;}
+  /* phones: all five tabs visible (they wrap) instead of hiding the last ones off-screen */
+  @media (max-width:600px){.tabbar-inner{height:auto;padding:4px 12px;}.tabs{flex-wrap:wrap;overflow:visible;gap:0;}.tab{padding:12px 10px;}}
+  .tab{position:relative;white-space:nowrap;cursor:pointer;padding:20px 15px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-mute);background:none;border:0;font-family:var(--sans);transition:color .2s ease;}
+  .tab:hover{color:var(--ink);} .tab.active{color:var(--forest);}
+  .tab .ix{font-family:var(--display);font-style:italic;font-size:14px;color:var(--brass-deep);margin-right:6px;font-weight:600;text-transform:none;letter-spacing:0;}
+  .tab::after{content:"";position:absolute;left:15px;right:15px;bottom:-1px;height:2px;background:var(--brass);transform:scaleX(0);transition:transform .25s ease;}
+  .tab.active::after{transform:scaleX(1);}
+
+  /* ---- panels ---- */
+  .panel{display:none;padding:54px 0 20px;}
+  .panel.active{display:block;animation:fade .4s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  @media (prefers-reduced-motion:reduce){.panel.active{animation:none;}}
+  .sec-head{margin-bottom:36px;}
+  .sec-head .eyebrow{display:inline-flex;}
+  .sec-head h3{font-family:var(--display);font-weight:600;font-size:clamp(32px,4.4vw,50px);line-height:1.02;letter-spacing:0.005em;color:var(--forest);margin-top:14px;}
+  .sec-head .lede{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink-mute);margin-top:9px;max-width:54ch;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px;}
+  .chips:empty{display:none;margin:0;padding:0;}
+  .chip{cursor:pointer;font-family:var(--sans);font-size:11.5px;font-weight:600;letter-spacing:0.04em;padding:8px 16px;border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);transition:all .18s ease;}
+  .chip:hover{border-color:var(--brass);color:var(--forest);} .chip.active{background:var(--forest);border-color:var(--forest);color:var(--cream);}
+  .chip.static{cursor:default;} .chip.static:hover{border-color:var(--line);color:var(--ink-soft);}
+
+  /* Horizontal swipe carousels — one scroll-snapping row per section. */
+  .grid{display:flex;gap:26px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:var(--line) transparent;}
+  .grid::-webkit-scrollbar{height:8px;}
+  .grid::-webkit-scrollbar-thumb{background:var(--line);border-radius:100px;}
+  .grid::-webkit-scrollbar-track{background:transparent;}
+  .card{display:flex;flex-direction:column;flex:0 0 auto;scroll-snap-align:start;}
+  .grid.music .card{width:220px;}
+  .grid.watch .card{width:360px;}
+  .grid.read .card{width:320px;}
+  .grid.read .card.film{width:220px;} .card.read.film .cv{aspect-ratio:2/3;} .card.film .cv img{width:100%;height:100%;object-fit:cover;}
+  .card .cv{position:relative;}
+  .card .cv::after{content:"";position:absolute;inset:0;border:1px solid rgba(192,148,51,0);transition:border-color .2s ease;pointer-events:none;}
+  .card:hover .cv::after{border-color:var(--brass);}
+  .card.music .cv{aspect-ratio:1/1;} .card.watch .cv{aspect-ratio:16/9;} .card.read .cv{aspect-ratio:3/2;}
+  .card .cv .play{width:52px;height:52px;} .card:hover .cv .play{transform:scale(1.06);background:rgba(22,35,19,0.34);}
+  .card .meta-line{display:flex;align-items:center;gap:10px;margin-top:15px;font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--brass-deep);}
+  .card .meta-line .sep{color:var(--line);} .card .meta-line .dur{margin-left:auto;color:var(--ink-mute);letter-spacing:0.08em;}
+  .card h4{font-family:var(--display);font-weight:600;font-size:23px;line-height:1.14;color:var(--forest);margin-top:8px;letter-spacing:0.005em;}
+  .card.music h4{font-size:21px;}
+  .card .note{font-family:var(--serif);font-size:14.5px;color:var(--ink-soft);margin-top:8px;line-height:1.55;}
+  .card .go{margin-top:14px;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--clay-deep);display:inline-flex;align-items:center;gap:7px;}
+  .card .go .arr{transition:transform .2s ease;color:var(--brass-deep);} .card:hover .go .arr{transform:translateX(4px);}
+  .badge{font-size:9.5px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:3px 9px;border:1px solid var(--brass);color:var(--brass-deep);}
+  .empty{color:var(--ink-mute);font-style:italic;font-family:var(--serif);padding:30px 0;}
+
+  /* ---- footer (forest) ---- */
+  footer{margin-top:60px;background:var(--forest);color:var(--cream);padding:54px 40px 60px;text-align:center;position:relative;}
+  footer::before{content:"";position:absolute;inset:12px;border:1px solid var(--line-on-dark);pointer-events:none;}
+  footer .flr{color:var(--brass-soft);margin-bottom:20px;}
+  footer .fmark{font-family:var(--display);font-weight:600;font-size:32px;color:var(--cream);}
+  footer .ftag{font-family:var(--display);font-style:italic;font-size:18px;color:var(--cream-mute);margin-top:6px;}
+  footer .links{margin-top:22px;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--cream-mute);display:flex;gap:18px;justify-content:center;flex-wrap:wrap;}
+  footer .links a{color:var(--brass-soft);}
+
+  @media (max-width:820px){
+    .hero-grid,.feature-read{grid-template-columns:1fr;}
+    .hero-grid .cell,.feature-read .cell{border-right:0;border-bottom:1px solid var(--line);min-height:280px;}
+    .feature-read .read-cover{order:-1;}
+    .hero-text{padding:34px 6px;}
+  }
+  @media (max-width:600px){
+    .wrap,.tabbar-inner{padding-left:22px;padding-right:22px;}
+    .cover{padding:48px 22px 40px;} .fern{padding:0 22px;gap:16px;} .fern p{font-size:18px;}
+    .panel{padding-top:40px;} .grid{gap:18px;}
+    .grid.music .card{width:160px;}
+    .grid.watch .card{width:280px;}
+    .grid.read .card{width:260px;}
+    .tabbar-inner{gap:0;} .tab{padding:20px 12px;}
+  }
+</style>
+</head>
+<body>
+  <header class="cover">
+    <div class="cover-in">
+      <div class="eyebrow orn">Morning Edition &nbsp;&middot;&nbsp; No. 367 &nbsp;&middot;&nbsp; Thu, December 10, 2026</div>
+      <h1>The Curated Canopy</h1>
+      <div class="tagline">Human stories, good news &amp; the natural world</div>
+      <div class="flr" aria-hidden="true"><svg viewBox="0 0 200 20" width="200" height="20"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M100 10 C84 10 78 3.5 64 3.5 C52 3.5 48 10 38 10"/><path d="M100 10 C116 10 122 3.5 136 3.5 C148 3.5 152 10 162 10"/><path d="M38 10 H10"/><path d="M162 10 H190"/></g><g fill="currentColor"><path d="M100 4 l4.5 6 l-4.5 6 l-4.5 -6 z"/><circle cx="10" cy="10" r="1.6"/><circle cx="190" cy="10" r="1.6"/><circle cx="64" cy="3.5" r="1.7"/><circle cx="136" cy="3.5" r="1.7"/></g></svg></div>
+      <div class="meta" id="meta"></div>
+    </div>
+  </header>
+
+  <div class="intro">
+  <section class="fern" id="fern" style="display:none;">
+    <div class="monogram">F</div>
+    <div>
+      <div class="eyebrow orn">A note from Fern</div>
+      <p class="lead"><span id="greeting"></span> <span class="sign">Yours, Fern</span></p>
+      <a class="history-link" id="history-link" href="https://www.britannica.com/on-this-day" target="_blank" rel="noopener" style="display:none;">This day in history &rarr;</a>
+    </div>
+  </section>
+
+  </div>
+
+  <div class="rule-flr"><span class="flr" aria-hidden="true"><svg viewBox="0 0 200 20" width="190" height="19"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M100 10 C84 10 78 3.5 64 3.5 C52 3.5 48 10 38 10"/><path d="M100 10 C116 10 122 3.5 136 3.5 C148 3.5 152 10 162 10"/><path d="M38 10 H10"/><path d="M162 10 H190"/></g><g fill="currentColor"><path d="M100 4 l4.5 6 l-4.5 6 l-4.5 -6 z"/><circle cx="10" cy="10" r="1.6"/><circle cx="190" cy="10" r="1.6"/><circle cx="64" cy="3.5" r="1.7"/><circle cx="136" cy="3.5" r="1.7"/></g></svg></span></div>
+
+  <div class="wrap hero" id="hero-wrap" style="display:none;">
+    <a class="hero-grid" id="hero" href="#" target="_blank" rel="noopener"></a>
+  </div>
+
+  <div class="wrap" id="read-wrap" style="display:none;">
+    <a class="feature-read" id="read" href="#" target="_blank" rel="noopener"></a>
+  </div>
+
+  <nav class="tabbar" id="tabbar">
+    <div class="tabbar-inner">
+      <div class="tabs" id="tabs"></div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="panel active" data-panel="music">
+      <div class="sec-head"><div class="eyebrow orn">Section One</div><h3>The Morning Soundtrack</h3>
+        <div class="lede">Fresh picks from the music world to set the tone for your day.</div></div>
+      <div class="chips" id="genres"></div>
+      <div class="radio-bar">
+        <span class="radio-orn" aria-hidden="true"></span>
+        <button class="radio-play" id="radio-play" aria-label="Play FIP live radio">&#9654;</button>
+        <div class="radio-info">
+          <div class="radio-name">FIP<span class="radio-live">Live from Paris</span></div>
+          <div class="radio-tag">Eclectic radio with famously good taste, streaming ad-free.</div>
+        </div>
+        <a class="radio-link" href="https://www.radiofrance.fr/fip" target="_blank" rel="noopener">radiofrance.fr/fip &rarr;</a>
+      </div>
+      <div class="grid music" id="music-grid"></div>
+    </section>
+    <section class="panel" data-panel="watch">
+      <div class="sec-head"><div class="eyebrow orn">Section Two</div><h3>Worth Watching</h3>
+        <div class="lede">Long, patient films for when you have a little time to spend.</div></div>
+      <div class="grid watch" id="watch-grid"></div>
+    </section>
+    <section class="panel" data-panel="good_news">
+      <div class="sec-head"><div class="eyebrow orn">Section Three</div><h3>Global Silver Linings</h3>
+        <div class="lede">Stories that remind you the world is still full of good.</div></div>
+      <div class="grid read" id="good_news-grid"></div>
+    </section>
+    <section class="panel" data-panel="discovery">
+      <div class="sec-head"><div class="eyebrow orn">Section Four</div><h3>From the Archives</h3>
+        <div class="lede">Forgotten places, hidden histories, and the science that rewires how you see the world.</div></div>
+      <div class="grid read" id="discovery-grid"></div>
+    </section>
+    <section class="panel" data-panel="reads">
+      <div class="sec-head"><div class="eyebrow orn">The Reading Room</div><h3>The Reading Room</h3>
+        <div class="lede">More essays gathered today, for when one good read isn't enough.</div></div>
+      <div class="grid read" id="reads-grid"></div>
+    </section>
+    <section class="panel" data-panel="larder">
+      <div class="sec-head"><div class="eyebrow orn">The Larder</div><h3>The Larder</h3>
+        <div class="lede" id="larder-lede">Food news, trends, and a recipe worth cooking, gathered for the morning.</div></div>
+      <div class="grid read" id="larder-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="flr" aria-hidden="true"><svg viewBox="0 0 200 20" width="200" height="20"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M100 10 C84 10 78 3.5 64 3.5 C52 3.5 48 10 38 10"/><path d="M100 10 C116 10 122 3.5 136 3.5 C148 3.5 152 10 162 10"/><path d="M38 10 H10"/><path d="M162 10 H190"/></g><g fill="currentColor"><path d="M100 4 l4.5 6 l-4.5 6 l-4.5 -6 z"/><circle cx="10" cy="10" r="1.6"/><circle cx="190" cy="10" r="1.6"/><circle cx="64" cy="3.5" r="1.7"/><circle cx="136" cy="3.5" r="1.7"/></g></svg></div>
+    <div class="fmark">The Curated Canopy</div>
+    <div class="ftag">Gathered twice daily by Fern</div>
+    <div class="links" id="footer-links"><a href="./about.html">About</a><a href="./archive.html">The Archive</a><a href="./grove.html">The Grove</a><a href="./about.html#preferences">Preferences</a></div>
+  </footer>
+
+<script id="data" type="application/json">{"is_am": true, "greeting": "The air this morning has that particular winter sharpness, the kind that makes sound travel differently, crisper, further. Which feels right for an edition that moves between deep-sea pressure and a Japanese moon bear hauling itself up a mountain by its claws.", "garden": {"note": "The garden holds its breath under December's low light, this morning in Z\u00fcrich, first light crept in around 07:26, and there's a particular silver hush to bare branches glistening with frost that feels almost ceremonial. This is the deep pause before the solstice, a good moment to trust the bulbs resting quietly beneath the soil.", "in_season": ["Hellebores beginning to bud at soil level", "Leeks and parsnips sweetened by frost \u2014 ready to harvest", "Checking stored root vegetables for rot", "Pruning fruit trees on dry, frost-free mornings"], "sky_tonight": "A new moon means inky dark skies tonight, ideal for spotting the Pleiades riding high and the winter hexagon of bright stars anchored by Sirius and Rigel.", "sun_range": "08:01\u201316:35", "moon_label": "New moon", "illum_pct": 1}, "puzzle": null, "prev_puzzle": {"label": "The Evening Trivia", "prompt": "What is the main character's name in \"Braid\"?\n\nBoregard   \u00b7   Jackson   \u00b7   James   \u00b7   Tim", "answer": "Tim"}, "featured_read": {"title": "NASA Delivered a View of the Universe Unlike Any Other", "note": "The Nancy Grace Roman Telescope's view of the cosmos is so vivid that it lets those of us stuck on Earth feel, briefly, how deep space actually goes. Set aside a quiet half-hour to see what it reveals and what it makes you wonder.", "url": "https://www.theatlantic.com/science/2026/12/roman-telescope-images/689696/?utm_source=feed", "cover": "", "source": "The Atlantic"}, "reads": [{"title": "An Impressively Audacious Holiday Blockbuster", "note": "This review asks whether a film can be both audacious and bewildering, and whether Dune: Part Three's sprawling ambition earns its confusions. It's a thoughtful look at a holiday blockbuster that refuses to be easy.", "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/?utm_source=feed", "cover": "", "source": "The Atlantic"}, {"title": "We Are All Playable Characters", "note": "Asterisk takes apart \"main character syndrome,\" that modern habit of treating our own lives as the central story, and asks what it does to how we see everyone else. It's a sharp, self-aware essay that will make you reconsider who you think is the protagonist.", "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters", "cover": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png", "source": "Asterisk"}, {"title": "The mystery of \u2018Green Arabia\u2019", "note": "Aeon's piece follows the traces of a green, watered Arabia buried beneath the Empty Quarter, and asks what ancient people were searching for when they moved toward it. The answer, it suggests, was something more than good weather.", "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration", "cover": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200\u0026quality=75\u0026format=jpeg", "source": "Aeon"}, {"title": "Why Robots Can Do a Backflip but Can\u2019t Change a Diaper", "note": "A roboticist explains why machines can handle a backflip yet struggle with the simple, delicate work of touch, from changing a diaper to everyday caregiving. It's a quietly humbling look at how much skill lives in what we take for granted.", "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/", "cover": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_1614869377.jpg", "source": "Nautilus"}, {"title": "Karl Ove Knausg\u00e5rd: writing for myself", "note": "Psyche explores how Karl Ove Knausg\u00e5rd turned his own vulnerabilities into material, guided by his rule to \"go where it burns\" and writing for himself. It's an intimate portrait of the risk and release that come with honest self-exposure.", "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard", "cover": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0\u0026left=0\u0026cropWidth=2560\u0026cropHeight=1440\u0026width=1200\u0026quality=75\u0026format=jpeg", "source": "Psyche"}], "music": [{"title": "Or Best Offer \u2013 \u201cRuins\u201d", "note": "Shadowy, fuzzed-out guitars drift through the haze like a half-remembered dream you can't quite shake off.", "url": "https://stereogum.com/2533141/or-best-offer-ruins/music/", "cover": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Or-Best-Offer.jpg?w=564", "genre": "", "source": "Stereogum"}, {"title": "Racing Mount Pleasant Announce New Album The New Contender: Hear \u201cSwimmers\u201d", "note": "Warm, sun-bleached indie rock that sounds like windows rolled down on a long drive toward someplace that doesn't matter yet.", "url": "https://racingmountpleasant.bandcamp.com/album/the-new-contender", "cover": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/the-new-contender_album-artwork.jpg?w=564", "genre": "", "source": "Stereogum"}, {"title": "Sinkane \u2013 \u201cLet Me Know\u201d", "note": "Smooth, groove-heavy grooves that loosen your shoulders and make a slow-moving evening feel like it's floating.", "url": "https://www.youtube.com/embed/Y9Lcy6bB8Xc", "cover": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-09T095236.587.jpg?w=564", "genre": "", "source": "Stereogum"}, {"title": "Sylvie's Top 5 Songs Right Now", "note": "A handpicked playlist of right-now favorites, perfect for a lazy afternoon with a fresh cup of coffee and nowhere to be.", "url": "https://nodepression.org/sylvies-top-5-songs-right-now/", "cover": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Sylvie-by-Katie-Kupillas-3.jpg", "genre": "", "source": "No Depression"}, {"title": "A Twin Peaks Video Game Is Coming", "note": "Lynch's uncanny red-curtain world is about to get a playable makeover, promising eerie small-town mystery you can step into yourself.", "url": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/", "cover": "https://media.pitchfork.com/photos/6b19e49d0cc0c4095cbf1221/master/pass/GettyImages-85377781.jpg", "genre": "", "source": "Pitchfork"}, {"title": "Modern Baseball Announce 10th Anniversary Reissue of Holy Ghost", "note": "A bittersweet look back at a decade-old emo record, with bonus demos that feel like finding old handwritten letters tucked inside a favorite book.", "url": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/", "cover": "https://media.pitchfork.com/photos/6b198a01faf6eab242482816/master/pass/unnamed%20(25).jpg", "genre": "", "source": "Pitchfork"}, {"title": "Underscores Reboots Canceled Shows for 2027", "note": "A tour gets pulled back to make room for a bigger stage, a quiet ache beneath the hustle of a rising artist's calendar.", "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/", "cover": "https://media.pitchfork.com/photos/6b16f306a6650034eb10749f/master/pass/Underscores.jpeg", "genre": "", "source": "Pitchfork"}, {"title": "The Aquarium Drunkard Show: SIRIUS/XMU (7pm PST, Channel 35)", "note": "A late-night broadcast from a Los Angeles neighborhood, weirdly welcoming, like tuning into a radio signal from a friend's cluttered garage.", "url": "https://aquariumdrunkard.com/2026/12/09/the-aquarium-drunkard-show-sirius-xmu-7pm-pst-channel-35-156/", "cover": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/11/savadota_riga013-1.jpeg", "genre": "", "source": "Aquarium Drunkard"}, {"title": "Boris With Michio Kurihara :: Live At Fever 20181229", "note": "Crushing, hypnotic Japanese psych that swells and dissolves like a storm rolling over a dark, neon-lit stage.", "url": "https://aquariumdrunkard.com/2026/12/04/boris-with-michio-kurihara-live-at-fever-20181229/", "cover": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/cvbnm.jpg", "genre": "", "source": "Aquarium Drunkard"}, {"title": "Warehouse: Songs and Stories At 40 \u2013 A Premature End to an Era of Possibilities", "note": "A melancholy, reflective revisit to a sprawling punk record that feels like the last bright flicker before a band's long goodbye.", "url": "https://aquariumdrunkard.com/2026/12/03/warehouse-songs-and-stories-at-40-a-premature-end-to-an-era-of-possibilities/", "cover": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/images.jpg", "genre": "", "source": "Aquarium Drunkard"}, {"title": "Dune: Part Three Review: A Technical Masterpiece In Need of Some Heart", "note": "Sweeping desert visuals and thunderous sound design, but the emotional heart stays buried under the sand, leaving a cool, awe-struck distance.", "url": "https://consequence.net/2026/12/dune-part-three-review-denis-villeneuve/", "cover": "https://consequence.net/wp-content/uploads/2026/12/dune-part-three-timothee-chalamet_427274.jpg?quality=80", "genre": "", "source": "Consequence"}, {"title": "Fyre Fest Returning in 2027 Without Billy McFarland\u2019s Involvement", "note": "A fresh wave of chaotic, sun-soaked hype with a darkly comic aftertaste, like a sequel nobody asked for but everyone will be watching.", "url": "https://consequence.net/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland/", "cover": "https://consequence.net/wp-content/uploads/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland.jpg?quality=80", "genre": "", "source": "Consequence"}], "videos": [{"title": "Marine Biologist Answers Deep Sea Questions", "note": "Marine biologist David Gruber takes on a set of audience-submitted deep-sea questions, including what lives in the deepest parts of the ocean and why animals on the seafloor have eyes at all. It's a practical pick if you want quick, expert answers to specific curiosities rather than a general documentary overview. At about 17 minutes, it's a tight watch.", "video_id": "UinjqyICyZ0", "channel": "WIRED"}, {"title": "Japanese moon bear scales a mountain with its extraordinary curved claws | Animal Instincts", "note": "This short clip follows a mother Japanese moon bear and her cubs as they climb through the Ashio Mountain Range, a region that was heavily mined and has since regrown into forest. The story of how the landscape recovered and drew back one of Japan's most elusive animals gives the footage more weight than a typical wildlife clip. At under five minutes, it's an easy, focused watch.", "video_id": "2V0Qr8KnmcM", "channel": "DOKBOX"}, {"title": "The REAL reason China built so much", "note": "Johnny Harris starts from the assumption that China's infrastructure boom is simply the result of top-down authority, then sets out to test whether the real explanation is more interesting. The video is long at about 50 minutes, but he links his full source list in the description, so you can check his claims as you go. It's best suited to viewers who want a researched argument rather than a quick hot take.", "video_id": "axRhjqd-rus", "channel": "Johnny Harris"}, {"title": "How to Make ANY Knife Razor Sharp", "note": "TriggTube breaks down the anatomy of a sharp blade and then walks through four distinct sharpening stages, so you come away with a repeatable process rather than just tips. He's candid about his preferred tool, the HORL rolling sharpener, which he's tested against many other systems. It's a useful watch for home cooks who want to sharpen their own knives properly.", "video_id": "zvLVm2TbqOM", "channel": "TriggTube"}], "good_news": [{"title": "Good News in History, November 26", "note": "Looking back at past days when people made real progress is a useful reminder that change has happened before and can happen again. It's a steadying way to start the week.", "url": "https://www.goodnewsnetwork.org/events061125-2/", "cover": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg", "source": "Good News Network"}, {"title": "A 1996 ad tried to predict the crazy high prices in 2026. It got one of them right.", "note": "A 1996 ad guessing at 2026 prices and landing one prediction is a light, humbling reminder that the future is hard to forecast, and that the things we worry about may not unfold as we fear. It's a small reason to take the headlines a little less seriously.", "url": "https://www.upworthy.com/pn-1996-ad-predicted-2026-prices-burger-car-scorecard/", "cover": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/car-sticker-price.png?w=1200\u0026quality=82", "source": "Upworthy"}, {"title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike", "note": "Heat insurance that pays workers to stay home during dangerous temperatures treats extreme weather as the real risk it is, and gives people a way to protect their health without losing their income. As heatwaves grow more common, it's a practical model that could keep many workers safer.", "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/", "cover": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Salt-Pan-workers-in-Gujarat-have-to-work-in-the-open-without-any-shade-to-harvest-salt.-Pic-courtesy-SEWA.jpg", "source": "Reasons to be Cheerful"}, {"title": "5 small habits that keep holiday stress in check", "note": "Simple, sustainable habits offer a realistic way to ease the pressure of the holiday season without overhauling your life. Small changes like these can make the busy weeks feel calmer and more enjoyable.", "url": "https://www.optimistdaily.com/2026/12/5-small-habits-that-keep-holiday-stress-in-check/", "cover": "https://www.optimistdaily.com/wp-content/uploads/young-man-sits-table-warm-Depositphotos_757732038_S.jpg", "source": "The Optimist Daily"}], "discovery": [{"title": "Stone Knoll Henge in Chapel Hill, North Carolina", "note": "A stone henge tucked behind a North Carolina subdivision, built by an architect who believed neighborhoods should invite stillness as much as homes. It is the sort of quiet ritual that makes you wonder who else was meant to gather there.", "url": "https://www.atlasobscura.com/places/stone-knoll-henge", "cover": "https://img.atlasobscura.com/E57gJigrG6LulWE8E73LDcpd2KzaTPqcb4k9_nAXe9o/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wZWU0/YzNkYy03ZDQzLTRi/MWYtOTU1Zi1iMDU5/Y2E5MjljMGM5OTJm/NTQzNzYyZjI5YzZl/NDBfU3RvbmVfS25v/bGwsX2FrYV9fSGFy/dGxleWhlbmdlLF9f/Tm9ydGhfQ2Fyb2xp/bmEuanBn.jpg", "source": "Atlas Obscura", "cat": "History"}, {"title": "38 Oxley Road in Singapore, Singapore", "note": "Singapore's founding father once lived at 38 Oxley Road, now a national monument, yet the house has been caught in a family dispute over its future. It is a rare case of a nation's origin story being argued over in its own front yard.", "url": "https://www.atlasobscura.com/places/38-oxley-road", "cover": "https://img.atlasobscura.com/zP9T2daINEqiEoDmj1Oq7BG73s6_pokIWt__iv1kMlY/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83NjM2/MGRmOS1kMmZlLTQz/YzAtYTA0MS1hZGJl/YTBlZjY5ZjFkMTcz/ODIxOGY0Y2EyMDUx/YTlfSU1HXzgyMTQu/Q1IyLmpwZw.jpg", "source": "Atlas Obscura", "cat": "History"}, {"title": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery", "note": "A museum has rebuilt a quarter century of internet art as a sprawling desktop, so visitors wander through browser windows made of brick and light. It is a strangely fitting way to haunt a gallery with the ghosts of old web pages.", "url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/", "cover": "https://th-thumbnailer.cdn-si-edu.com/wuEMkeBDuLpe7zzbWqqNZnAHaBg=/fit-in/1600x0/filters:focal(1072x786:1073x787)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/7f/f27f7361-1752-48d5-9a4a-c5356697e845/wmaa188186_26_artport_collage_0713.png", "source": "Smithsonian", "cat": "History"}, {"title": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever", "note": "A gilded saber carried through the battle of Marengo has stayed in one family for two centuries, and it is about to leave them for the first time. Few objects keep their secrets so elegantly, or sell for so much.", "url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/", "cover": "https://th-thumbnailer.cdn-si-edu.com/_9m0J5AvNgCZifxn858bTHoLMJA=/fit-in/1600x0/filters:focal(400x305:401x306)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/bd/ccbda604-7417-427c-851d-19b1d5924f5f/n3.jfif", "source": "Smithsonian", "cat": "History"}, {"title": "Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits", "note": "Alfred Stieglitz turned his cloud photographs into self-portraits, treating the sky as a mirror for the mind. Standing before them, you may find the weather looking back at you.", "url": "https://www.smithsonianmag.com/arts-culture/clouds-have-inspired-great-artists-for-centuries-this-photographer-turned-his-snapshots-of-them-into-stunning-self-portraits-180990009/", "cover": "https://th-thumbnailer.cdn-si-edu.com/QH8juVrULv5iwmpltU-JyJraqiU=/fit-in/1600x0/filters:focal(2700x2134:2701x2135)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/10/bb/10bb502c-bf32-4f03-99c3-1dcc006194a7/equivalent_alfred_stieglitz_1924_chasing_clouds_1.jpg", "source": "Smithsonian", "cat": "History"}, {"title": "AI found a weakness in internet security. Here\u2019s what that could mean", "note": "Researchers have reportedly found a crack in the encryption that guards much of the internet, and the suspicion lands on elliptic curves. The unsettling part is how little is public, which leaves the locks of our digital lives quietly uncertain.", "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data", "cover": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_EC_ellipticcurve_main.jpg", "source": "Science News", "cat": "Science"}, {"title": "13 Retro Diners Serving Up Classic Americana", "note": "Some diners have been serving hash browns since the 1939 World's Fair, and a few still carry the kitsch of Route 66 in every booth. Their reliability is the real marvel, a steady comfort that has outlasted nearly everything around it.", "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana", "cover": "https://img.atlasobscura.com/PCmaN0IT9UaInLJpzm72LImUFROHjc88T5zbJXXzqpI/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9iNzNlN2I3OC03/MGZkLTQ0NDEtYWE0/Ny1iZWRiNGY3YmQx/MDI5ZThlZTUwYTEx/OWY1OGRmODBfU2Ny/ZWVuc2hvdCAyMDI2/LTEyLTAxIGF0IDEy/LjMyLjE0IFBNLnBu/Zw.png", "source": "Atlas Obscura", "cat": "History"}, {"title": "Chasing Auroras in Northern Alberta", "note": "Northern Alberta's auroras unfurl in green and luminous blue curtains that seem to vanish and then quietly return. The author's childhood memory of them makes the sky feel like something you once knew by heart.", "url": "https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta", "cover": "https://img.atlasobscura.com/oQrrhY7VjHQw2ELrserfTikyzlnFsi1VBwACCGCJLEc/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kYjNjYmFhYy0w/MmIzLTQ0OGYtODhm/My02YjlhYzlkZTAw/MzQ1NDYwN2VhMTBi/NjYxNTc4MzZfYTI0/LTAzNjI1NC5qcGc.jpg", "source": "Atlas Obscura", "cat": "History"}, {"title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem", "note": "A dormant corner of mathematical physics has stirred back to life, with AI helping crack part of the Yang-Mills millennium problem. The researchers are not just solving puzzles but rebuilding their own methods as they go.", "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/", "cover": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg", "source": "Quanta Magazine", "cat": "Science"}, {"title": "Sangmin Oh\u2019s Monumental Textile Installation Highlights Hidden Labor in Luxembourg", "note": "In a 17th-century Luxembourg abbey courtyard, Sangmin Oh has hung monumental textiles that bring forgotten labor back into view. The cloth seems to remember the hands that once made it.", "url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/", "cover": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg", "source": "Colossal", "cat": "History"}, {"title": "Niche and Notable: Colossal\u2019s Must-Read Books of 2026", "note": "Colossal's nine picks for 2026 are niche in the best sense, the kind of books that linger in the mind long after the last page. Consider this a quiet invitation to a well-chosen shelf.", "url": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026/", "cover": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/2-960x540.png", "source": "Colossal", "cat": "History"}], "larder": {"recipe": {"title": "Holiday Baking Beyond Cookies", "note": "Gather your mixing bowls for this cozy round-up of winter bakes beyond cookies, where the ultra fragrant gingerbread cake alone is reason enough to preheat the oven.", "url": "https://www.101cookbooks.com/holiday-baking-beyond-cookies/", "cover": "https://images.101cookbooks.com/holiday-baking-ideas-h.jpg?w=680", "source": "101 Cookbooks"}, "news": [{"title": "I Tried Everything at Sam\u2019s Club\u2019s Food Court and Found My New Favorite Snack (It\u2019s Just $1)", "note": "Proof that a great find doesn't need a fancy price tag, this Sam's Club food court discovery is a delightfully thrifty read for anyone who appreciates a bargain with a bite.", "url": "https://www.thekitchn.com/sams-club-cafe-review-23838810?utm_source=RSS\u0026utm_medium=feed\u0026utm_campaign=Category%2FChannel%3A+main", "cover": "", "source": "The Kitchn"}, {"title": "Comedian Heather McMahan\u2019s Hottest Takes About Dining in Las Vegas", "note": "Comedian Heather McMahan pulls up a chair at Peter Luger in Caesars Palace, and her candid take on Las Vegas dining makes for a lively, laugh-filled lunch companion.", "url": "https://www.eater.com/food-culture/1007916/comedian-heather-mcmahan-las-vegas-peter-luger-steak-house-lunch", "cover": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/EAT_LDL_013_THUMB_SYN.jpg?quality=90\u0026strip=all\u0026crop=0%2C3.4613147178592%2C100%2C93.077370564282\u0026w=1200", "source": "Eater"}, {"title": "Frosted Sugar Cookie Gretas", "note": "Named for Milk Bar pastry chef Christina Tosi's mom, these cakelike frosted sugar cookie gretas are a charming bit of baking history that's as easy to love as they are to make.", "url": "https://www.saveur.com/recipes/frosted-sugar-cookie-gretas/", "cover": "https://www.saveur.com/uploads/2026/12/photo-scott-semler_food-styling-jason-schreiber_prop-styling-maggie-dimarco_.20261013_Saveur_Holiday_03-Frosted-Sugar-Cookie-Gretas_0215-scaled.jpg?auto=webp\u0026width=1600\u0026height=2000", "source": "Saveur"}]}}</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const $ = (s,r=document)=>r.querySelector(s);
+const ARR = '<span class="arr">&rarr;</span>';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function safeUrl(u){try{const p=new URL(u,location.href);return ['http:','https:','mailto:'].includes(p.protocol)?p.href:'#';}catch(e){return '#';}}
+function ytThumb(id){return 'https://img.youtube.com/vi/'+id+'/mqdefault.jpg';}
+function ytWatch(id){return 'https://www.youtube.com/watch?v='+id;}
+
+// Swap a broken cover for the tinted placeholder. Publisher covers rot, and the
+// placeholder was only ever reachable when the URL was EMPTY — a present-but-404
+// URL showed the browser's broken-image glyph inside a gilt-bordered card.
+// Deliberately a named function called from onerror="imgFail(this)": the last
+// attempt at this put an escaped quote inside a JS string inside this Python
+// template, which broke the whole inline script and blanked every edition.
+function imgFail(img){
+  var box = img.parentNode;
+  if(!box) return;
+  var tone = img.getAttribute('data-tone') || '0';
+  var label = img.getAttribute('data-label') || '';
+  var play = box.querySelector('.play');
+  box.className = 'cv img t' + tone;
+  box.setAttribute('data-label', label);
+  box.innerHTML = play ? '<span class="play"></span>' : '';
+}
+
+function cover(url,tone,label,play){
+  const p = play?'<span class="play"></span>':'';
+  if(url) return '<div class="cv photo"><img src="'+esc(safeUrl(url))+'" alt="" loading="lazy"'
+    +' data-tone="'+esc(String(tone))+'" data-label="'+esc(label)+'" onerror="imgFail(this)">'+p+'</div>';
+  return '<div class="cv img t'+tone+'" data-label="'+label+'">'+p+'</div>';
+}
+
+// Masthead meta + Fern note
+(function(){
+  const bits=[];
+  bits.push(DATA.is_am?'Gathered at dawn':'Gathered at dusk');
+  // '1 tracks' / '1 films' — build_grove already gets this right.
+  if(DATA.music.length) bits.push(DATA.music.length+(DATA.music.length===1?' track':' tracks'));
+  if(DATA.videos.length) bits.push(DATA.videos.length+(DATA.videos.length===1?' film':' films'));
+  const extra=DATA.good_news.length+DATA.discovery.length;
+  if(extra) bits.push(extra+' stories &amp; finds');
+  $('#meta').innerHTML = bits.map((b,i)=>(i?'<span class="dot"></span>':'')+'<span>'+b+'</span>').join('');
+  if(DATA.greeting){
+    // The template already prints "Yours, Fern", so a greeting that signs itself
+    // off read "…take it slowly, Fern Yours, Fern" on the web while the email
+    // (which strips it) read correctly.
+    var g = String(DATA.greeting).trim();
+    ['Yours, Fern','— Fern','- Fern','Fern'].some(function(t){
+      if(g.slice(-t.length) === t){ g = g.slice(0, -t.length).replace(/[\s,—-]+$/,''); return true; }
+      return false;
+    });
+    if(g){ $('#greeting').textContent = g; $('#fern').style.display=''; }
+  }
+  // Morning-only, live edition only: reveal the self-updating "This day in history"
+  // link. Hidden on archived /editions/ pages so old editions don't link to *today*.
+  if(DATA.is_am && !/\/editions\//.test(location.pathname)) $('#history-link').style.display='';
+})();
+
+// Archived editions live in /editions/: point the footer links back up a level.
+(function(){
+  if(!/\/editions\//.test(location.pathname)) return;
+  document.querySelectorAll('#footer-links a').forEach(function(a){
+    a.setAttribute('href', '../' + a.getAttribute('href').replace(/^\.\//,''));
+  });
+})();
+
+// Hero feature = first video
+(function(){
+  const v = DATA.videos[0]; if(!v) return;
+  const kick = "Today's opening" + (v.channel?' &nbsp;&middot;&nbsp; '+esc(v.channel):'');
+  // A property assignment, not markup: esc() here turns & into &amp; and the
+  // browser does not decode it back, corrupting any URL with a query string.
+  $('#hero').href = v.video_id?safeUrl(ytWatch(v.video_id)):'#';
+  $('#hero').innerHTML =
+    '<div class="cell">'+(v.video_id
+        ? '<div class="photo" style="height:100%"><img src="'+esc(safeUrl(ytThumb(v.video_id)))+'" alt=""><span class="play"></span></div>'
+        : '<div class="img t3" data-label="Video still" style="height:100%"><span class="play"></span></div>')+'</div>'
+    + '<div class="hero-text"><div class="eyebrow orn">'+kick+'</div><h2>'+esc(v.title)+'</h2>'
+    + '<p>'+esc(v.note)+'</p><span class="textlink">Watch the film '+ARR+'</span></div>';
+  $('#hero-wrap').style.display='';
+})();
+
+// One Good Read = a single featured essay
+(function(){
+  const r = DATA.featured_read; if(!r || !r.title) return;
+  $('#read').href = safeUrl(r.url);   // property, not markup — no esc()
+  $('#read').innerHTML =
+    '<div class="cell read-cover">'+(r.cover
+        ? '<div class="photo" style="height:100%"><img src="'+esc(safeUrl(r.cover))+'" alt="" loading="lazy"></div>'
+        : '<div class="img t1" data-label="One Good Read" style="height:100%"></div>')+'</div>'
+    + '<div class="hero-text"><div class="eyebrow orn">One Good Read'+(r.source?' &nbsp;&middot;&nbsp; '+esc(r.source):'')+'</div>'
+    + '<h2>'+esc(r.title)+'</h2><p>'+esc(r.note)+'</p>'
+    + '<span class="textlink">Read the essay '+ARR+'</span></div>';
+  $('#read-wrap').style.display='';
+})();
+
+// Tabs
+const TABS=[{k:'music',l:'Soundtrack'},{k:'watch',l:'Watch'},{k:'good_news',l:'Good News'},{k:'discovery',l:'Archives'}];
+if(DATA.reads && DATA.reads.length) TABS.push({k:'reads',l:'Reads'});
+if(DATA.larder && ((DATA.larder.recipe)||(DATA.larder.news&&DATA.larder.news.length))) TABS.push({k:'larder',l:'The Larder'});
+const tabsEl=$('#tabs');
+TABS.forEach((t,i)=>{
+  const b=document.createElement('button');
+  b.className='tab'+(i===0?' active':'');
+  b.innerHTML='<span class="ix">0'+(i+1)+'</span>'+t.l;
+  b.onclick=()=>{
+    document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.dataset.panel===t.k));
+    const top=$('#tabbar').getBoundingClientRect().top+window.scrollY;
+    if(window.scrollY>top) window.scrollTo({top:top,behavior:'smooth'});
+  };
+  tabsEl.appendChild(b);
+});
+
+// Music + genre filter
+const GENRES=[...new Set(DATA.music.map(m=>m.genre).filter(Boolean))];
+let activeGenre=null;
+function renderGenres(){
+  const all=[{g:null,l:'All'}].concat(GENRES.map(g=>({g,l:g})));
+  $('#genres').innerHTML=all.map(x=>'<button class="chip'+(x.g===activeGenre?' active':'')+'" data-g="'+esc(x.g||'')+'">'+esc(x.l)+'</button>').join('');
+  $('#genres').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{activeGenre=c.dataset.g||null;renderGenres();renderMusic();});
+  if(!GENRES.length) $('#genres').innerHTML='';
+}
+function renderMusic(){
+  const items=activeGenre?DATA.music.filter(m=>m.genre===activeGenre):DATA.music;
+  $('#music-grid').innerHTML=items.length?items.map((m,i)=>
+    '<a class="card music" href="'+esc(safeUrl(m.url))+'" target="_blank" rel="noopener">'+cover(m.cover,i%4,'Album cover',false)
+    +'<div class="meta-line"><span>'+esc(m.source||'Music')+'</span>'+(m.genre?'<span class="sep">&middot;</span><span>'+esc(m.genre)+'</span>':'')+'</div>'
+    +'<h4>'+esc(m.title)+'</h4><div class="note">'+esc(m.note)+'</div><span class="go">Listen '+ARR+'</span></a>').join('')
+    :'<div class="empty">No tracks in this edition.</div>';
+}
+$('#watch-grid').innerHTML=DATA.videos.length?DATA.videos.map((v,i)=>
+  '<a class="card watch" href="'+(v.video_id?esc(safeUrl(ytWatch(v.video_id))):'#')+'" target="_blank" rel="noopener">'+cover(v.video_id?ytThumb(v.video_id):'',i%4,'Video still',true)
+  +'<div class="meta-line"><span>'+esc(v.channel||'Video')+'</span></div>'
+  +'<h4>'+esc(v.title)+'</h4><div class="note">'+esc(v.note)+'</div><span class="go">Watch '+ARR+'</span></a>').join('')
+  :'<div class="empty">No films in this edition.</div>';
+$('#good_news-grid').innerHTML=DATA.good_news.length?DATA.good_news.map((g,i)=>
+  '<a class="card read" href="'+esc(safeUrl(g.url))+'" target="_blank" rel="noopener">'+cover(g.cover,i%4,'Feature image',false)
+  +'<div class="meta-line"><span>'+esc(g.source||'Good News')+'</span></div>'
+  +'<h4>'+esc(g.title)+'</h4><div class="note">'+esc(g.note)+'</div><span class="go">Read the story '+ARR+'</span></a>').join('')
+  :'<div class="empty">Nothing here in this edition.</div>';
+$('#discovery-grid').innerHTML=DATA.discovery.length?DATA.discovery.map((d,i)=>
+  '<a class="card read" href="'+esc(safeUrl(d.url))+'" target="_blank" rel="noopener">'+cover(d.cover,i%4,'Feature image',false)
+  +'<div class="meta-line">'+(d.cat?'<span class="badge">'+esc(d.cat)+'</span>':'')+'<span>'+esc(d.source||'')+'</span></div>'
+  +'<h4>'+esc(d.title)+'</h4><div class="note">'+esc(d.note)+'</div><span class="go">Read the story '+ARR+'</span></a>').join('')
+  :'<div class="empty">Nothing here in this edition.</div>';
+$('#reads-grid').innerHTML=(DATA.reads&&DATA.reads.length)?DATA.reads.map((r,i)=>
+  '<a class="card read" href="'+esc(safeUrl(r.url))+'" target="_blank" rel="noopener">'+cover(r.cover,i%4,'Essay image',false)
+  +'<div class="meta-line"><span>'+esc(r.source||'Essay')+'</span></div>'
+  +'<h4>'+esc(r.title)+'</h4><div class="note">'+esc(r.note)+'</div><span class="go">Read the essay '+ARR+'</span></a>').join('')
+  :'<div class="empty">Nothing here in this edition.</div>';
+
+// The Larder — the recipe (badged) first, then food news (morning only)
+(function(){
+  const L=DATA.larder; if(!L) return;
+  const items=[];
+  if(L.recipe && L.recipe.title) items.push({...L.recipe, _recipe:true});
+  (L.news||[]).forEach(n=>items.push(n));
+  if(!items.length) return;
+  $('#larder-grid').innerHTML=items.map((it,i)=>
+    '<a class="card read" href="'+esc(safeUrl(it.url))+'" target="_blank" rel="noopener">'+cover(it.cover,i%4,'Food image',false)
+    +'<div class="meta-line">'+(it._recipe?'<span class="badge">Recipe</span>':'')+'<span>'+esc(it.source||'')+'</span></div>'
+    +'<h4>'+esc(it.title)+'</h4><div class="note">'+esc(it.note)+'</div>'
+    +'<span class="go">'+(it._recipe?'Get the recipe ':'Read ')+ARR+'</span></a>').join('');
+})();
+
+renderGenres(); renderMusic();
+
+// FIP live radio — lazy-created stream, toggled by the brass button
+const RADIO_SRC='https://icecast.radiofrance.fr/fip-midfi.mp3';
+let radio=null;
+$('#radio-play').onclick=()=>{
+  if(!radio){ radio=new Audio(RADIO_SRC); radio.preload='none'; }
+  if(radio.paused){
+    radio.play();
+    $('#radio-play').innerHTML='&#9646;&#9646;';
+    $('#radio-play').style.paddingLeft='0';
+    document.body.classList.add('radio-on');
+  } else {
+    radio.pause();
+    $('#radio-play').innerHTML='&#9654;';
+    $('#radio-play').style.paddingLeft='3px';
+    document.body.classList.remove('radio-on');
+  }
+};
+
+</script>
+</body>
+</html>
