@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:27:31.293484+01:00",
+ "generated_at": "2026-12-14T06:58:13.018120+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,438 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim",
+   "note": "A flashpoint of controversy hangs over the air like a tense, unresolved chord, with the concert's postponement leaving the room in uneasy silence.",
+   "url": "https://stereogum.com/2539636/azealia-banks-nyc-concert-postponed-over-comments-about-subway-attack-victim/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Screenshot-2026-12-13-at-10.31.12-PM.png?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Killers Guitarist’s Wife And Baby Escape Armed Intruders, Weeks After His Major Stroke",
+   "note": "A jolt of fear and fragility cuts through the scene, the kind of shadowy unease that lingers long after the headlines fade.",
+   "url": "https://stereogum.com/2539571/killers-guitarists-wife-and-baby-escape-armed-intruders-weeks-after-his-major-stroke/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/11/GettyImages-2245736787.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "SNL: Slayyyter Attempts Cleaned-Up “Crank” Lyrics, Mick Jagger Plays Jesus’ Grandma",
+   "note": "Late-night TV chaos with a giggly, irreverent edge, like a sketch that's crashing gleefully through its own rulebook.",
+   "url": "https://www.youtube.com/embed/rN68AbNxdOQ",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/image-hd-3.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+   "note": "A raw, fuzzed-out wail from the Pacific Northwest, bittersweet with the weight of a legend's final bow.",
+   "url": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+   "image": "https://media.pitchfork.com/photos/6b1ee5bfdbd46872d70085ea/master/pass/GettyImages-1222967254.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+   "note": "A smoky, star-studded steakhouse night where legends trade riffs like old friends swapping stories over late-night whiskey.",
+   "url": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+   "image": "https://media.pitchfork.com/photos/6b1ecfcb657d0c9eba1af8c9/master/pass/MixCollage-13-Dec-2026-12-00-PM-566.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Journey Drummer Deen Castronovo Dead at 62 After Collapsing at Private Event",
+   "note": "A sudden, heavy silence falls over the rock arena, the kind that leaves fans staring at the empty drum kit in disbelief.",
+   "url": "https://consequence.net/2026/12/journey-drummer-deen-castronovo-dead-at-62/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Deen-Castronovo.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
+   "note": "Snarling, sweat-soaked garage rock fades into a solemn hush, honoring the primal swagger of a band that rewired punk's DNA.",
+   "url": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Gerry-Roslie.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Tracy Marander, Ex-Girlfriend of Kurt Cobain Who Took the Photograph on Nirvana’s Bleach, Dead at 61",
+   "note": "A faded Polaroid of grunge's early days, tinged with melancholy as a quiet figure behind the lens is finally remembered.",
+   "url": "https://consequence.net/2026/12/tracy-marander-dies/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Bleach-cover.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Westerlies & Vuyo Sotashe Take Maria Schneider’s Winter Morning Walks to New York",
+   "note": "Crisp winter air and brass that glows like frost-lit sunlight, weaving an unhurried walk through snowy streets toward a bold new city.",
+   "url": "https://www.jazztimes.com/features/profiles/the-westerlies-vuyo-sotashe-take-maria-schneiders-winter-morning-walks-to-new-york/",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/The-Westerlies-Vuyo-Sotashe-6-by-Kevin-Condon-sm.jpg",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The 30 Best Jazz Albums of 2026",
+   "note": "A sprawling, late-night listening marathon where bold big bands, hushed chamber rooms, and fearless improvisers all beckon from the record shelf.",
+   "url": "https://bandcamp.com/EmbeddedPlayer/album=1965813505/size=large/bgcol=ffffff/linkcol=e99708/tracklist=false/transparent=true/",
+   "image": "https://www.youtube.com/embed/brgN0MJIvrM",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Moby, ‘Miami Vice’, and the Poetry of Loss",
+   "note": "A hazy, neon-drenched ache where Patti LaBelle's velvet voice melts into Moby's glowing synths like dawn breaking over a sleepless Miami night.",
+   "url": "https://www.youtube.com/embed/T7Qg-t6LNFs",
+   "image": "https://www.youtube.com/embed/T7Qg-t6LNFs",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Romantic",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Pop Music Combined Art and Artifice in 2026",
+   "note": "Glittering pop stardom with its mask pulled half-off, bright and theatrical yet quietly honest about the person beneath the spotlight.",
+   "url": "https://www.youtube.com/embed/Thpnr2E6gMk",
+   "image": "https://www.youtube.com/embed/Thpnr2E6gMk",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Meet the Man Who Discovered Special Relativity, 20 Years Before Einstein",
+   "note": "This 89-minute livestream traces the work of Woldemar Voigt, whose 1887 paper on the Doppler principle anticipated transformation equations that later became central to special relativity, about two decades before Einstein. The creator links to a translation of the original paper, so you can check the claims against the source. It's a good pick if you want the historical story of how the theory was built, not just the name attached to it.",
+   "url": "https://www.youtube.com/watch?v=S5W5i1fUU0s",
+   "image": "https://img.youtube.com/vi/S5W5i1fUU0s/mqdefault.jpg",
+   "source": "Dialect",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why Muslims Give Away 2.5% of Their Wealth | Zakat Explained",
+   "note": "This 33-minute explainer covers zakat, the obligation to give 2.5% of qualifying wealth, including how it's calculated and who is eligible to give and receive. It also distinguishes zakat from voluntary sadaqah, a distinction that's often blurred in general coverage. Useful for anyone who wants a clear, practical overview of how the practice works in daily life.",
+   "url": "https://www.youtube.com/watch?v=VzPux1oU3fQ",
+   "image": "https://img.youtube.com/vi/VzPux1oU3fQ/mqdefault.jpg",
+   "source": "ReligionForBreakfast",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What Happens If You Put Two Mirrors in a Perfect Vacuum?",
+   "note": "This 52-minute video takes a counterintuitive thought experiment, two mirrors in a perfect vacuum, and explains why quantum field theory predicts they would attract each other, a result tied to the Casimir effect. The physics is laid out step by step, so you can follow the reasoning rather than just accept the conclusion. Good for viewers who like a concrete puzzle that reveals something surprising about empty space.",
+   "url": "https://www.youtube.com/watch?v=N15dFPZbGSc",
+   "image": "https://img.youtube.com/vi/N15dFPZbGSc/mqdefault.jpg",
+   "source": "Physics Explained",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "A BREAKDOWN of ALL Symbols, Easter Eggs, & Characters in The Hunger Games: Sunrise on the Reaping",
+   "note": "This 19-minute video essay goes through the symbols, easter eggs, and recurring motifs in Sunrise on the Reaping, and it's built for viewers who have already seen the film. The creator organizes the breakdown around the characters and themes of the story, which makes it easy to revisit scenes you may have missed. Expect spoilers for the movie's ending.",
+   "url": "https://www.youtube.com/watch?v=f1kcLTlHUmU",
+   "image": "https://img.youtube.com/vi/f1kcLTlHUmU/mqdefault.jpg",
+   "source": "Lucas Blue",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Massachusetts woman writes her own obituary, leaving her grieving family laughing at her wit",
+   "note": "A woman who faced the end of her life with humour and care gave her family a gift that turns grief into shared laughter. It is a reminder that people can keep their personality and warmth to the very last page.",
+   "url": "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/10/origin_ad01dc.jpg?w=900&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Boxers or briefs? What urologists want you to know before gifting",
+   "note": "Urologists sharing plain, practical advice about men's health is a small but real step toward talking openly about a subject many people avoid. Clearer information means more people can catch problems early and look after themselves.",
+   "url": "https://www.optimistdaily.com/2026/12/boxers-or-briefs-what-urologists-want-you-to-know-before-gifting/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/new-year-is-coming-present-Depositphotos_321038858_S.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "AO’s Most Viral Reddit Moments of 2026",
+   "note": "Somewhere between oyster-obsessed New Yorkers and umbrella shamers, the internet has quietly become the most eccentric archive of all. It seems even our strangest stories now need a crowd of strangers to make them feel real.",
+   "url": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
+   "image": "https://img.atlasobscura.com/_GIUntu8nCpcNIcwwXXz-5S0ZVjwgnvhW8_eYbFXh48/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy80YmU5MjJkYy1k/OGNhLTQ4MmEtYTNh/Zi00ZmM1Yjk4YTUw/YzMyNzQ3ZTliYTJi/NzZlMWIwMzlfZjJj/YzQ2MDM5NWY4NzY5/MDczX1JveWFsX0Nv/dXJ0c19vZl9KdXN0/aWNlXzIwMTMwNDE0/XzA2NS5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Sarah Chihaya, bibliophile and memoirist, has died at 44.",
+   "note": "Sarah Chihaya, the bookish memoirist, spent her last months after a rare diagnosis, and this obituary traces the life of a writer who made reading feel like a private conversation. Settle in for a tender, unhurried portrait of someone who loved books and wrote about them with rare generosity.",
+   "url": "https://lithub.com/sarah-chihaya-bibliophile-and-memoirist-has-died-at-44/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-27.png",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Shenzhen Summit Supplants Yalta",
+   "note": "Does a gathering in Shenzhen mark the moment the old postwar order gave way to something new? This essay asks what it would mean for a summit in China to take the place once held by Yalta, and it rewards a slow, attentive read for anyone curious about how power gets rearranged.",
+   "url": "https://www.noemamag.com/the-shenzhen-summit-supplants-yalta",
+   "image": "https://noemamag.imgix.net/2026/11/GettyImages-2305167190-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=f0e46a1da242bb71c69d506790a688d4",
+   "source": "Noema",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Americans Are Stuck Riding the Same Subway Car Together",
+   "note": "Most of us have sat in a subway car pretending not to notice the person beside us, and this essay asks whether that stance is the only choice we have. It offers a thoughtful alternative to both contempt and indifference, for anyone who has wondered how to share public space without giving up on each other.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/liang-new-york-subway-murder-reactions/689725/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "AI Has Resurrected the Wrong Writers",
+   "note": "In Russia, the voices of Gogol and Tolstoy have been rebuilt by artificial intelligence, and the author argues that this experiment calls for a sharper word than irony. It is a sharp, witty meditation on memory, state power, and what it means to hear dead writers speak again, perfect for a quiet evening with a cup of tea.",
+   "url": "https://www.theatlantic.com/books/2026/12/ai-tolstoy-does-not-want-you-use-ai/689660/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Why Don’t We Live in an Art Nouveau World?",
+   "note": "Why did Art Nouveau's sinuous, nature-soaked vision never take over our cities, and would we really want it to? This essay playfully pushes the question of how much beauty is too much, using Gaudí's Sagrada Família as its delightful test case. It is an ideal companion for anyone who has ever stood gape-mouthed before an overly ornate building.",
+   "url": "https://asteriskmag.com/issues/16/why-don-t-we-life-in-an-art-nouveau-world",
+   "image": "https://asteriskmag.com/media/pages/issues/16/why-don-t-we-life-in-an-art-nouveau-world/8662aa7dad-1793046098/art-nouveau-etienne-fortier-dubois-1600x900-crop-sharpen50.png",
+   "source": "Asterisk",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "playful",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Should women be kings?",
+   "note": "The throne, the essay argues, was designed around men who ruled through force, so what might women bring to it that men have not? Drawing on historical female rulers, Zachary Garfield considers whether their different styles of leadership are exactly what today's crises require. It is a bracing, thoughtful read for anyone who has wondered what power could look like if it were built differently.",
+   "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+   "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Roasted Vegetable Recipes",
+   "note": "Pull out the baking sheet and let these roasted vegetable recipes show you how a simple, patient oven can turn everyday produce into something warm, caramelised, and deeply comforting.",
+   "url": "https://www.101cookbooks.com/roasted-vegetable-recipes/",
+   "image": "https://images.101cookbooks.com/roasted-vegetable-recipes-h.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Tater Tot Casserole",
+   "note": "Tater tot casserole is having a well-deserved moment as the cozy weeknight win that still feels like a little celebration, and it's a crowd-pleaser for game day too.",
+   "url": "https://www.thekitchn.com/best-tater-tot-casserole-recipe-23860713?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The Best Gifts for Wine and Spirits Lovers",
+   "note": "Saveur's gift guide for wine and spirits lovers is a handy, pleasantly indulgent read for anyone hunting down something special for the drinker in their life.",
+   "url": "https://www.saveur.com/shopping-reviews/best-wine-spirits-gifts-2026/",
+   "image": "https://www.saveur.com/uploads/2026/12/gift_guide_26_wine.jpg?auto=webp",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "morning",
+   "edition": "2026-12-14-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
   {
    "section": "music",
    "title": "Bat For Lashes Unearths 2008 Demo Mashing Up “Daniel” & “Pearl’s Dream”",
