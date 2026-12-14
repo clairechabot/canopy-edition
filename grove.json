@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:58:13.018120+01:00",
+ "generated_at": "2026-12-14T17:27:15.186898+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,511 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Here are the top songs World Cafe played in 2026",
+   "note": "A sun-warmed playlist of the year's most-spun tracks, like flipping through a friend's favorite mixtape while the afternoon light stretches long.",
+   "url": "https://www.npr.org/sections/world-cafe/2026/12/14/nx-s1-6064044/the-top-songs-on-world-cafe-in-2026",
+   "image": "",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Tracy Marander, Who Shot Nirvana’s Bleach Cover And Inspired “About A Girl,” Dead At 61",
+   "note": "A quiet, bittersweet tribute to the unassuming photographer whose lens captured grunge's defining image and whose influence seeped into one of Nirvana's most tender songs.",
+   "url": "https://stereogum.com/2540729/tracy-marander-who-shot-nirvanas-bleach-cover-and-inspired-about-a-girl-dead-at-61/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Tracy-Marander.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Romantic",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sarah McLachlan Joins John Summit In LA",
+   "note": "Sparkling late-night energy where a dreamy alt-pop icon meets a festival-ready DJ under the glittering haze of Los Angeles.",
+   "url": "https://stereogum.com/2540665/sarah-mclachlan-joins-john-summit-in-la/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SnapInsta-Ai_4050808199019697924.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Clairo Discusses Newly Completed Fourth Album",
+   "note": "The sound of an artist exhaling after a long creative tunnel, with anticipation humming quietly beneath the good news.",
+   "url": "https://stereogum.com/2540661/clairo-discusses-newly-completed-fourth-album/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Clairo.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Inspire",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "FOUNDERS KEEPERS: Old man, I'm a Lot Like You Were",
+   "note": "A tender, wistful farewell with the weathered warmth of an old friend's letter, tinged with gratitude for the roads already traveled.",
+   "url": "https://nodepression.org/founders-keepers-old-man-im-a-lot-like-you-were/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Screenshot-2026-12-11-104846.png",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Romantic",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Aquarium Drunkard :: 2026 Year In Review",
+   "note": "A sprawling, lamplit scroll through a year's worth of discoveries, inviting you to get comfortable and wander through every crate-dug corner.",
+   "url": "https://aquariumdrunkard.com/2026/12/14/aquarium-drunkard-2026-year-in-review/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/ad-26.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Beastie Boys’ Ad-Rock Recalls How Seeing Sade Live Changed His Perspective on Performing",
+   "note": "A reflective backstage confession where hip-hop nostalgia meets the hush of a soul legend's stripped-down spell.",
+   "url": "https://www.youtube.com/embed/GHznoFf22fg",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Mike-D-and-Sade.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Earth, Wind & Fire Announce Summer 2027 US Tour",
+   "note": "Pure summer-sunshine euphoria, promising horns, funk grooves, and dancing shoes worn thin by the open road.",
+   "url": "https://consequence.net/2026/12/earth-wind-fire-2027-summer-tour/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Earth-Wind-Fire-2027-Summer-US-Tour.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Ed Maverick Announces Biggest Tour of His Career, Including Landmark US Dates",
+   "note": "A triumphant, marquee-lit celebration of a artist's biggest moment yet, with the sweep of iconic venues shimmering on the horizon.",
+   "url": "https://consequence.net/2026/12/ed-maverick-biggest-tour-us-dates/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Ed-Maverick-Announce-Biggest-Tour-Yet.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Energize",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Best Films of 2026",
+   "note": "A cozy, popcorn-scented scroll through a year of big-screen wonders, from festival buzz to monster-movie thrills and sweeping period romance.",
+   "url": "https://www.youtube.com/embed/2AxtdPvDojA",
+   "image": "https://www.youtube.com/embed/2AxtdPvDojA",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "cozy",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Pretty Lights Get Lit with a Dazzling Sonic Landscape",
+   "note": "Hypnotic, glowing psychedelia that feels like drifting through a neon-lit dreamscape where every beat blooms into color.",
+   "url": "https://sts9.bandcamp.com/track/beyond-right-now-pretty-lights-remix",
+   "image": "https://www.popmatters.com/wp-content/uploads/2026/12/Photo-Nov-21-2026-9-42-30-PM.webp",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Tips for Buying Fabric Online",
+   "note": "Bernadette Banner walks through practical tips for buying fabric online, covering the things you can't judge from a product photo. The video pairs with a free downloadable cheat sheet on her Patreon, and she credits a professional tailor, Dutch Tailorette, for expertise that shapes the advice. It's most useful if you sew and have been burned by a fabric order that didn't match its listing.",
+   "url": "https://www.youtube.com/watch?v=eqCEJEW-iEo",
+   "image": "https://img.youtube.com/vi/eqCEJEW-iEo/mqdefault.jpg",
+   "source": "Bernadette Banner",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Binary multiplier circuit",
+   "note": "This short video explains how early CPUs multiplied numbers using only an adder, a shifter, and a looping program, then shows the basic hardware multiplier circuit that replaced that workaround. The core idea is hardware compensating for software, or the reverse, which makes it a clear picture of why dedicated multiply instructions appeared. At about seven minutes, it's a focused watch for anyone curious how digital logic does arithmetic.",
+   "url": "https://www.youtube.com/watch?v=I-Wu36SQJIs",
+   "image": "https://img.youtube.com/vi/I-Wu36SQJIs/mqdefault.jpg",
+   "source": "Computer&Electronics",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I Survived Britain's Cheapest Sleeper Train | Ft. @CDawgVA",
+   "note": "Abroad in Japan's creator and his collaborator Connor take on a three-day UK trip anchored by the Caledonian Sleeper, one of Britain's cheapest overnight train options. The appeal is the rough, candid experience of a budget sleeper journey, from the cabin to the arrival, rather than a polished travel brochure. It suits viewers planning a UK rail trip or anyone who enjoys a low-budget travel story with a clear arc.",
+   "url": "https://www.youtube.com/watch?v=UO4X2oKmi68",
+   "image": "https://img.youtube.com/vi/UO4X2oKmi68/mqdefault.jpg",
+   "source": "Abroad in Japan",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I time travelled to the Blitz, London (1940)",
+   "note": "Chloe VS History takes a two-and-a-half-minute trip back to London during the Blitz in 1940, using a time-travel framing to make wartime history feel immediate. The format is quick enough to watch in one sitting, so it works as a concrete historical snapshot rather than a lecture. It's a good pick if you want a brief, visual introduction to life in wartime London.",
+   "url": "https://www.youtube.com/watch?v=SqjkqrCNTFk",
+   "image": "https://img.youtube.com/vi/SqjkqrCNTFk/mqdefault.jpg",
+   "source": "Chloe VS History",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Former Levi’s CEO Chip Bergh settled the debate on how often you should wash your jeans",
+   "note": "A former chief executive has weighed in on a small, everyday question with a simple, practical answer: wash your jeans less often. It is a modest reminder that fewer washes can save water, energy, and fabric, and that ordinary habits can quietly add up.",
+   "url": "https://www.upworthy.com/washing-jeans-debate-finally-solved-by-levis-ceo-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/09/origin-78105.jpg?w=980&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Why Teachers Are Bringing Food Into Classrooms",
+   "note": "Teachers bringing food into classrooms suggests a practical response to hungry kids, since a child who isn't running on empty is better able to learn. It's an encouraging sign of educators looking after the whole student, not just the lesson plan.",
+   "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_0369-2-scaled.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Australia passes a sweeping online safety law",
+   "note": "Australia's new law puts concrete obligations on online platforms to protect young people, showing that governments can act on harms that are often hard to regulate. Laws like this can set a useful example for other countries grappling with the same problems.",
+   "url": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/brunette-teen-looking-smart-phone-Depositphotos_784233762_S.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Historic Taftsville Covered Bridge in Woodstock, Vermont",
+   "note": "Three bridges on this site were swept away by floods before Solomon Emmons III stopped copying patented designs and built one his own way. The river may have been unimpressed by its predecessors, but this one has been standing since 1836.",
+   "url": "https://www.atlasobscura.com/places/historic-taftsville-covered-bridge",
+   "image": "https://img.atlasobscura.com/bJU4GHCfYDvuzsUmFeWYfudN3yFz4BxbofIwSTlPzEM/rt:fit/w:600/c:4032:2688:nowe:0:0/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yYWE3/MDdjYS1hM2M4LTQy/ZGItYjViYy0zODdl/NWU5YmIzNTEyNzdh/OGU3NGE4MThmMTRk/MTVfSU1HXzMwNzgu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "These Deep-Sea Snails Decorate Their Shells—and They're Very Picky About Their Accessories, Study Suggests",
+   "note": "Some deep-sea snails spend up to ten hours choosing which bits of the seafloor to attach to their shells, and each species seems to have its own taste. It's the most discerning interior decorating in the ocean.",
+   "url": "https://www.smithsonianmag.com/smart-news/these-deep-sea-snails-decorate-their-shells-and-theyre-very-picky-about-their-accessories-study-suggests-180990016/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/EcEHB0O4rZR7DsYjQsEa6eeYnzE=/fit-in/1600x0/filters:focal(1000x571:1001x572)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/5f/c05f9374-7dfe-42dc-b1ef-93188af5fdd2/fit-check-how-the-carrier-snail-carefully-dresses-itself-xenop-c50cbaa29076cbe5bee76ae0a85b36ca.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
+   "note": "Archaeologists spent years puzzling over doughy lumps in the Amazon before realizing they were loaves, and the baking tradition behind them is older and more independent than anyone assumed. Somewhere, a long-dead baker is having the last laugh.",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/oaLTwKDy8w8YSJ0PqPrk7FVzRoc=/fit-in/1600x0/filters:focal(1408x939:1409x940)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d1/70/d1705f2c-0e8a-4a43-be5e-51a83c4e5046/abc_ramal_manacapuru_2.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Shirley Jackson Wrote Some of the Most Disturbing, Beloved Tales of the 20th Century. The Only Recording of Her Voice That Still Exists Is a Reading of Two Chilling Short Stories",
+   "note": "Only one recording of Shirley Jackson's voice survives, a 1960 reading of \"The Lottery\" and \"The Daemon Lover.\" Hearing her calmly deliver those stories is a chill of its own.",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/shirley-jackson-wrote-some-of-the-most-disturbing-beloved-tales-of-the-20th-century-the-only-recording-of-her-voice-that-still-exists-is-a-reading-of-two-chilling-short-stories-180990041/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/3MWXeO5YySC1G3hq5Fhri3QVmns=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b5/89/b589639d-0399-4eec-91f2-28805f5ddefb/smithmag-shirley_jackson-1226.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The number of U.S. kids dying from drug overdoses has fallen sharply",
+   "note": "Adolescent fentanyl deaths peaked in 2023 and then fell by more than half, a rare bit of good news that deserves more attention than it gets. Behind every number is a young life that was kept.",
+   "url": "https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Quest for a Universal Antivenom",
+   "note": "Snakebites kill many people each year, partly because treatments are tailored to single species and are notoriously difficult to make. Synthetic antibodies might finally offer one remedy for venoms that have long outpaced our medicine.",
+   "url": "https://daily.jstor.org/the-quest-for-a-universal-antivenom/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/the_quest_for_a_universal_antivenom_alt_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "note": "AlQuraishi has watched AI remake his field from the inside, and his take on what \"understanding\" means when a model is right but unexplained is worth your time. It's a question scientists and mathematicians have been circling for a while now.",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
+   "source": "Quanta Magazine",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year",
+   "note": "From 3,700 entries, these winners capture the planet's most dramatic terrain with a clarity that makes you wonder why you ever bothered to leave the house. The scenery, it turns out, never needed a filter.",
+   "url": "https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/lpoty-6.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "wonder",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Six Gutenberg Revolutions in a Row",
+   "note": "Two science fiction writers take the printing press as their starting point and imagine six revolutions arriving back to back. It's a good companion for a quiet evening spent wondering how the future will be reshaped, and how often.",
+   "url": "https://asteriskmag.com/issues/16/six-gutenberg-revolutions-in-a-row",
+   "image": "https://asteriskmag.com/media/pages/issues/16/six-gutenberg-revolutions-in-a-row/f5a71cc21a-1792435854/gutenberg-revolutions-erkers-1600x900-crop-sharpen50.png",
+   "source": "Asterisk",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Do forests feel?",
+   "note": "Do trees that share signals with their kin and grow wise with age possess something we might call intelligence? This essay follows plant science to the edge of what Western thought is willing to call feeling, and it's worth an unhurried half-hour.",
+   "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+   "image": "https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "More Than 2 Million Camera-Trap Images Reveal Just How Rare This Bush Dog Is",
+   "note": "Across more than two million camera-trap images, this rare bush dog appears only in fleeting glimpses. The piece is a patient portrait of how hard a creature can be to catch, and why that difficulty is itself a kind of answer.",
+   "url": "https://nautil.us/more-than-2-million-camera-trap-images-reveal-just-how-rare-this-bush-dog-is-1287587/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/02-camera.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Are bedtime sounds actually helpful for getting to sleep?",
+   "note": "Do white-noise machines and carefully timed sounds really help us fall asleep, or do we just believe they do? Scientists are testing the hum of the bedside fan and a sonic 'pacemaker' to find out what the sleeping brain actually responds to.",
+   "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+   "image": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "Calm Down",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "You Can See Everything and the Single, Catastrophic Lie",
+   "note": "Some people are remembered for one enormous, cataclysmic lie, and that single falsehood can swallow the rest of their story. This essay asks what it means to be defined by a sentence, and it's a rich, slightly unsettling read for a reflective evening.",
+   "url": "https://www.theparisreview.org/blog/2026/12/14/liar-liar-you-can-see-everything-elizabeth-holmes/",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/ycse-eh-th.jpg",
+   "source": "The Paris Review",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "My Nights with the Lonely Crowd",
+   "note": "Ticketed literary salons promise a room full of kindred readers, but what exactly are we paying for when we buy a seat among strangers? This Longreads piece takes an honest, wry look at loneliness, community, and the price of belonging.",
+   "url": "https://longreads.com/2026/12/14/my-nights-with-the-lonely-crowd/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-14",
+   "ampm": "evening",
+   "edition": "2026-12-14-evening.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
   {
    "section": "music",
    "title": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim",
