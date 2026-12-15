@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:17:35.105450+01:00",
+ "generated_at": "2026-12-15T14:26:10.380191+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,446 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "NPR Music: 2026 in music",
+   "note": "A year-end roundup that feels like a friend pressing a stack of records into your hands and saying, 'You have to hear this one.'",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6067917/npr-music-2026-in-music",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Dutch Uncles – “Chosen”",
+   "note": "Quirky, jittery indie-pop that sounds like sunlight catching on a bicycle spoke on a restless afternoon.",
+   "url": "https://www.youtube.com/embed/68lXcXDpvfQ",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-14T125711.613.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "playful",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Journey Drummer Deen Castronovo Dead At 62",
+   "note": "A heavy, somber hush falls over the rock world as the thunder of a classic-rock backbeat goes silent far too soon.",
+   "url": "https://www.youtube.com/embed/T5O1Cstp32o",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-80175694.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Superdrag Split With Founding Drummer Don Coffey Jr.",
+   "note": "A quiet, bittersweet shift in a band's lineup, like the last familiar chair being pulled from a kitchen table.",
+   "url": "https://stereogum.com/2540742/superdrag-split-with-founding-drummer-don-coffey-jr/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Superdrag_de1fa0.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Wu-Tang Clan Make Good on Promise to Latin American Fans with Farewell Tour Dates",
+   "note": "Hall-of-Fame swagger meets a farewell promise, with the thrill of a crowd in Latin America already rising like a distant chant.",
+   "url": "https://consequence.net/2026/12/wu-tang-clan-latin-america-farewell-dates/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Wu-Tang-Clan-Latin-America-Farewell-Shows.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Olivia Rodrigo at Golden 1 Center: Set Times, Opener & Last-Minute Ticket Options",
+   "note": "Electric anticipation for a sold-out December night in Sacramento, where the arena lights are about to go down and the whole room starts screaming.",
+   "url": "https://consequence.net/2026/12/olivia-rodrigo-sacramento-golden-1-center-arena-ticket-deals-set-times-opener/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Olivia-Rodrigo.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Select LEGO Pokémon Sets Are Up to 25% Off Ahead of Christmas",
+   "note": "Cozy holiday shopping energy, with the glow of pint-sized Pikachus and a bargain-hunting thrill before the stockings are hung.",
+   "url": "https://consequence.net/2026/12/select-pokemon-lego-sets-up-to-25-off-ahead-of-christmas/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/pokemon-head.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The 10 Best Post-Punk Albums of 2026",
+   "note": "Jagged, restless guitars and throbbing basslines that feel like a sharp-tongued protest scrawled across a late-night subway wall.",
+   "url": "https://bandcamp.com/EmbeddedPlayer/album=1218833322/size=large/bgcol=ffffff/linkcol=e99708/tracklist=false/transparent=true/",
+   "image": "https://www.youtube.com/embed/7AwpsbQRgVI",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Energize",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The 15 Best Ambient Albums of 2026",
+   "note": "A slow, weightless drift through misty soundscapes, the kind of listening that makes a dim room feel like floating above still water.",
+   "url": "https://bandcamp.com/EmbeddedPlayer/album=3872548962/size=large/bgcol=ffffff/linkcol=e99708/tracklist=false/transparent=true/",
+   "image": "https://www.popmatters.com/wp-content/uploads/2026/12/The-15-Best-Ambient-Albums-of-2026-splash.webp",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Trouble with Being “Our Woman” in Giada Scodellaro’s ‘Ruins, Child’",
+   "note": "A tense, unsettling look at how a community's whispers can trap one woman, leaving you uneasy and questioning your own gaze.",
+   "url": "https://www.popmatters.com/giada-scodellaro-ruins-child",
+   "image": "https://www.popmatters.com/wp-content/uploads/2026/12/The-Trouble-with-Being-Our-Woman-in-Giada-Scodellaros-Ruins-Child-social.webp",
+   "source": "PopMatters",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Podcast 575: Big Fancy",
+   "note": "A warm, tinkering-in-the-workshop charm, where a homemade double-neck monster hums with the scrappy spirit of honky-tonk ingenuity.",
+   "url": "https://bigfancy.bandcamp.com/album/crushing-weight-of-bad-mistakes",
+   "image": "https://images.fretboardjournal.com/wp-content/uploads/2026/12/11172459/IMG_1815-2-scaled.jpeg",
+   "source": "Fretboard Journal",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Tribute: Evan Craig",
+   "note": "A bittersweet, reverent farewell to a craftsman whose handmade instruments still hum with the quiet devotion he poured into them.",
+   "url": "https://www.fretboardjournal.com/features/tribute-evan-craig/?utm_source=rss&utm_medium=rss&utm_campaign=tribute-evan-craig",
+   "image": "https://images.fretboardjournal.com/wp-content/uploads/2026/12/11082244/Evan-scaled.jpg",
+   "source": "Fretboard Journal",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "How to Grow Mushrooms in a Cereal Box (Zero Skills Needed)",
+   "note": "If you've ever wanted to try mushroom growing but assumed it needed special equipment, this shows a low-barrier method using a cereal box and oyster mushroom spawn. The 17-minute runtime gives you the full process from start to finish, so you can judge whether it's a weekend project you'd actually try. It's a practical pick for anyone with a kitchen, a bit of patience, and no growing experience.",
+   "url": "https://www.youtube.com/watch?v=U3XrXUG19Rg",
+   "image": "https://img.youtube.com/vi/U3XrXUG19Rg/mqdefault.jpg",
+   "source": "GrowVeg",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Most Complete Home Garden I've Ever Toured",
+   "note": "Erin from The Impatient Gardener walks through her Zone 5b/6a Wisconsin garden, so the tour is most useful if you garden in a similar cold-climate region and want to see how a dense, productive plot is laid out in practice. It's a real-world look at a fully developed home garden rather than a styled showcase. Take it as a source of layout and planting ideas you can adapt to your own space.",
+   "url": "https://www.youtube.com/watch?v=vVC6KtNOznM",
+   "image": "https://img.youtube.com/vi/vVC6KtNOznM/mqdefault.jpg",
+   "source": "Epic Gardening",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Most Misunderstood Idea in Flight",
+   "note": "Be Smart's host flew with the U.S. Navy Blue Angels, pulled 7.5 g's, and then built a wind tunnel to test how lift really works. The video targets a popular explanation of flight that the creator sets out to challenge, so expect myth-busting backed by experiments rather than a basic textbook recap. It's a strong pick if you enjoy watching a physics idea get tested hands-on.",
+   "url": "https://www.youtube.com/watch?v=qr57Gm67jQY",
+   "image": "https://img.youtube.com/vi/qr57Gm67jQY/mqdefault.jpg",
+   "source": "Be Smart",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Ultimate Gift Guide for People with Chronic Illness",
+   "note": "Jessica Kellgren-Fozard, who speaks from her own experience of chronic illness, shares a gift guide aimed at people who are living with long-term health conditions and the people who love them. Links for both UK and US shoppers are included in the description, which makes it easy to act on the suggestions. It's especially useful if you're stuck on what to buy someone whose needs are more specific than a typical gift list accounts for.",
+   "url": "https://www.youtube.com/watch?v=nLAN4nXGnjE",
+   "image": "https://img.youtube.com/vi/nLAN4nXGnjE/mqdefault.jpg",
+   "source": "Jessica Kellgren-Fozard",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+   "note": "A dingo mother who noticed her pup was trapped underground went looking for help and waved down a passing driver, who dug the youngster out. It is a small reminder that animals can communicate their needs to us when we are paying attention.",
+   "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Chris-Wallace@lakemaczoo.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "wonder"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Merriam-Webster pointed out the comma placement in ‘God Rest Ye Merry, Gentlemen’ and people are revolting",
+   "note": "A punctuation debate about an old Christmas carol might seem trivial, but it shows how many people still care deeply about language and carols that have been sung for centuries. Arguments over commas are a harmless way for people to stay engaged with shared traditions.",
+   "url": "https://www.upworthy.com/merriam-webster-pointed-out-the-comma-placement-in-god-rest-ye-merry-gentlemen-and-people-are-revolting/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/christmas-carolers-singing.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
+   "note": "Used cooking oil, which often ends up clogging drains or landfills, could be turned into soap that people use every day. Turning waste into something useful is a practical step toward a more circular household economy.",
+   "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/shutterstock_2154720265-scaled.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "The Maldives just confirmed one of only six known manta ray nurseries",
+   "note": "Scientists have confirmed one of only six known manta ray nurseries in the Maldives, a place where young rays can grow up in relative safety. Protecting these nursery grounds gives this vulnerable species a far better chance of recovering over the long term.",
+   "url": "https://www.optimistdaily.com/2026/12/the-maldives-just-confirmed-one-of-only-six-known-manta-ray-nurseries/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/manta-ray-and-deep-seafloor-Depositphotos_86539864_S.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "wonder",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
+   "note": "Mathematics has long been a quiet, patient craft, so it is strangely unsettling to watch machines sprint through its oldest riddles while the people who might have inherited them wonder if there is still a chair left at the table. The question underneath the spectacle is whether the next generation will be invited to solve anything at all.",
+   "url": "https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/Q0SilJR2nSwQzD7Z5ffuB70H9AA=/fit-in/1600x0/filters:focal(371x250:372x251)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e0/9a/e09a8763-c1e2-4472-8c71-88f92b9ccd62/smithmag-ai_and_math-12260v2.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "During Prohibition, the U.S. Government Laced Industrial Alcohol With Toxic Chemicals. Around 10,000 Americans Died From Drinking the Poisoned Booze",
+   "note": "The most chilling detail is that the poison was official policy: federal chemists deliberately spiked industrial alcohol to deter drinking, then watched bootleggers launder it into bottles of ordinary liquor. The government's antidote for thirst became one of the era's quietest mass tragedies, and the warning label was never meant for the people who drank it.",
+   "url": "https://www.smithsonianmag.com/history/during-prohibition-the-us-government-laced-industrial-alcohol-with-toxic-chemicals-around-10000-americans-died-from-drinking-the-poisoned-booze-180989991/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/ZjvEKKXOO9fSkSn27LVvU5WPSIw=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/40/57/4057e96a-e945-42e6-ba4a-4d0727682379/speakeasy.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Is This Book Trying to Trick Me?",
+   "note": "Once we could assume a sentence had a human on the other end; now every paragraph arrives with a faint question mark attached. This piece asks what that quiet suspicion is doing to our relationship with language, and it rewards a slow cup of tea.",
+   "url": "https://www.theatlantic.com/culture/2026/12/ai-reading-paranoia/689770/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Dream of an Aristotelian Machine",
+   "note": "What if teaching a machine to behave means cultivating character rather than writing rules? This essay traces how alignment researchers came to borrow Aristotle's virtue ethics, a turn that reveals as much about us as about the machines.",
+   "url": "https://asteriskmag.com/issues/16/the-dream-of-an-aristotelian-machine",
+   "image": "https://asteriskmag.com/media/pages/issues/16/the-dream-of-an-aristotelian-machine/8c952dae19-1792011422/virtue-ethics-daniel-bashir-1600x900-crop-sharpen50.png",
+   "source": "Asterisk",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Structural limits",
+   "note": "AlphaFold can show us what a protein looks like, but it cannot tell us why it folds that way. Gregor Greslehner pries apart prediction and understanding, a distinction easy to blur and rewarding to sit with.",
+   "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+   "image": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "This is How Far Mosquitoes Can Travel to Drink Your Blood",
+   "note": "How far will a mosquito travel for a meal? The answer is farther than most of us would like, and it matters for how we contain West Nile virus. It's a brisk, faintly itchy read for a summer afternoon.",
+   "url": "https://nautil.us/this-is-how-far-mosquitoes-can-travel-to-drink-your-blood-1287613/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2620706009.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "I think about birds",
+   "note": "Johanna Gustin's short film wanders from toxic dating coaches to courting birds and, eventually, to her own fear of dying alone. It is a tender, funny detour through the rabbit holes we tumble into when we are lonely and a little afraid.",
+   "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+   "image": "https://images.aeonmedia.co/images/bf65d95f-11a2-4220-994e-e204ec1db2e6/i-think-about-birds-landscape-full-size-v2.jpg?top=51&left=135&cropWidth=2368&cropHeight=1332&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "Romantic",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "My Whale Poem",
+   "note": "A poet discovers strangers on X declaring her poem machine-made, according to a detection tool called Pangram. This wry, wounded meditation asks what authorship means when the verdict comes from software, and it deserves your full attention.",
+   "url": "https://www.theparisreview.org/blog/2026/11/24/my-whale-poem-tao-lin/",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/11/screenshot-2026-11-20-at-122740.png",
+   "source": "The Paris Review",
+   "genre": "",
+   "date": "2026-12-15",
+   "ampm": "evening",
+   "edition": "2026-12-15-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "From Olivia Rodrigo to 'The Gilded Age,' these artists' holiday songs fit every taste",
