@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:28:11.360317+01:00",
+ "generated_at": "2026-12-17T00:32:22.679640+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,667 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+   "note": "A cozy, reflective rewind for the early-morning commute, like flipping through a favorite year's photo album with a cup of coffee going lukewarm.",
+   "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+156/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "2hollis – “Bounce”",
+   "note": "Bounce, from 2hollis, has the loose, springy swagger of a late-night walk where the sidewalk seems to pulse under your feet.",
+   "url": "https://stereogum.com/2542439/2hollis-bounce/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Bounce-cover-1.jpg?w=500",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "playful",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Theo Bleak – “Light In The Aisle”",
+   "note": "Theo Bleak's \"Light In The Aisle\" feels like a soft, hazy wander through fluorescent store lights at closing time, tender and a little melancholy.",
+   "url": "https://www.youtube.com/embed/I5eZqMpT_g0",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed_981375.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Romantic",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Hot Joy Announce Debut Album Passing Day: Hear “Mean Again”",
+   "note": "Hot Joy's \"Mean Again\" crackles with scrappy, sneering energy, like a dive-bar jolt that makes you want to shout along before you've learned the words.",
+   "url": "https://www.youtube.com/embed/HdtL2i06VVc",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-1-1.png?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "We May Live to See a Grimes Album Called Easy Listening",
+   "note": "Grimes flips from dread to dreamy with the promise of \"lo fi euphoria,\" the sonic equivalent of sunlight breaking through a glitchy, overcast screen.",
+   "url": "https://pitchfork.com/story/we-may-live-to-see-a-grimes-album-called-easy-listening/",
+   "image": "https://media.pitchfork.com/photos/6b22e08704db838271158772/master/pass/Grimes.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Mdou Moctar Sets Solo U.S. Tour Dates",
+   "note": "Mdou Moctar's solo tour dates hint at hypnotic desert guitar rolling across quiet Southern and Midwestern towns as winter loosens its grip.",
+   "url": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/",
+   "image": "https://media.pitchfork.com/photos/6b22cc128b80b1c3f5f967cc/master/pass/mdou-moctar-us-tour.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
+   "note": "Sophia Stel turns Bieber's sunny holiday staple into a bittersweet strobe-lit ache, perfect for dancing alone in a crowded club at 2 a.m.",
+   "url": "https://www.youtube.com/embed/RDTLXuDGsCA",
+   "image": "https://media.pitchfork.com/photos/6b2150601c1defcc9cba2182/master/pass/Sophia-Stel.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Romantic",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
+   "note": "The full Ferris Bueller soundtrack lands like a nostalgic bike ride down a sun-dappled Chicago street, pure carefree joy for anyone who's ever skipped school in spirit.",
+   "url": "https://www.youtube.com/embed/tmUUUQa1hGA",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/ferris-day-off-40th-soundtrack.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "These Are the Last-Minute Christmas Deals I’d Actually Buy",
+   "note": "Cheerful holiday shopping energy with a bargain-hunting buzz, like wrapping paper, cocoa, and the thrill of a deal you almost didn't catch.",
+   "url": "https://consequence.net/2026/12/best-holiday-deals-2026-editors-picks/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/christmas-deals-worth-buying-editors-picks.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Mar De Grises Announce First New Album in 16 Years, Unleash “The Source of Will”: Stream",
+   "note": "\"The Source of Will\" arrives like a brooding, cinematic return from the fog, heavy with anticipation for a long-awaited record that feels like stepping out into winter light.",
+   "url": "https://www.youtube.com/embed/6mw0iLJTh9s",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Mar-de-Grises-photo-by-Sebastian-Dominguez-scaled.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "wonder",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Guitarist Dominic Miller Talks Trios, Sting and the New ECM Release, Diana",
+   "note": "Dominic Miller's conversation glows with the intimate, unhurried warmth of a late-evening guitar lesson in a room full of wood and quiet, candlelit reverence.",
+   "url": "https://www.youtube.com/embed/qwUDVkx9zYQ",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/Unknown1-scaled.jpeg",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Don Was and the Blue Notes: Reflections on the Record Label, and the Pan-Detroit Ensemble’s Blues for Allah ’26",
+   "note": "Don Was and the Blue Notes stir up a jubilant, sun-warmed jam-session spirit, like a rambling Detroit porch party where every genre gets its turn at the mic.",
+   "url": "https://www.jazztimes.com/features/profiles/don-was-and-the-blue-notes-the-record-label-and-the-pan-detroit-ensembles-blues-for-allah/",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/Don-Was-2-Photo-Credit-Miryam-Ramos-scaled.jpg",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "How Harold was depicted before the Bayeux Tapestry (and what it tells us) | Curator's Corner Ep101",
+   "note": "The British Museum uses a 2023 Yorkshire coin hoard, the first to be firmly dated to 1066 and containing only coins struck during Harold's 282-day reign, as evidence for a different picture of the king than the Bayeux Tapestry gives. The video is a focused 14 minutes on how coins can show what a ruler wanted people to see. It suits anyone who knows Harold only as the loser at Hastings.",
+   "url": "https://www.youtube.com/watch?v=qHLr0QeJcSc",
+   "image": "https://img.youtube.com/vi/qHLr0QeJcSc/mqdefault.jpg",
+   "source": "The British Museum",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Triboulet the Butt-Slapping Jester: Investigating a Historical Meme",
+   "note": "Kaz Rowe examines the popular story of the jester Triboulet slapping King Francis I and asks how much of it is documented history versus later embellishment. The 32-minute video is a hands-on look at how historical myths spread and get repeated. It's worth it if you enjoy seeing a claim traced back to its sources.",
+   "url": "https://www.youtube.com/watch?v=GbGH3m8eRNg",
+   "image": "https://img.youtube.com/vi/GbGH3m8eRNg/mqdefault.jpg",
+   "source": "Kaz Rowe",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "1955 vs 2025, who actually had it better?",
+   "note": "Johnny Harris compares the economic realities of 1955 and 2025 to ask whether Americans today are actually worse off than their parents were, rather than relying on nostalgia or doom. He links his full source list in the description, so the numbers behind the argument are easy to check. At 24 minutes, it's a substantial, evidence-driven take on the American Dream.",
+   "url": "https://www.youtube.com/watch?v=J4qqIJ312zI",
+   "image": "https://img.youtube.com/vi/J4qqIJ312zI/mqdefault.jpg",
+   "source": "Johnny Harris",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I finally understand why there is a hole in the airplane window!",
+   "note": "FloatHeadPhysics answers a question most passengers have noticed but never asked: why there is a tiny hole in airplane windows. The explanation runs under 2.5 minutes and uses real frost photos and physics to make the reasoning visual. It's a quick, satisfying fix for a curiosity you may have carried for years.",
+   "url": "https://www.youtube.com/watch?v=hqCLs7rl-Ak",
+   "image": "https://img.youtube.com/vi/hqCLs7rl-Ak/mqdefault.jpg",
+   "source": "FloatHeadPhysics",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Mathematician Answers Math Questions",
+   "note": "Mathematician Po-Shen Loh takes on audience questions like whether you can really win the lottery with math and why you can't divide by zero, and he explains the reasoning behind each answer. The format rewards viewers who want the logic, not just the verdict. At 23 minutes it's a solid pick for anyone who has wondered about these questions.",
+   "url": "https://www.youtube.com/watch?v=JJMVmlauiqU",
+   "image": "https://img.youtube.com/vi/JJMVmlauiqU/mqdefault.jpg",
+   "source": "WIRED",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "a definitive ranking of zips",
+   "note": "This is a 2-minute joke-format ranking of quarter-zip pullovers, going by the title and the #quarterzip tag. It's a quick, light watch for a break, not a deep dive. Go in expecting a bit of deadpan fashion commentary.",
+   "url": "https://www.youtube.com/watch?v=0Yx53G4VIVk",
+   "image": "https://img.youtube.com/vi/0Yx53G4VIVk/mqdefault.jpg",
+   "source": "Good Work",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Hans Zimmer talks to Derren Brown about his process | Living the Life clip",
+   "note": "In this six-minute clip from Living the Life, Oscar-winning composer Hans Zimmer and illusionist Derren Brown compare how they create work that affects an audience. Two craftspeople who build effects on purpose talk about process, which makes the conversation more specific than a typical celebrity interview. It's a short listen for anyone interested in creative method.",
+   "url": "https://www.youtube.com/watch?v=0S4lDx0qAvQ",
+   "image": "https://img.youtube.com/vi/0S4lDx0qAvQ/mqdefault.jpg",
+   "source": "DOKBOX",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why is Connecticut the Pizza Capital of America?",
+   "note": "TriggTube travels across the country to ask what makes New Haven apizza the best in the US, weighing taste, history, and the local community. The creator focuses on the people behind the pizza rather than just ranking slices. At 19 minutes it's a good pick for food-culture fans.",
+   "url": "https://www.youtube.com/watch?v=bRO5StukHMU",
+   "image": "https://img.youtube.com/vi/bRO5StukHMU/mqdefault.jpg",
+   "source": "TriggTube",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+   "note": "Trained responders chose to run toward danger and pulled people out just before a fireball would have engulfed them. It is a reminder that ordinary courage and good training still make the difference when seconds count.",
+   "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Inspire",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Communication experts say highly likable people do 10 things in conversations to build relationships",
+   "note": "The habits described are small and learnable, like asking follow-up questions and paying real attention to what someone says. That makes better connection with the people around us feel within everyone's reach.",
+   "url": "https://www.upworthy.com/communication-experts-say-highly-likable-people-do-these-10-things-during-conversations-to-build-relationships-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/01/origin_659648.png?w=781&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Grange Starbucks in Tumwater, Washington",
+   "note": "A 1908 Grange hall where farmers once debated grain prices later hosted the late-'80s grunge bands that defined a sound. Now it pours lattes, which feels like the building's most accommodating reinvention yet.",
+   "url": "https://www.atlasobscura.com/places/the-grange-house-starbucks",
+   "image": "https://img.atlasobscura.com/EhD_qpV6vTeWO7_ND2KMHoRTsmgKLHdgchFsVRKzU3E/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ODU0/Yzg0ZC1kYzY0LTQ1/N2YtYjgxMi1mZTkx/MTdlNGU4MTZmZWEy/YzQwOWVmYmJmN2Rj/NjVfSU1HXzA5MzEu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Riverfront in Kota, India",
+   "note": "A neglected stretch of the Chambal river has been coaxed back into a riverfront that draws crowds to Kota, India's educational hub. It is a quiet reminder that even forgotten water can find its way back to the center of town.",
+   "url": "https://www.atlasobscura.com/places/riverfront",
+   "image": "https://img.atlasobscura.com/fwfhAzQwfEHjPlp2L38D4e07HQgz82CI8BN5yxYfPV4/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81YjQ1/YjE0YS0xNjEyLTQw/MGEtYjBhOC0wNWU1/MTA3ZDQ5MGRlMDBh/NjkxYmZmZWQ2NDQ1/OTFfV2hhdHNBcHAg/SW1hZ2UgMjAyNi0x/MC0xMSBhdCAxOS41/Ni4xMy5qcGVn.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Shackleford Banks in North Carolina",
+   "note": "Just miles from crowded beach towns sits an island with no roads, no ranger stations, and about 100 wild horses roaming its nine miles of coast. It feels less like a national seashore and more like a place that refused to be discovered.",
+   "url": "https://www.atlasobscura.com/places/shackleford-banks",
+   "image": "https://img.atlasobscura.com/sZWgxBPBO_gdcjC8rTszt0fCU53lBN7nCYf407LHwHU/rt:fit/w:600/c:1958:1305:nowe:1158:844/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9jMjIx/YjM5NS05YWI4LTRi/NDctYjllMC04MmUy/Y2M5Njc3OTE2NmNm/ZDRkODg1NTgwMzli/ODZfSU1HXzE3OTEu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "ShangriLlama in Las Vegas, Nevada",
+   "note": "The legendary Shangri-La, a hidden Tibetan refuge of monks, has been reimagined as a llama trail in Las Vegas, where the lamas are four-legged and the peace comes with a nature lesson. It is a delightfully literal reading of a very old dream.",
+   "url": "https://www.atlasobscura.com/places/shangrillama-2",
+   "image": "https://img.atlasobscura.com/GPy4ffCSaowe3V2JN3E2BqqUOyWjssD-oqbNBKKr24Q/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mMzcx/YzdmMS01MTljLTRl/ODItYTZjNS0xYTY4/MzZiZTc2NGI3M2I1/NTVmNGQ2YTEzMDIy/N2FfQ29tbzEuanBn.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "These Five British Museums Saved 90 Rare Jurassic Fossils From Being Sold Overseas, Including Specimens Possibly Discovered by Pioneering Paleontologist Mary Anning",
+   "note": "Fossils from 200 million years ago were nearly sold overseas before five British museums kept them home. Some specimens may have passed through the hands of Mary Anning, whose remarkable finds were once dismissed as mere curiosities.",
+   "url": "https://www.smithsonianmag.com/smart-news/five-british-museums-saved-90-rare-jurassic-fossils-from-being-sold-overseas-including-specemins-possibly-discovered-by-pioneering-paleontologist-mary-anning-180990066/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/lW5h948Gk2_pYodNONuzM0tkqRE=/fit-in/1600x0/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b2/16/b216c5d9-f42b-41f8-9139-719e5e32c72b/m1.jfif",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Startup Founder Used A.I. to Identify 500 Scientific Papers That May Have Relied on Made-Up Data—Including One by a Nobel Laureate",
+   "note": "An algorithm sifting through 500 papers found numbers that never came from any experiment, and one of the suspect studies bears a Nobel laureate's name. Somewhere in that pile of data, a lot of careful science is quietly being questioned.",
+   "url": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/Q9UINyAVPOaUJ-RnVQnyZoBm0Aw=/fit-in/1600x0/filters:focal(3000x2014:3001x2015)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e7/19/e719bbb7-8346-4244-ba64-9a09d13479db/fraud-data.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
+   "note": "The first footage of a deep-sea anglerfish feeding shows the black seadevil opening its jaws wide to create suction, drawing prey in before it knows what happened. In the lightless deep, the mouth works like a vacuum with teeth.",
+   "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/c84IqKD829AZnm-NaSrkWWlbMT4=/fit-in/1600x0/filters:focal(2860x1907:2861x1908)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a5/d9/a5d93106-1ea7-480b-86d9-46b15bdda8fb/anglerfish.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Here's How This 'Immortal' Jellyfish Can Revert to a Younger Form, Theoretically Allowing It to Live Forever",
+   "note": "Turritopsis dohrnii is smaller than your pinky fingernail, but it might hold the secrets to longevity. New research suggests the unusual creature can start its life over thanks to a few genetic quirks",
+   "url": "https://www.smithsonianmag.com/smart-news/heres-how-this-immortal-jellyfish-can-revert-to-a-younger-form-theoretically-allowing-it-to-live-forever-180990059/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/LEBkKkAiz5-8vhYzMU26OCv4Csw=/fit-in/1600x0/filters:focal(4334x2890:4335x2891)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/33/93/33936a1b-450d-4f08-a4d6-c01e9486af15/immortal-jelly.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets",
+   "note": "Spot Nan Goldin's striking images on the streets of London, Bristol, Edinburgh, and more.",
+   "url": "https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/goldin-5.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Birds Take Flight Over Unifying Rivers in the First Major Euro Banknote Redesign",
+   "note": "This week, the European Central Bank unveiled the winning designs.",
+   "url": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/euro-banknote-4.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "wonder"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "How to become dirtbag rich",
+   "note": "Blake Boles asks what it would take to wake up looking forward to your days rather than dreading them, and suggests the richest life may not be the best-paid one. It's a good question to sit with over a slow cup of tea and some honest self-reflection.",
+   "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+   "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Our Favorite Books of 2026",
+   "note": "Ben Lerner, Margo Jefferson, and Stephen King are among the readers sharing what kept them company this year, and the picks range widely across reading lives. Settle in with something warm and expect your reading list to grow considerably.",
+   "url": "https://www.theparisreview.org/blog/2026/12/16/our-favorite-books-of-2026/",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/2026-12-15-best-books-finish2-serif-text-handdrawn-800px.png",
+   "source": "The Paris Review",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The People Who Can’t Escape Their Daydreams",
+   "note": "A trauma psychologist gave a name to maladaptive daydreaming in 2002, and this piece traces how that label has taken on a life of its own. It's an unsettling and tender look at people who would sometimes rather live inside invented worlds than in this one.",
+   "url": "https://longreads.com/2026/12/16/daydreamers-the-new-yorker/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Downtown Manhattan is getting a new bookstore, bar, and cafe for literary leftists.",
+   "note": "Partisan, a new Lower East Side space for books, events, and conversation, is taking over the room once held by Francis Kite Club, aimed at leftist readers. It's a small story about where a community might gather over a drink and a good argument.",
+   "url": "https://lithub.com/downtown-manhattan-is-getting-a-new-bookstore-bar-and-cafe-for-literary-leftists/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/partisan.png",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Don’t Draft Me Into The War On Cancer",
+   "note": "This Noema essay takes aim at the martial language we use around illness, asking what it means to be drafted into a 'war on cancer.' It's a provocative read for anyone who has ever winced at how we talk about being sick.",
+   "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+   "image": "https://noemamag.imgix.net/2026/12/Colourway-2-Low-Res.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=9cd576b6fe4c76d5d6b69916fa2bc391",
+   "source": "Noema",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Federal Government Tried to Avoid This Prosecution",
+   "note": "Minnesota is trying to seek justice for Alex Pretti’s death, and the Trump administration can’t possibly be happy about it.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Lemon Roasted Potatoes",
+   "note": "These lemon roasted potatoes, bright with garlic, herbs, and olive oil, are a cozy, low-fuss way to lift a humble side into something lovely for your table.",
+   "url": "https://www.101cookbooks.com/lemon-roasted-potatoes/",
+   "image": "https://images.101cookbooks.com/LEMON-ROASTED-POTATOES-h.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Not Just Honey: For the Secret to the Best-Tasting Ham Glaze, Do This Chef Trick",
+   "note": "A chef's trick for a better honey-glazed ham is the kind of holiday tip that makes the centerpiece feel like a little bit of kitchen magic.",
+   "url": "https://www.thekitchn.com/secret-to-the-best-honey-glazed-ham-chef-23854416?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "It’s Not Just You: Resy’s Down Due to ‘Suspicious Activity’",
+   "note": "Resy's sudden outage over 'suspicious activity' is a reminder of how much of our dining plans now rests on a few quiet servers behind the scenes.",
+   "url": "https://www.eater.com/news/1009746/resy-outage-suspicious-activity",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/GettyImages-1280579366.jpg?quality=90&strip=all&crop=0%2C14.139711683282%2C100%2C71.720576633436&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Ốc Mỡ Hành (Vietnamese Grilled Sea Snails With Scallion Oil)",
+   "note": "Vietnamese grilled sea snails with scallion oil and a trio of dipping sauces make for a delightfully hands-on street food worth savoring from afar.",
+   "url": "https://www.saveur.com/recipes/oc-mo-hanh-vietnamese-grilled-sea-snails-scallion-oil/",
+   "image": "https://www.saveur.com/uploads/2026/12/photo-tristan-debrauwere_food-styling-Thu-Buser_TD_AUG26RECIPES_08_SHOT_VIET_GRILLED_SNAILS_018-scaled.jpg?auto=webp&width=1600&height=2000",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-17",
+   "ampm": "morning",
+   "edition": "2026-12-17-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "Larry June: Tiny Desk Concert",
