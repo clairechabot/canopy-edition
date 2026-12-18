@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:32:15.045928+01:00",
+ "generated_at": "2026-12-18T06:59:15.189091+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,782 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Musical gifts for Christmas present, inspired by Christmases past",
+   "note": "Snowy Brooklyn hush meets swinging vintage holiday cheer, like a warm record spinning by the fireplace while sleigh bells jingle just out of frame.",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078882/christmas-music-with-kat-edmonson",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6301x3544+0+2166/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2Ffd%2Fb647a03e4a1ebdcba954c1e7bb9d%2Fdsc-0132.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Tiny Desk Radio: Yola, Carín León, Chris Stapleton",
+   "note": "Unhurried porch-light roots music that feels like a sunset drive with the windows down and a steel guitar drifting through the air.",
+   "url": "https://www.youtube.com/embed/usDb7VDRzeM",
+   "image": "https://media.npr.org/assets/img/2015/09/11/chrisstapleton_wide-fa658d400d02e24d5835632ebf3b879604f2988c.jpg?s=1400&c=85&f=webp",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "In Unsealed Letter From 2003, Keith Richards Urges Tony Blair To Invade Iraq",
+   "note": "A sly, yellowed-paper jolt of political irony that makes you squint at history and raise an eyebrow at rock-star diplomacy.",
+   "url": "https://www.youtube.com/embed/O1R6oe7OCTE",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/download-17.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Olivia Rodrigo Announces Third Man Records Live Album, Shares “cigarette smoke” Tour Recording And “The Book Of Love” Video",
+   "note": "Smoky, bittersweet heartbreak captured live, like sliding into a dim tour-bus bunk with the afterglow of a sold-out crowd still ringing in your ears.",
+   "url": "https://www.youtube.com/embed/bHGJkResm5w",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/IMG_2252_3b939e.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Romantic"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Michael Stipe Previews New Song “I’m The Charge” On New Solo Website",
+   "note": "A hushed, mysterious unveiling that feels like finding a lit doorway in an empty hallway, with a familiar voice beckoning you inside.",
+   "url": "https://stereogum.com/2552191/michael-stipe-previews-new-song-im-the-charge-on-new-solo-website/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-17T134231.600.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "THE READING ROOM: Books About Musicians We’ve Lost in 2026",
+   "note": "A quiet, bruised remembrance, like flipping through a dog-eared stack of library books while a hushed chorus of lost voices lingers in the room.",
+   "url": "https://nodepression.org/the-reading-room-books-about-musicians-weve-lost-in-2026/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Books-by-those-lost-2026.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "ALBUM REVIEW: Cactus Lee Delivers Unexpectedly Moving Drinking Songs on 'Lee's Dream'",
+   "note": "Rowdy yet tender, like a late-night barroom singalong that unexpectedly catches in your throat and leaves you misty-eyed over your glass.",
+   "url": "https://nodepression.org/album-review-cactus-lee-delivers-unexpectedly-moving-drinking-songs-on-lees-dream/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/a0001808724_10.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
+   "note": "A murky, detective-style rabbit hole of sampled soul ghosts and conflicting stories, like chasing a whispered rumor through a smoky Detroit basement.",
+   "url": "https://www.youtube.com/embed/L9UzFTZ2ViM",
+   "image": "https://media.pitchfork.com/photos/6b240724097e81203d9d18d5/master/pass/GettyImages-2299986270.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Aphex Twin’s Authorized Biography Coming Next Year",
+   "note": "Cryptic, glowing curiosity that feels like cracking open a mysterious ambient manuscript by candlelight, full of strange wonder and dreamy static.",
+   "url": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+   "image": "https://media.pitchfork.com/photos/6b24179568e9dd4e6e39a2f2/master/pass/aphex-twin-biography-book.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Videodrome :: The Silent Partner (1978)",
+   "note": "A tense, slow-burning holiday unease, like an uneasy smile at a crowded dinner table where every polite word hides a deeper crack.",
+   "url": "https://aquariumdrunkard.com/2026/12/17/videodrome-the-silent-partner-1978/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/POSTER-copy.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Russo Brothers Address Avengers: Doomsday Backlash",
+   "note": "Heated, combative fan debate with a Marvel-sized glow, like a crowded comic shop arguing late into the night over a divisive blockbuster.",
+   "url": "https://consequence.net/2026/12/russo-brothers-avengers-doomsday-backlash/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Avengers-Doomsday.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
+   "note": "Anticipatory and wistful, like the first crackle of a long-awaited record drop, with a familiar voice stepping gently back into the spotlight.",
+   "url": "https://www.youtube.com/embed/1wWLl6uNlTY",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Michael-Stipe-New-Song-Im-the-Charge-Solo-Website.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Modern Movie Culture has a Problem",
+   "note": "Like Stories of Old takes Susan Sontag's essays \"Against Interpretation\" and \"On Style\" and asks whether a film has to be about anything at all. The argument is applied to contemporary cinema, so the essay ideas feel current rather than academic. It's a thoughtful 34 minutes for anyone who has wondered why modern movies so often feel like they're missing a point.",
+   "url": "https://www.youtube.com/watch?v=J56XPMA6KHI",
+   "image": "https://img.youtube.com/vi/J56XPMA6KHI/mqdefault.jpg",
+   "source": "Like Stories of Old",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "This solution defies* expectations",
+   "note": "3Blue1Brown works through a probability puzzle and resolves it with linearity of expectation, showing how a clever decomposition can replace a messy calculation. The chapter markers make it easy to jump to the solution or the reasoning. At 17 minutes, it's a satisfying puzzle for anyone who enjoys seeing a hard-looking problem collapse into something simple.",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "image": "https://img.youtube.com/vi/j2OwxOGwadU/mqdefault.jpg",
+   "source": "3Blue1Brown",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Physics is approaching the limits of the human mind | Brian Greene: Full Interview",
+   "note": "In this two-hour full interview, physicist Brian Greene discusses whether physics is running into the limits of what human minds can grasp. Long-form conversation gives him room to explore the question in depth rather than in soundbites. It's a substantial listen for anyone interested in the philosophy and future direction of fundamental physics.",
+   "url": "https://www.youtube.com/watch?v=uoj1ezJRUvA",
+   "image": "https://img.youtube.com/vi/uoj1ezJRUvA/mqdefault.jpg",
+   "source": "Big Think",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "BJT Common base configuration",
+   "note": "This short lesson applies small-signal analysis to a common base BJT amplifier using the hybrid-π model. It walks through voltage and current gains and the input and output impedances, explaining why this configuration suits voltage amplification and current buffering. At about six minutes, it also covers the role of the bypass capacitor, which is useful for quick exam or circuit-design review.",
+   "url": "https://www.youtube.com/watch?v=lxXm9WtklHE",
+   "image": "https://img.youtube.com/vi/lxXm9WtklHE/mqdefault.jpg",
+   "source": "Computer&Electronics",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What Was Winter Like For Medieval People?",
+   "note": "Historians Matt Lewis and Eleanor Janega test the common image of medieval winter, asking whether it was mainly a season of famine or a time for feasting and celebration. The hands-on approach covers food, clothing, and the fireside storytelling that carried people through the cold months. It challenges the simple \"dark ages hunger\" narrative with concrete evidence about how people actually coped.",
+   "url": "https://www.youtube.com/watch?v=HBuDCDVrk6c",
+   "image": "https://img.youtube.com/vi/HBuDCDVrk6c/mqdefault.jpg",
+   "source": "History Hit",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "10 Most Unhealthy Fast Food Orders of All Time",
+   "note": "Weird History Food ranks some of the most unhealthy fast food orders from American chains, focusing on calorie counts, sodium levels, and controversial drinks. The 15-minute format is a light, fast watch that pairs food history with the nutritional numbers behind each item. It's best for a quick, entertaining look at how bad some classic menu choices really are.",
+   "url": "https://www.youtube.com/watch?v=Uv9nlPV39js",
+   "image": "https://img.youtube.com/vi/Uv9nlPV39js/mqdefault.jpg",
+   "source": "Weird History Food",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Michael X: Black Power Landlord Agent",
+   "note": "J. Draper profiles Michael X, the Black Power figure who worked as a landlord in Britain, drawing on sources including Bunce and Field's book on Darcus Howe and Malik's account of Michael de Freitas's life. The video is sourced and points to archival material on the Mangrove Nine case and British Black Power. At under 10 minutes, it's a concise entry point into a lesser-known chapter of British history.",
+   "url": "https://www.youtube.com/watch?v=kpXlT67otEY",
+   "image": "https://img.youtube.com/vi/kpXlT67otEY/mqdefault.jpg",
+   "source": "J. Draper",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Understanding Fabric Weight",
+   "note": "Bernadette Banner's explainer breaks down what fabric weight numbers actually measure and how that affects drape, structure, and which projects a fabric suits. It's a practical reference for anyone who has bought fabric by the ounce or gram and wondered what the number means. The video runs about 38 minutes and includes a NordVPN sponsor segment.",
+   "url": "https://www.youtube.com/watch?v=7NCClf7aa_c",
+   "image": "https://img.youtube.com/vi/7NCClf7aa_c/mqdefault.jpg",
+   "source": "Bernadette Banner",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Making a \"Scarecrow Dorothy\" Costume! (& stash-bustin')",
+   "note": "Rachel Maksy builds a \"Scarecrow Dorothy\" costume for her annual Maksoween series, and the video doubles as a stash-busting session using materials she already has. You get the full construction process, from planning to finished look, in about 31 minutes. It's a good watch for anyone who enjoys seeing a costume come together with a clear creative goal and a budget mindset.",
+   "url": "https://www.youtube.com/watch?v=26wUiXaV0dc",
+   "image": "https://img.youtube.com/vi/26wUiXaV0dc/mqdefault.jpg",
+   "source": "Rachel Maksy",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I Cycled 2,000km Across Japan (It Almost Broke Me)",
+   "note": "Abroad in Japan documents a 2,000km bike ride from Yamagata to Kagoshima, and the title's admission that it nearly broke him sets up a real endurance story rather than a highlight reel. The route cuts across the length of Japan, so you get a ground-level view of the country's landscapes and towns at cycling pace. It's a good pick if you want a long-form adventure with honest stakes.",
+   "url": "https://www.youtube.com/watch?v=qywl88BjtUc",
+   "image": "https://img.youtube.com/vi/qywl88BjtUc/mqdefault.jpg",
+   "source": "Abroad in Japan",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Energize",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+   "note": "A newly connected corridor now links a Belgium-sized block of jaguar habitat holding more than 1,000 cats, so animals that were cut off from each other can finally move, breed, and share genes. Conservation wins like this rest on the unglamorous work of protecting the land between the parks, which is exactly what keeps a species viable.",
+   "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "wonder"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "The Turtles wrote a ‘strange and stupid’ song as a middle finger to their record label. It was a hit.",
+   "note": "The Turtles deliberately made a deliberately silly song to annoy their label, and it still became a hit, a reminder that taking a risk on something odd and honest can pay off. It is a light, cheerful story about creative stubbornness winning out.",
+   "url": "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/the-turtles-1968.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "UK students are pushing fossil fuel recruitment off campus",
+   "note": "Students across the UK are pressing universities to stop letting fossil fuel companies recruit on campus, showing that young people are willing to challenge the industries that shape their futures. When institutions start to hear that pressure, it signals a shift in what counts as acceptable career advice.",
+   "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/london-2023-ucl-east-library-Depositphotos_754618130_S.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Inspire",
+    "Energize"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+   "note": "A 1825 stone farmhouse in Bucks County quietly held a Chinese art collection, a stack of American antiques, and the manuscript of The Good Earth. It also became the birthplace of the world's first international, interracial adoption agency, which is a rather larger legacy than most farmhouses manage.",
+   "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
+   "image": "https://img.atlasobscura.com/XGSJp1sHZkIcQ7mJlESduF9Fyf_nU9URV3ByCC5nvhA/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ZjNk/NTFlZi00YWI5LTRh/NTktYTNjZi01NWIz/NzYxMjIyOTc4NmFm/ODc0OWE2NWQxZTk5/YmFfSU1HXzA5NjEu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Model of the Grand Hotel in Scarborough, England",
+   "note": "A grand hotel with a miniature grand hotel tucked beside its front desk is the sort of nesting doll that makes you wonder which one is the real building. Scarborough's seaside charm, it turns out, has been drawing visitors long enough to deserve its own echo.",
+   "url": "https://www.atlasobscura.com/places/model-of-the-grand-hotel",
+   "image": "https://img.atlasobscura.com/3scGR4aWyhjdG9GImopgVlM8AtdJtkEB-EMHoZQN2wk/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83ZmFm/OWUzZi0yMjE0LTQw/NTYtOWZiYy00YThk/NGVkODkxNTZlNTUx/NTY3NGRiMGRlYmU0/YWRfQjBEMjlGMzgt/MUU1Qi00OEQ2LUEx/QUEtODM1RDRBMzY3/MDI4XzFfMTA1X2Mu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
+   "note": "Vancouver offers the rare holiday where a rainforest glow and a mountaintop cup of cocoa can share a single afternoon. Bring the turkey if you must, but the surprise history tour is the gift that will be remembered.",
+   "url": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
+   "image": "https://img.atlasobscura.com/LxHPq4rzFyeBW8CW_O04e95JtxcRgzPZLSxCaImNkQA/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9iN2ZiMzhlZS1h/M2ExLTQwMWMtOTQ0/OC0zOTk5MDlkYWFh/NzM1MzQ5ZjM2NjAw/NmQ2YmI3YjlfNTUw/MzIwMjUxNDdfM2Ji/MTc5ZmQxMV9vLmpw/Zw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "cozy",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Holiday Guest’s Guide to Montréal: What to Do and What to Bring",
+   "note": "Montréal's holiday traditions have been charming generations, and now new technology is quietly reawakening its historic buildings for the season. Pack a dish for the table, then bring a plan for wandering together.",
+   "url": "https://www.atlasobscura.com/articles/montreal-holiday-guest-guide",
+   "image": "https://img.atlasobscura.com/r_T1HiYhWUe4jD6QNU7LyG0bndRV-lvoy_hzv7HzUVc/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kMDQ4MTM2Ni05/ODNhLTQ4MDMtYjM2/Ni03Zjg1NjE4YWFk/NmYwZWZlZDE1YjVj/OWVhMDg1MDdfQVVS/QS1NT05UUkVBTC01/ODg5LTE5MjB4MTI4/MC5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lost Lines and a Plot Twist for the Ages",
+   "note": "A 3,000-year-old Babylonian poem, pieced together from four tablets and a sprawling A.I.-assisted archive, has regained 120 lost lines and a plot twist nobody saw coming. Ancient violence, it seems, still has the power to surprise.",
+   "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/-xuZYgNk5HJi_ypz1eUo7-r9K3g=/fit-in/1600x0/filters:focal(1200x800:1201x801)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/65/94/65943088-8fd2-41fd-9edc-8080e1197c84/enrique-jimenez_id348159_flex_gr_format_l.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Two Supermassive Black Holes From the Early Cosmos Are Just 570 Light-Years Apart, Making Them the Closest Known Duo of Their Time",
+   "note": "Two supermassive black holes sit just 570 light-years apart, existing only two billion years after the Big Bang. Researchers have been handed a cosmic specimen, and it is hard not to feel a little envious of the universe's generosity.",
+   "url": "https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/UE_rXwd6BHdiRfnNVXLwoX2OQPE=/fit-in/1600x0/filters:focal(432x288:433x289)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/14/131424bb-2fb9-4a60-89a0-bbf6aebc90c4/illustration_of_mg_b2016112_0-high.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Euro Is Getting a Makeover. Soaring Birds and Winding Waterways Will Grace Europe's Redesigned Banknotes After a Years-Long Contest",
+   "note": "Europe's future banknotes will carry soaring birds and winding waterways, chosen by the public rather than handed down from on high. Wallets, it seems, may soon become a small but lovely window onto the continent's landscapes.",
+   "url": "https://www.smithsonianmag.com/smart-news/the-euro-is-getting-a-makeover-soaring-birds-and-winding-waterways-will-grace-europes-redesigned-banknotes-after-a-years-long-contest-180990071/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/L0M60Z9cpdBA3HdBlTLa5CYxz7E=/fit-in/1600x0/filters:focal(4021x2681:4022x2682)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9c/30/9c30b332-f843-42b5-a22f-c964496a3f35/20261214_banknotes-design-reveal_dsc_8962.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?",
+   "note": "A single blood test promising to detect more than fifty cancers has won FDA approval, but its promise may carry shadows of its own. Reassurance and alarm can be strangely hard to tell apart when the results arrive.",
+   "url": "https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/bIQip-K8qFVHAlqmsXKNfZx0yBI=/fit-in/1600x0/filters:focal(4752x3168:4753x3169)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cc/c9/ccc9f1bc-dd16-493c-bba3-e69d3ec48db7/grail-october-2026_mcdt-13-1.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Excitement and career anxiety were mixed at a major AI conference",
+   "note": "At NeurIPS, the buzz was part wonder and part unease, as researchers wondered what their own profession might look like once machines grow capable enough to help. It is a quiet kind of uncertainty, the sort that tends to hang over a conference long after the lanyards are returned.",
+   "url": "https://www.sciencenews.org/article/ai-conference-report-neurips-anxious",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "For a galactic getaway, build a stellar engine",
+   "note": "Imagine a civilization so advanced it harnesses a star as a propulsion system for intergalactic road trips. The idea is audacious, a little absurd, and utterly delightful to contemplate over a cup of tea.",
+   "url": "https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Irreverent History of a Christmas Tradition",
+   "note": "Los Pastores has spent centuries telling the Nativity with a wink, using humor and sharp political satire to pull the sacred down to earth. It is a reminder that the most enduring holiday stories are often the ones that refuse to behave.",
+   "url": "https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/the_irreverant_history_of_a_christmas_tradition_alt_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "‘Art of the New York Subway’ Brims with Hundreds of Underground Installations",
+   "note": "Beneath the city, nearly two hundred subway stations hold hundreds of artworks that most commuters hurry past without a glance. Brune's book offers a reason to slow down, one turnstile at a time.",
+   "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing",
+   "note": "Inside a Gothic cathedral, an illuminated installation spills across Synod Hall like a slow-burning sanctuary built for healing. It is the sort of light that makes you lower your voice without being asked.",
+   "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings",
+   "note": "Leah Gardner's paintings catch the particular glow of a book read in afternoon light, with a cup of tea going cold beside it. It is a small domestic scene that quietly argues for slowing down.",
+   "url": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/gardner-8.jpeg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+   "note": "If Spinal Tap made heavy metal drumming sound like a fast track to an early grave, does the evidence back it up? This piece checks the rhythm of the myth against the data, and the answer is more reassuring than the legend.",
+   "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2557314189.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Horseback spirituality",
+   "note": "Mariam Ansar describes learning devotion from Jazz, her sweet-tempered English cob, and how the daily discipline of caring for a horse became a kind of prayer. It is a quiet, unhurried meditation on attention, patience, and what we might learn from an animal that asks only for showing up.",
+   "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
+   "image": "https://images.aeonmedia.co/images/fc0190f2-ca96-4052-83c8-c37dac2fd48c/img_2254.jpeg?top=107&left=0&cropWidth=2048&cropHeight=1152&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Smell of Fear",
+   "note": "Why does fear have a smell, and what happens when perfumers try to bottle it? This essay wanders through the unexpectedly rich world of men's fragrance to find that the story is hardly all dire and dreary.",
+   "url": "https://longreads.com/2026/12/17/the-smell-of-fear/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "These were the most popular books at the New York Public Library this year.",
+   "note": "New York's libraries have released their 2026 bestseller lists, and the hockey romances have swept the shelves. It's a light, delightful snapshot of what a city curled up with this year, and a reminder that readers' tastes are rarely as predictable as the critics'.",
+   "url": "https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/heated-NYPL-copy.jpg",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The End Of Empathy",
+   "note": "Noema turns its attention to empathy, asking whether the capacity to feel with others is faltering in our era. Settle in for a thoughtful, unhurried look at one of the most human of virtues and the forces that may be wearing it thin.",
+   "url": "https://www.noemamag.com/the-end-of-empathy",
+   "image": "https://noemamag.imgix.net/2026/12/dagou-final-file.jpeg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=2ac0c707c5667670af718ab2c6b11b8b",
+   "source": "Noema",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Can We Live Without Encryption?",
+   "note": "What would daily life feel like if we could no longer assume our messages were private? The Atlantic explores a world without encryption, finding it risky, certainly, but also strange, surprising, and occasionally delightful. It's a provocative half-hour for anyone who has ever wondered who else is reading over their shoulder.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/encryption-ai-cryptography-cybersecurity/689788/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Panettone Waffles",
+   "note": "Golden, crisp-edged and studded with candied cherries, pistachios and lemon zest, these panettone waffles make a cosy, festive weekend breakfast worth setting your alarm for.",
+   "url": "https://www.101cookbooks.com/panettone-waffles/",
+   "image": "https://images.101cookbooks.com/PANETTONE-WAFFLES-h.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "People Are Very Upset That Hershey’s Kisses Aren’t Melting Like They Used To",
+   "note": "Nothing stirs a holiday crowd quite like a beloved candy changing its ways, and this look at Hershey's Kisses shows how even a little melt-factor tweak can set nostalgia simmering.",
+   "url": "https://www.thekitchn.com/hershey-kisses-not-melting-news-23860915?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "‘Twas the Night Without Resy",
+   "note": "Whether you're a seasoned diner or simply hungry, this wry dispatch from a Manhattan doorway captures the wistful, slightly comic state of dining out when the reservation app runs out of tables.",
+   "url": "https://www.eater.com/news/1010292/resy-is-back-after-major-service-outage",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/GettyImages-523754464.jpg?quality=90&strip=all&crop=0%2C10.178507819799%2C100%2C79.642984360403&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Awkwafina’s Comfort Foods Are Swedish Fish and Stinky Tofu",
+   "note": "Awkwafina's pairing of Swedish Fish and stinky tofu as comfort foods makes for a deliciously unexpected read on how the dishes we crave often tell the story of where we grew up.",
+   "url": "https://www.saveur.com/culture/amused-bouche-awkwafina/",
+   "image": "https://www.saveur.com/uploads/2026/12/Awkwafina-Banner-scaled.png?auto=webp&width=2000&height=1125",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-18",
+   "ampm": "morning",
+   "edition": "2026-12-18-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
   {
    "section": "music",
    "title": "How did music get political in 2026?",
