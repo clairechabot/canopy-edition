@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:05:28.181787+01:00",
+ "generated_at": "2026-12-19T06:59:12.685848+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,780 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Springsteen's label was about to drop him. Then came 'Born to Run'",
+   "note": "A backstage-door look at the desperate gamble that turned a nearly abandoned record into a rock-and-roll myth, all smoke, sweat, and last-chance nerve.",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6083903/springsteens-label-was-about-to-drop-him-then-came-born-to-run",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Inspire",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "John Maus Releases First Part Of Mausoleum Compilation",
+   "note": "Dusty, hypnotic corners of a mausoleum-sized archive, where ghostly synths hum like forgotten transmissions from a basement studio.",
+   "url": "https://stereogum.com/2571595/john-maus-releases-first-part-of-mausoleum-compilation/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/4000x4000bb-100.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Immersion – “Calling Time (On Old Religions)”",
+   "note": "A hymn-like incantation that feels like standing in a half-lit sanctuary as the old certainties slowly dissolve.",
+   "url": "https://www.youtube.com/embed/lwpbrsEp_1c",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Immersion-Calling-Time.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Petra – “17,50”",
+   "note": "Slinky, late-night tension that crackles like a neon sign buzzing in an empty alley.",
+   "url": "https://www.youtube.com/embed/T54vfg-cu0E",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-35.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "BONUS TRACKS: FreshGrass Festival Returns, Sierragrass Lineup, and Year-End Roots Music News",
+   "note": "A cozy, banjo-scented wrap-up for year's end, the feeling of flipping through festival maps with a mug of cider going cold beside you.",
+   "url": "https://www.youtube.com/embed/sXPWTkiiXkE",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Jesse-Welles-and-Lukas-Nelson.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "ALBUM REVIEW: On 'Win Win,' Fenne Lily Is Hooky, Equanimous, and Vulnerable",
+   "note": "Quiet, bittersweet songs that feel like a late-December drive with the windows cracked, catchy hooks threaded through tender honesty.",
+   "url": "https://nodepression.org/album-review-on-win-win-fenne-lily-is-hooky-equanimous-and-vulnerable/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/fennelilywinwincover.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "ALBUM REVIEW: Mary Bragg Tells the Truth on ‘Secrets to Strangers’",
+   "note": "Raw, unvarnished storytelling that sits close, like a confession whispered across a wooden kitchen table at midnight.",
+   "url": "https://nodepression.org/album-review-mary-bragg-tells-the-truth-on-secrets-to-strangers/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/bananago_20261209_172545-1.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+   "note": "A bittersweet tribute that carries the weight of an empty chair at a grand ceremony, lingering with grace and a little ache.",
+   "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+   "image": "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Calm Down",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "MIKE Announces New Album Hang in There, It Gets Worse",
+   "note": "A restless, defiant announcement with the bruised swagger of a rapper rolling into the studio with something to prove.",
+   "url": "https://pitchfork.com/story/mike-announces-new-album-hang-in-there-it-gets-worse/",
+   "image": "https://media.pitchfork.com/photos/6b24754136e6bba6c6a6a5aa/master/pass/MIKEbyDreFidalgo.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+   "note": "A heavy, painful revelation that lands like a cold weight in the chest, reminding us how childhood wounds can echo for decades.",
+   "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+   "image": "https://media.pitchfork.com/photos/6b252e9a58a3803874b14079/master/pass/GettyImages-2075760475.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Kolumbo :: Frankie’s Christmas",
+   "note": "A balmy, tiki-lounge daydream where sleigh bells drift over swaying palm fronds and the snow turns to warm tropical mist.",
+   "url": "https://aquariumdrunkard.com/2026/12/18/kolumbo-frankies-christmas/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/Kolumbo-christmas.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
+   "note": "A sleek, collector's-itch glimpse at a shiny steel case for a sci-fi epic, all anticipation and glowing shelf-envy.",
+   "url": "https://consequence.net/2026/12/dune-3-4k-limited-edition-steelbook/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/dune-part-three-timothee-chalemet-2.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "This Fruit is WAY Better Than Raspberries (And No One Grows It!)",
+   "note": "GrowVeg profiles a lesser-known fruit that the creator argues beats raspberries on taste, ease of growing, and looks. The 13-minute runtime gives room for practical growing details, so it suits anyone thinking about adding a new fruit to a small garden.",
+   "url": "https://www.youtube.com/watch?v=z4LFvSDucg0",
+   "image": "https://img.youtube.com/vi/z4LFvSDucg0/mqdefault.jpg",
+   "source": "GrowVeg",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Plant These 9 Crops INSTEAD Of Leaving Your Garden Empty",
+   "note": "Jacques from Epic Gardening walks through nine cover crops and what each one actually does, such as fixing nitrogen, loosening compacted clay, and suppressing soil disease. He also covers when to sow and how to terminate them, which are the details that usually decide whether a cover crop helps or becomes a weed problem.",
+   "url": "https://www.youtube.com/watch?v=bdD2mPzCFrk",
+   "image": "https://img.youtube.com/vi/bdD2mPzCFrk/mqdefault.jpg",
+   "source": "Epic Gardening",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Colonial Drinking with How To Drink",
+   "note": "Max Miller teams up with Greg from How to Drink to recreate colonial-era drinks, tracing how the recipes and drinking habits developed. Historical cocktails and punches are the focus, and the video includes a recipe you can make at home. The collaboration gives it a sharper angle than a standard history-of-drinks overview.",
+   "url": "https://www.youtube.com/watch?v=UK2h6c50tXc",
+   "image": "https://img.youtube.com/vi/UK2h6c50tXc/mqdefault.jpg",
+   "source": "Tasting History with Max Miller",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Pirates Of The Bronze Age: The REAL Story Behind The Trojan War",
+   "note": "Tristan Hughes and archaeologist Dr. Jorrit Kelder examine who the Bronze Age Mediterranean pirates were, how they targeted merchant ships and coastal towns, and how they fit into the world that the Trojan War story came from. At over an hour, it's a deep dive for viewers who want the evidence behind the myth rather than a quick summary.",
+   "url": "https://www.youtube.com/watch?v=adpfqNMh5ZM",
+   "image": "https://img.youtube.com/vi/adpfqNMh5ZM/mqdefault.jpg",
+   "source": "The Ancients",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Sailing an Airplane: The Attempt to Fly to Hawaii, 1925",
+   "note": "The History Guy tells the story of a 1925 US Naval attempt to fly from California to Hawaii, a record-breaking effort that went badly off plan. The 18-minute runtime covers the mission and its failure in a clear, narrative way. It's a good pick for anyone who enjoys aviation history or stories of ambitious plans going wrong.",
+   "url": "https://www.youtube.com/watch?v=ykOiMSDe7KQ",
+   "image": "https://img.youtube.com/vi/ykOiMSDe7KQ/mqdefault.jpg",
+   "source": "The History Guy: History Deserves to Be Remembered",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "A Tudor Make Up Routine",
+   "note": "Historic Royal Palaces challenges the idea that Tudor women always wore white face paint, showing that the look was out of fashion for much of the 120-year era. The video draws on early Tudor portraits and 16th-century cosmetic recipes to show what a more natural routine involved. It's a useful corrective to the usual image of Elizabeth I's makeup.",
+   "url": "https://www.youtube.com/watch?v=iXK_b0MBG1E",
+   "image": "https://img.youtube.com/vi/iXK_b0MBG1E/mqdefault.jpg",
+   "source": "Historic Royal Palaces",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Your mom's cells are still inside you",
+   "note": "This two-minute Dr. Joe short explains that cells from a pregnancy can remain in the mother's body for decades. It's a quick, surprising science hit that works well as a standalone fact to share.",
+   "url": "https://www.youtube.com/watch?v=fcjR9ORNtXc",
+   "image": "https://img.youtube.com/vi/fcjR9ORNtXc/mqdefault.jpg",
+   "source": "Be Smart",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Biggest Hug",
+   "note": "Vsauce's short, under three minutes, is a compact piece with a high view count that's worth a quick watch. Because it's so brief, it's a low-commitment way to see what the channel does in its short-form work.",
+   "url": "https://www.youtube.com/watch?v=C45inxl6U10",
+   "image": "https://img.youtube.com/vi/C45inxl6U10/mqdefault.jpg",
+   "source": "Vsauce",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "S2 Ep8: A Man You Should Not Marry",
+   "note": "Karolina Żebrowska compares a 1920s dating guide written by Reinhold Gerling with the modern wish for a relationship manual, and asks how his advice holds up against Mr. Darcy's standards. It's a witty, well-researched look at how old marriage advice reveals the expectations of its time. The 31-minute episode is part of an ongoing series, so it rewards context from the previous episode.",
+   "url": "https://www.youtube.com/watch?v=dSk9Wgcn-qg",
+   "image": "https://img.youtube.com/vi/dSk9Wgcn-qg/mqdefault.jpg",
+   "source": "Karolina Żebrowska",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "So, I just got fired.",
+   "note": "Jared Henderson gives a short, candid account of losing his job, with no polished framing. It's a brief personal update that may resonate if you've been through a similar setback.",
+   "url": "https://www.youtube.com/watch?v=2WYwoKiW1ww",
+   "image": "https://img.youtube.com/vi/2WYwoKiW1ww/mqdefault.jpg",
+   "source": "Jared Henderson",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+   "note": "Newly discovered words from Galileo show that historians can still uncover fresh evidence about how the telescope was made, even four centuries later. It is a reminder that careful archival work can keep rewriting the story of science.",
+   "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/tasc_a_2661195_f0001_oc-Copy.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Musician shows how 1990s grunge songs used the same 3-note sequence, and now we can’t unhear it",
+   "note": "A musician's simple demonstration that several 1990s grunge songs share the same three-note sequence is a playful reminder of how music connects across generations and styles. It turns a shared listening habit into a small, delightful discovery.",
+   "url": "https://www.upworthy.com/musician-shows-how-1990s-grunge-songs-used-the-same-3-note-sequence-and-now-we-cant-unhear-it/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/chris-cornell.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Podcast Transcript December 18th, 2026— Free birth care, safer social feeds and fewer oil imports: our last roundup of 2026",
+   "note": "This roundup points to concrete steps like free birth care, safer social media feeds, and reduced oil imports, each of which can make daily life better for ordinary people. Seeing these changes gather in one list gives a grounded sense that progress is happening.",
+   "url": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/Podcast-Logo-3000-×-3000-px-2-15.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Top 10 Foods of 2026",
+   "note": "Among nearly 1,400 edible curiosities, wasp-based crackers somehow became a reader favorite, which says a great deal about the appetites of the Gastro Obscura community. One suspects the pricey melons were not nearly as surprising.",
+   "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
+   "image": "https://img.atlasobscura.com/PYgDPMTsxUzUvP5vRl4ymELBbtI-SlPO3GPtdtShLPg/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy82ZGFhMGY2N2I0/YjFkM2U1MDhfb3J0/b2xhbi5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Fort de Chartres in Prairie Du Rocher, Illinois",
+   "note": "Built to guard the Mississippi, this limestone fortress with its 18-foot walls lost its argument with the river, a humbling discovery for any stronghold. The river, as ever, had the final word.",
+   "url": "https://www.atlasobscura.com/places/fort-de-chartres",
+   "image": "https://img.atlasobscura.com/cOt26t5S2vyPoEEHdKLqUmM2wZM0TKzgKszWYUIxBsk/rt:fit/w:600/c:5302:3535:nowe:137:177/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xMjkx/YWY5MS1hYjBhLTRj/NmEtYjQzYy04ZWE5/M2VlNWM5ZTkyYzRl/NzQ1YmNhMTAyYzJm/M2RfRFNDXzkyMTYu/SlBH.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Old Brick in Ste. Genevieve, Missouri",
+   "note": "Liver dumplings are served inside a building that may be the oldest brick house west of the Mississippi, a rather hearty pairing for a structure that has watched two centuries drift past. Its Flemish bond has seen a great deal and says little.",
+   "url": "https://www.atlasobscura.com/places/the-old-brick",
+   "image": "https://img.atlasobscura.com/x4IjwJfDOUzXPZafWdGxD8rKX67iuhmwmiMGFb0BlQA/rt:fit/w:600/c:3712:2474:nowe:0:2859/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hZWJk/NjQ0ZC05MWEwLTQ2/ZjctOWUwZi02ZWVh/YWI1ZmZhNGY4NGUx/NzVmNWE2MzRjYmYx/OWJfRFNDXzIwODku/SlBH.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Brunnslockspoesi in Gothenburg, Sweden",
+   "note": "Gothenburg's city infrastructure has quietly become an anthology, with verses cast into iron underfoot. The next time you look down while crossing the street, you may find yourself reading something.",
+   "url": "https://www.atlasobscura.com/places/brunnslockspoesi",
+   "image": "https://img.atlasobscura.com/PWb1ncc3G_FwA8P0mNbLp6qdESg0bPk0WnYmHE6wRR8/rt:fit/w:600/c:1057:704:nowe:25:595/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hNTBi/MmM2OC00NTVhLTQz/YTUtODVjOC04Yjgz/YzJmZTI1YTY2Yjdi/MzE3YWZkYWZmOTE3/ZmVfYmxwMy5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
+   "note": "Searching for a lost Air Force jet, researchers instead found a schooner that sank in 1880, a reminder that Lake Superior keeps its own archives and is not in the habit of returning them on request.",
+   "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/spCHhFrlymFjjyHoyGpaHxdrs5E=/fit-in/1600x0/filters:focal(836x474:837x475)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f2/08/f2084215-be30-4731-80d2-377c1b089101/tom-boy-anchor-1.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "India Is Turning New Delhi's Sprawling Colonial-Era Government Complex Into the World's Largest Museum, Telling 5,000 Years of History",
+   "note": "A colonial government complex in New Delhi is being reborn as a museum of 1.8 million artifacts, a quiet reversal for a building that once administered an empire. Five thousand years of history will now stroll through its halls.",
+   "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/0SxUpXobZ0Izs3HyMLAOBk3egPk=/fit-in/1600x0/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/e5/84e5ceff-922a-4728-8a79-8a621625ef9a/m1.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Inspire",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Eskimo Curlew Was Last Seen 63 Years Ago. Canada Just Declared the Bird Extinct, Marking Its First Avian Extinction Since 1914",
+   "note": "The last confirmed Eskimo curlew was shot by accident in Barbados in 1963, and a bird that once filled the skies of two continents now lives only in memory. The silence it left is considerably louder than the flocks ever were.",
+   "url": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/OoxMh5WKdA9QN0dgfslaPqjp9-4=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/29/5f293eb8-4f12-4407-ac83-1c74e6e5c7af/smithsonian_feature_images_38.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+   "note": "Grand Theft Auto VI's development files now rest beside the drafts of Proust, Hugo, and Mozart at the French National Library. It suggests the great literary archives of the future may be written in code and cutscenes.",
+   "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/9ENrP5fZQs7dg0UB5CBHr1ISpY4=/fit-in/1600x0/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/42/70/4270d7bd-1c7b-4b59-b649-118569d44474/gettyimages-2303996016.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "White-tailed deer could help Rudolph pull Santa’s sleigh",
+   "note": "Rudolph's glowing nose may have a real-world cousin: white-tailed deer tails and certain glands shine under ultraviolet light, a secret visible only to those willing to look in the dark. Santa, it seems, has been working with better science than we assumed.",
+   "url": "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "We could really use Carl Sagan today",
+   "note": "The astronomer, gone 30 years, championed science as a way of thinking.",
+   "url": "https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
+   "note": "A liter at England’s proposed cutoff could put most 10- to 14-year-olds over Europe’s weight-based caffeine benchmark, a review finds.",
+   "url": "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Satish Gujral and the Making of Modern India",
+   "note": "The celebrated painter and architect transformed personal and collective trauma into a powerful body of work.",
+   "url": "https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/satish_gujral_and_the_making_of_modern_india_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Why Does Nature Rhyme?",
+   "note": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme?",
+   "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Social.jpg",
+   "source": "Quanta Magazine",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+   "note": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses.",
+   "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Romantic",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "The afterlife of certainty",
+   "note": "Thirty-nine members of Heaven's Gate died to board a spacecraft they were sure was waiting behind a comet, and two former members still insist they got on board. This essay asks what it takes for a belief to outlast every piece of evidence against it, and it is worth a quiet half-hour.",
+   "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+   "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "This Instinct May Drive Humans’ Love for Trees",
+   "note": "Why do so many of us feel a pull toward trees that seems older than reason? This piece traces an instinct that may be behind our affection for forests, and it asks an uncomfortable question about whether that same instinct could lead conservation astray.",
+   "url": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2661193659.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Notes on lucidity",
+   "note": "Lyndsey Garrett learned to lucid dream and found that her consciousness had begun to stretch into sleep, with unsettling and tender results waiting when she woke. These notes on lucidity are a gentle, precise invitation to consider what it means to be awake inside a dream.",
+   "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+   "image": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Flare-Up: The Dubious, Noirlike History of Solar Power",
+   "note": "In 1909, an inventor named George Cove told a story of escaping capitalists who wanted his method for harnessing the sun, and the tale only gets stranger from there. This history of solar power reads like a noir, and it is a delightful way to spend a half-hour with the forgotten schemers behind a very modern idea.",
+   "url": "https://www.theparisreview.org/blog/2026/12/18/solar-flare/",
+   "image": "https://www.theparisreview.org/blog/wp-content/uploads/2026/12/cove-at-maiden-lane-workshop-modern-electrics-v02n06-1909-09-wrh-0004-1.jpg",
+   "source": "The Paris Review",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Best of 2026: The Stories You Missed",
+   "note": "Longreads has gathered the year's finest features, essays, and investigations for readers who missed them the first time around. Settle in with a cup of something warm and let the best of 2026 catch up with you.",
+   "url": "https://longreads.com/2026/12/18/stories-you-missed/",
+   "image": "https://i0.wp.com/longreads.com/wp-content/uploads/2026/12/Best-of-2026-Stories-You-Missed-Final.png?fit=2446%2C1446&ssl=1",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Here’s what’s making us happy this week.",
+   "note": "As the year winds down, Literary Hub's editors share what has been lifting their spirits, from gift guide browsing to the simple gratitude of a long season ending. It's a warm, unhurried pause for anyone craving a little cheer before the calendar turns.",
+   "url": "https://lithub.com/heres-whats-making-us-happy-this-week-dec1826/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/Untitled-Design-29.png",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "25 Vegetarian Thanksgiving Recipes",
+   "note": "Skip the turkey without skipping the table: these vibrant, seasonal vegetarian Thanksgiving dishes are a lovely, crowd-pleasing way to fill your holiday kitchen with warmth and color.",
+   "url": "https://www.101cookbooks.com/vegetarian-thanksgiving-recipes/",
+   "image": "https://images.101cookbooks.com/vegetarian-thanksgiving-recipes-h1.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The 9 Best Kitchen Deals From Our Favorite Budget-Friendly, Space-Saving Brand, Starting at $18!",
+   "note": "Budget-friendly kitchen gear with a space-saving streak is always worth a browse, especially when the prices start as low as $18 and your counters are already crowded.",
+   "url": "https://www.thekitchn.com/best-hamilton-beach-walmart-deals-23857391?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Martha Stewart Ranks Her Favorite Holiday Foods",
+   "note": "There's something delightfully intimate about Martha Stewart picking her favorite holiday dishes over a lunch at her own Las Vegas restaurant, so pull up a chair and enjoy the company.",
+   "url": "https://www.eater.com/martha-stewart/1009684/martha-stewart-lets-do-lunch-video-las-vegas",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/EAT_LDL_014_THUMB_SYN.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The Bay Leaf Has Entered Its Dessert Era",
+   "note": "The humble bay leaf, long relegated to the stockpot, is turning up in custards and cakes with a fragrant, slightly mysterious charm that's well worth a curious sniff.",
+   "url": "https://www.saveur.com/culture/bay-leaf-dessert-era/",
+   "image": "https://www.saveur.com/uploads/2026/12/photo-scott-semler_food-styling-jason-schreiber_prop-styling-maggie-dimarco_.20261013_Saveur_Holiday_Bay-Leaves_0337.jpg?auto=webp",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-19",
+   "ampm": "morning",
+   "edition": "2026-12-19-morning.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
   {
    "section": "music",
    "title": "If pop stardom is collapsing, these stars are taking the industry with them",
