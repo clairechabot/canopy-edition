@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:52:48.560177+01:00",
+ "generated_at": "2026-12-22T00:45:49.355719+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,625 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Cécile McLorin Salvant: Different 'textures and colors' make a voice beautiful",
+   "note": "A late-night conversation with a jazz singer who hears color in every note, unpacking how a single melody can be bent into something entirely her own.",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087778/cecile-mclorin-salvant",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Chairlift’s Patrick Wimberly Announces New Digital Album Format ALBM",
+   "note": "A curious little peek at a new format that feels like flipping open a mysterious album sleeve in a dim, experimental studio.",
+   "url": "https://stereogum.com/2575902/chairlifts-patrick-wimberly-announces-new-digital-album-format-albm/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SnapInsta-Ai_4043548497285106258.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Os Mutantes’ Sérgio Dias Announces Retirement From Performing",
+   "note": "A bittersweet farewell to the stage, tinged with the wistful hush of a final encore after the lights have already dimmed.",
+   "url": "https://stereogum.com/2575644/os-mutantes-sergio-dias-announces-retirement-from-performing/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-21T133222.522.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Bask In The Low-Key Splendor Of Danny Paul Grody’s Furniture Music III",
+   "note": "Soft, hazy ambience best savored with a cup of tea while the afternoon light drifts across the room unnoticed.",
+   "url": "https://stereogum.com/2575640/bask-in-the-low-key-splendor-of-danny-paul-grodys-furniture-music-iii/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/a2856483521_10_0c5db6.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Our Best Albums of the Year: Reader Poll Results",
+   "note": "A cozy year-end gathering of voices, like a crowded front porch swapping favorite records as the evenings grow long.",
+   "url": "https://nodepression.org/our-best-albums-of-the-year-reader-poll-results/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/2026-Reader-Poll-Graphic-1.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+   "note": "A gossipy, sly tale of pop-song rivalry, served up with the smirk of someone who remembers exactly who sang what first.",
+   "url": "https://www.youtube.com/embed/s6jkfduyaDo",
+   "image": "https://media.pitchfork.com/photos/6b298a29517cf966d608c5b9/master/pass/Chris-Butler-Gwen-Stefani.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Faye Wong, a Phoebe Bridgers Remix, and More: This Week’s Pitchfork Selects Playlist",
+   "note": "A sprawling, eclectic mixtape that feels like browsing a friend's late-night listening history, full of unexpected detours and stray gems.",
+   "url": "https://jacquesgreene.bandcamp.com/track/phoebe-bridgers-kill-me-jg-edit",
+   "image": "https://media.pitchfork.com/photos/6b296401890e611ef222ef99/master/pass/P4K26-1221_Selects_2x1.gif",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi",
+   "note": "A heavy, heartfelt tribute that lands like a quiet winter silence, weighted with genuine grief and the warmth of an unlikely friendship.",
+   "url": "https://consequence.net/2026/12/mike-patton-mourns-former-nhl-goalie-antti-niemi/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Antti-Niemi-and-Mike-Patton.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
+   "note": "Pure, electric gratitude pulsing with the thrill of a legendary stage moment, the kind that still gives you goosebumps retelling it.",
+   "url": "https://www.youtube.com/embed/BY89wQJwmg0",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Jason-Momoa-Ozzy-Osbourne.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Energize",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Jack Black and The Rock Blown Away by “Final Countdown” Flashmob Performance at Jumanji Premiere",
+   "note": "A giddy, feel-good surprise party that bursts with stadium-sized joy and the delighted disbelief of stars caught off guard.",
+   "url": "https://www.youtube.com/embed/HbYw9Z5u8IU",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Jack-Black-and-The-Rock-Flashmob.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Top Jazz Releases of 2026, Henkin Edition",
+   "note": "A thoughtful, unhurried stroll through the year's finest jazz, like flipping through a well-worn crate in a quiet record shop on a winter afternoon.",
+   "url": "https://www.jazztimes.com/reviews/albums/top-jazz-releases-of-2026-henkin-edition/",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/collage-henkin-2026-scaled.jpg",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Podcast 576: Richard Bennett",
+   "note": "A warm, unhurried back-porch conversation with a seasoned Nashville picker, full of stories that feel like sitting close to a fire and listening.",
+   "url": "https://www.fretboardjournal.com/podcasts/podcast-576-richard-bennett/?utm_source=rss&utm_medium=rss&utm_campaign=podcast-576-richard-bennett",
+   "image": "https://images.fretboardjournal.com/wp-content/uploads/2026/12/21142327/bennett-scaled.jpeg",
+   "source": "Fretboard Journal",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Who Was The Real Jane Seymour? Henry VIII's Favourite Queen",
+   "note": "Historic Royal Palaces takes on the rhyme 'divorced, beheaded, died' and the 'Plain Jane' label that usually casts Jane Seymour as Anne Boleyn's forgettable successor. The episode focuses on what power Jane actually held as queen, which makes it a useful corrective for anyone who thinks of her as a passive figure. At nearly an hour, it has the depth to back that argument with evidence.",
+   "url": "https://www.youtube.com/watch?v=WcDsKsJSVJw",
+   "image": "https://img.youtube.com/vi/WcDsKsJSVJw/mqdefault.jpg",
+   "source": "Historic Royal Palaces",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Handaxe: The Tool That Changed Human Evolution",
+   "note": "Tristan Hughes sits down with archaeologist Prof. John McNabb to examine the handaxe, a shaped stone tool that stayed in use for well over a million years and spread across continents. The conversation centres on why such a simple object was so versatile and what it suggests about how early humans adapted to changing environments. Expect a relaxed, expert-led discussion that rewards a full hour of attention.",
+   "url": "https://www.youtube.com/watch?v=NJsIud2VkDI",
+   "image": "https://img.youtube.com/vi/NJsIud2VkDI/mqdefault.jpg",
+   "source": "The Ancients",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "How He Grows So Much Food in a Small, Shady Garden",
+   "note": "GrowVeg's Ben shows how he produces a lot of food in a small, shaded plot with poor soil, using raised beds and containers as the main fix. If your garden has similar limits, the practical value is in seeing the layout and method in action rather than in theory. The half-hour runtime keeps it focused on the growing setup itself.",
+   "url": "https://www.youtube.com/watch?v=ob9Bu0XdK-A",
+   "image": "https://img.youtube.com/vi/ob9Bu0XdK-A/mqdefault.jpg",
+   "source": "GrowVeg",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Inspire",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Real Cost of AI Will Shock You",
+   "note": "Be Smart starts from a real split in the debate: one camp calls AI's environmental footprint minimal, the other calls it a catastrophe. The team says they went looking for the underlying evidence and found something stranger than either side suggests, and the video links its sources in the description. It's a good pick if you want to move past the headline numbers and see how the claims were actually checked.",
+   "url": "https://www.youtube.com/watch?v=YgoiujmwLKI",
+   "image": "https://img.youtube.com/vi/YgoiujmwLKI/mqdefault.jpg",
+   "source": "Be Smart",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+   "note": "A water treatment plant in Ohio is generating clean power from panels floating on its own reservoir, so the sunlight that would otherwise go unused is doing double duty. It is a practical example of how existing infrastructure can be quietly made cleaner without taking up any extra land.",
+   "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Inspire",
+    "wonder"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Communication expert shares 2-step method for talking to people who never admit they’re wrong",
+   "note": "A communication expert offers a concrete, low-drama approach for conversations with people who dig in and refuse to budge, which is a common source of frustration in daily life. Anyone who has tried to talk across a disagreement will find a usable idea here, and it suggests that stubborn exchanges can still go somewhere constructive.",
+   "url": "https://www.upworthy.com/how-to-talk-to-people-that-cant-admit-theyre-wrong-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/01/origin_e75fec.png?w=648&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Calm Down",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+   "note": "A cove this serene is only reachable by speedboat or by a winding mountain pass, which feels like the beach itself is keeping a few secrets. Its turquoise shallows are well worth the detour.",
+   "url": "https://www.atlasobscura.com/places/ky-co-beach",
+   "image": "https://img.atlasobscura.com/hPo9Jzrzw4mirPQnqZgj_ezMNlsUxXrKIjQC717qxYc/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81ZWI4/ZmJhZC1mMTMzLTRh/MTUtYTVjYS1mZWUx/YzA2YmMyYjAzMDli/NWI0YjJmZTczZWFi/Y2RfMTAwMDAxMDE3/Mi5wbmc.png",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Vértice in Madrid, Spain",
+   "note": "A monument made of nothing but light, rising six meters outside a press association, is a rather pointed choice for a city that prizes its headlines. It asks passersby to stop and look at something that refuses to stay still.",
+   "url": "https://www.atlasobscura.com/places/vertice",
+   "image": "https://img.atlasobscura.com/5RHRPYV9Vj3W0VCh6_N_NVHSdxA2AouoUbmQBdtsgmw/rt:fit/w:600/c:2222:1481:nowe:110:508/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iODFk/OGY2YS02NjE5LTRk/NmEtYjE2MS1mOWU1/MzFlNGY1Y2M2OTE3/MjkwZmQ3ZDZhZTlh/MjNfSU1HXzA3MzQu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Corning Whistle in Corning, New York",
+   "note": "Long after the factories fell silent, Corning still sounds a steam whistle at 6:45 each morning, as though the workers are still expected. There is something quietly haunting about a town that keeps calling shifts that no longer exist.",
+   "url": "https://www.atlasobscura.com/places/corning-whistle",
+   "image": "https://img.atlasobscura.com/rse4yzg3BnGuxa5rEMlmhvT9H-eQmM0wg62KmcT0P_w/rt:fit/w:600/c:1097:731:nowe:1605:861/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hYTky/YWFmOC1hZTA1LTQ2/NzktYmNhMC00NTY2/NDMyMGNhMDVmMDlh/NDBhNGU4YjQ2NmY3/MTFfSU1HXzYzMjcu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "This Fragile, 3,300-Year-Old Ostrich-Feather Fan Was Crafted for Tutankhamun Himself to Hold. It's a Rare Look at the Pharaoh's Everyday Life",
+   "note": "A fan of ostrich feathers and ivory, made for a boy king to hold, survives more than three thousand years to show us something almost intimate. It is a rare glimpse of Tutankhamun not as a legend, but as someone who simply needed to keep cool.",
+   "url": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/n6Cn1mT2WpscdEmEZW9t9gCrktQ=/fit-in/1600x0/filters:focal(640x482:641x483)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/6d/dc6d7fa8-d394-410b-aead-6e8c0be4947f/tut_3.jfif",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+   "note": "Roger, a thirty-five-year-old chimpanzee, is now the first of his species to carry a pacemaker, and he has returned to leading his family. It is a remarkable reminder of how much of our medicine is quietly reaching across the species line.",
+   "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/BV1gOzmYZSSoYWn0zNFlvMpWEPE=/fit-in/1600x0/filters:focal(1024x770:1025x771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f6/96/f6969c77-310b-4202-b317-763026c182c0/roger-selfie.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Top Ten Dinosaur Stories of 2026",
+   "note": "A year of dinosaurs gives us a horned beast, a fruit-eating relative, and a strangely clawed hand, each a small mystery surfacing from the rock. Somewhere in there, a skeleton sold for a record sum, which is its own curious kind of afterlife.",
+   "url": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/SdppDNdcsFdZneZLB-Uh_uIOk_A=/fit-in/1600x0/filters:focal(500x329:501x330)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/07/1b/071b15ce-0fc9-4b25-8b4d-c7e3279cd7c8/smithmag-2026topdinostories.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "'Almost All' the Works at a Picasso Show at This French Chateau Were Fakes, Authorities Say, Pointing to a Vast European Forgery Network",
+   "note": "Nearly every Picasso on display at a French chateau turned out to be counterfeit, and the police have found thousands more pieces along with tools for forging provenance. The most unsettling part is how far the network reaches, suggesting the fakes may have been hanging in plain sight for quite some time.",
+   "url": "https://www.smithsonianmag.com/smart-news/almost-all-the-works-at-a-picasso-show-at-this-french-chateau-were-fakes-authorities-say-pointing-to-a-vast-european-forgery-network-180990091/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/AkmCJ4FeJWtOrbg5r4-YsaN1vjo=/fit-in/1600x0/filters:focal(640x427:641x428)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a9/84/a984a598-9f88-41a5-8ad1-273ae9be88de/1280px-chateau_de_kerouzere.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Following health tips can take up to 22 hours daily. Who has that?",
+   "note": "Wellness advice assumes we have endless hours to spare, yet for many people the daily tally of recommended habits would take most of a day to carry out. It is a sobering reminder that good health can be a matter of time as much as willpower.",
+   "url": "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "note": "A flagship hypothesis, long assumed to be true, has been disproved, and the ripples reach into the famous P versus NP question at the heart of computing. Some of the field's oldest certainties now have to be quietly rewritten.",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+   "source": "Quanta Magazine",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+   "note": "A pavilion of steel and iridescent acrylic turns ordinary light into a slow wash of color, so that visitors become part of the artwork. It is the kind of structure that makes you wonder what a rainbow would look like if it had been designed on purpose.",
+   "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "wonder",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Kento IIDA Renders Chance Events and Uncanny Trips in Bold Illustrations",
+   "note": "Kento IIDA's illustrations place mythical giants alongside cars hurtling off the road, a collision of the ancient and the mundane. The effect is strangely dreamlike, as though a fairy tale had taken a wrong turn into traffic.",
+   "url": "https://www.thisiscolossal.com/2026/12/kento-iida-digital-illustrations/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/iida-1.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "playful",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Best of 2026: All Our Number Five Story Picks",
+   "note": "A tidy basket of the year's end-of-list stragglers, the stories that trailed behind our Top 5 picks, which makes for an easy, low-stakes way to close out 2026. Pour something warm and let the caboose do its work.",
+   "url": "https://longreads.com/2026/12/17/best-of-2026-number-five-story-picks/",
+   "image": "https://longreads.com/wp-content/uploads/2026/12/All-Our-Number-Fives-Border.png",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Lit Hub Daily: December 21, 2026",
+   "note": "Megan Marshall traces the history of women who wrote biographies of other women, a quietly radical tradition hiding in plain sight. Pair it with a Ukrainian writers' conversation on how language holds up under war, and you have an unhurried half-hour of thinking about who gets to tell whose story.",
+   "url": "https://lithub.com/lit-hub-daily-december-21-2026/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/DameRebeccaWest.jpg",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Security Clearances Aren’t What They Used to Be",
+   "note": "The Nvidia scandal becomes a window onto how casually the current administration treats secrecy, once the most solemn of government duties. It's a sobering read about what happens when the locks stop mattering.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Satisfied",
+   "note": "A short story, which means you can read it in one sitting and still have time to sit with it afterward. Its brevity is the invitation: a single, contained evening spent in someone else's quiet, particular world.",
+   "url": "https://www.theatlantic.com/books/2026/12/jack-livings-satisfied-short-story/689886/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The hominin in the mirror",
+   "note": "Peter Sahlins asks why the Neanderthal, our nearly-human double, has been so persistently useful as a mirror for what we think it means to be human. It's a thoughtful, unsettling essay about how we keep borrowing the face of an extinct cousin to ask who we are.",
+   "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+   "image": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=jpeg",
+   "source": "Aeon",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "99-Million-Year-Old Hairy Snail Found Trapped in Amber",
+   "note": "A hairy snail, nearly 99 million years old, preserved mid-crawl in amber, is the kind of small wonder that makes deep time feel suddenly intimate. It's a brief, delightful detour into the patience of the fossil record and the surprising ordinariness of ancient creatures.",
+   "url": "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/hairy_snail_header_image.png",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "wonder",
+    "playful"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Chocolate chunk olive oil cookies",
+   "note": "These chocolate chunk olive oil cookies are a warm, easy bake for a cosy evening, and they're just the thing to fill the kitchen with the scent of butter and chocolate.",
+   "url": "https://www.davidlebovitz.com/chocolate-chip-olive-oil-cookies-recipe/",
+   "image": "",
+   "source": "David Lebovitz",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Staub’s End-of-Year Deals Include Dutch Ovens, Cookware Sets, and More (Up to 61% Off!)",
+   "note": "If a cast-iron Dutch oven has been on your wish list, Staub's year-end sale is a handsome excuse to finally add one to your kitchen, with a free petite French oven thrown in for good measure.",
+   "url": "https://www.thekitchn.com/best-staub-end-of-year-deals-2026-23857384?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Energize"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The Best Meals Our Editors Ate in 2026",
+   "note": "Eater's editors look back over the meals that stayed with them through 2026, a lovely, unhurried read to savour before the new year's plans take over.",
+   "url": "https://www.eater.com/dining-out/1011075/the-best-meals-eater-editors-ate-in-2026",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/BMO2026c.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Mushroom and Bacon Toasts",
+   "note": "Crisp, smoky lardons and earthy mushrooms on toast make a quick, satisfying appetizer that feels special without asking much of your afternoon.",
+   "url": "https://www.saveur.com/recipes/mushroom-bacon-toasts/",
+   "image": "https://www.saveur.com/uploads/2026/12/photo-Tristan-deBrauwere_TD_12_04_26_226.jpg?auto=webp&width=1600&height=2000",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-22",
+   "ampm": "morning",
+   "edition": "2026-12-22-morning.html",
+   "moods": [
+    "cozy",
+    "Energize"
+   ]
+  },
   {
    "section": "music",
    "title": "The Waitresses’ Chris Butler On “Christmas Wrapping” Copycats, Loving Olivia Rodrigo, And The Royalties That Bought Jeffrey Dahmer’s Childhood Home",
