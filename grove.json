@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:26:27.147065+01:00",
+ "generated_at": "2026-12-23T06:59:24.128255+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,657 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Another Clubgoer Goes Missing Near Pacha FKA Brooklyn Mirage",
+   "note": "A nightlife story that drags the glitter of the dance floor into a cold, uneasy hush outside the club doors.",
+   "url": "https://stereogum.com/2638781/another-clubgoer-goes-missing-near-pacha-fka-brooklyn-mirage/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/pacha.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sky Ferreira & Charli XCX Trade Receipts Over Wuthering Heights Credits",
+   "note": "A bitter tug-of-war over songwriting credit that crackles with the static of a late-night group chat gone sour.",
+   "url": "https://stereogum.com/2638476/sky-ferreira-says-she-was-treated-like-garbage-over-wuthering-heights-soundtrack/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Sky-Charli.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Stream Frost Children & Kim Petras’ New EP FC vs. KP",
+   "note": "Synth-slicked pop tension, all neon hooks and bright, bruised defiance, ready for a midnight drive with the windows down.",
+   "url": "https://stereogum.com/2638269/stream-frost-children-kim-petras-new-ep-fc-vs-kp/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/unnamed-2026-12-22T123502.741.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "ALBUM REVIEW: Matt Pond PA Blends Indie and Americana Sounds on 'Permanent Change (Part 1)'",
+   "note": "Wind-worn front porch Americana where indie shimmer and roots grit share a rocking chair at dusk.",
+   "url": "https://nodepression.org/album-review-matt-pond-pa-blends-indie-and-americana-sounds-on-permanent-change-part-1/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/bananago_20261218_200754.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "THROUGH THE LENS: ND Photographers' Favorite Albums of 2026",
+   "note": "A scrapbook of lamplit favorites, each photographer's pick glowing like a snapshot pulled from a well-loved album sleeve.",
+   "url": "https://nodepression.org/through-the-lens-nd-photographers-favorite-albums-of-2026/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/rickdavidson-BelaFleckMyBluegrassHeart.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Frost Children and Kim Petras Link Up for New EP",
+   "note": "A quick, glossy jolt of pop collaboration, sparkling and brief like a cocktail-bar encore.",
+   "url": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
+   "image": "https://media.pitchfork.com/photos/6b2ab1870e6035ea6002d9e4/master/pass/unnamed%20-%202026-12-22T120459.660.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sault Return With Surprise Album Untitled (Courage)",
+   "note": "Hushed, shadowy surprise drops from a collective that feels like a secret whispered through a half-open door.",
+   "url": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/",
+   "image": "https://media.pitchfork.com/photos/6b2aa2fe110943d0ec87a781/master/pass/image%20(4).jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Solange Launches A Seat at the Table Archive",
+   "note": "A warm, nostalgic rummage through rehearsal-room memories, like flipping open a dusty photo album of sold-out nights.",
+   "url": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
+   "image": "https://media.pitchfork.com/photos/6b2a979b7e6ad9eef5580c26/master/pass/GettyImages-894715796.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
+   "note": "A solemn, sun-faded salute to a Hollywood giant, with tributes rolling in like a long, respectful exhale.",
+   "url": "https://consequence.net/2026/12/clint-eastwood-tributes/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Clint-Eastwood.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Clint Eastwood, Hollywood’s Defining Antihero and Director, Dead at 96",
+   "note": "A somber farewell to a rugged screen legend, the weight of a dusty western sunset settling over the page.",
+   "url": "https://consequence.net/2026/12/clint-eastwood-dead/",
+   "image": "https://consequence.net/wp-content/uploads/2022/07/clint-eastwood-dead.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
+   "note": "A simmering feud laid bare in screenshots and voice memos, sharp with betrayal and late-night accusations.",
+   "url": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/sky-Ferreira-charli-xcx.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Kenny Barron Brings New Sextet to Village Vanguard",
+   "note": "Smoky, unhurried Village Vanguard elegance where a legendary pianist's velvet touch fills the cellar with quiet grace.",
+   "url": "https://www.jazztimes.com/reviews/live/kenny-barron-brings-new-sextet-to-village-vanguard/",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/Unknown-1.jpeg",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why can't your hands pass through each other? (Answer: Quantum mechanics)",
+   "note": "This short video answers the question of why solid objects don't pass through each other by tracing it to electron spin, where a full turn doesn't return an electron to its starting state and needs two turns. It then connects that property to the Pauli exclusion principle, which keeps electrons from occupying the same space. At under three minutes, it's a clean, concrete explanation of a physics idea most people have never had explained.",
+   "url": "https://www.youtube.com/watch?v=r9Wk5DEuf3A",
+   "image": "https://img.youtube.com/vi/r9Wk5DEuf3A/mqdefault.jpg",
+   "source": "FloatHeadPhysics",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Mathematician Fact Checks Math Slop",
+   "note": "Mathematician Po-Shen Loh goes through viral math posts and AI-generated math content, checking which claims hold up and which are misinformation. The value is in watching a professional work through real examples, so you learn how to spot faulty math yourself. At 30 minutes, it's a longer watch best saved for when you have time to follow the reasoning.",
+   "url": "https://www.youtube.com/watch?v=oXChD2e4Dmo",
+   "image": "https://img.youtube.com/vi/oXChD2e4Dmo/mqdefault.jpg",
+   "source": "WIRED",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Which AI is the best liar?",
+   "note": "Dwarkesh Patel spent $20,000 in API credits pitting AI models against each other in Blood on the Clocktower, a social deception game of bluffing and hidden roles. The result is a concrete comparison of how well different models lie, scheme, and reason as a team to uncover conspiracies. It's a useful window into how far AI deception and collaboration have progressed over the past year.",
+   "url": "https://www.youtube.com/watch?v=1NQwfImTseU",
+   "image": "https://img.youtube.com/vi/1NQwfImTseU/mqdefault.jpg",
+   "source": "Dwarkesh Patel",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "who is the secret investment banker?",
+   "note": "At just over two minutes, this short piece builds to a reveal about a secret investment banker, with the creator noting the answer was obvious in hindsight. It's a quick, playful watch rather than a deep dive, so go in expecting a punchline rather than a finance lesson. Worth the time only if you enjoy short-form finance humor.",
+   "url": "https://www.youtube.com/watch?v=hySZ6KeYaAM",
+   "image": "https://img.youtube.com/vi/hySZ6KeYaAM/mqdefault.jpg",
+   "source": "Good Work",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+   "note": "Submerged prehistoric forests have turned into thriving reef-like habitats full of marine life, showing how drowned landscapes can be reclaimed by nature in unexpected ways. It is a reminder that ecosystems often find a way to rebuild, even after dramatic change.",
+   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Musician dresses as ‘Spider-Man’ and sings heartbreaking songs on a street corner. He’s gaining fans by the minute.",
+   "note": "A street musician in a Spider-Man costume singing heartfelt songs is winning over passersby one listener at a time, a small but real reminder that kindness and sincerity still find an audience. Sometimes the simplest act of showing up and sharing something honest is enough to connect.",
+   "url": "https://www.upworthy.com/musician-dresses-as-spider-man-and-sings-heartbreaking-songs-on-a-street-corner-hes-gaining-fans-by-the-minute/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/busker-in-england.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Old mice regained youthful bone-building cells after three months of this treatment",
+   "note": "Older mice regaining bone-building cells after a three-month treatment suggests that some of the effects of aging may be more reversible than previously thought. For anyone living with brittle bones or slowing recovery, this research offers a genuine glimmer of possibility.",
+   "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+   "image": "",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+   "note": "The river below has kept its secret for centuries, but legend insists Nongae took a Japanese general down with her at Uiam Rock, turning a victory banquet into a final, unwelcome invitation. Some guests are never meant to leave.",
+   "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+   "image": "https://img.atlasobscura.com/a0K0uG6ee_AIGtWHOLAESVCwrwIWHLygRIdSSCX3cbE/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9jNzhm/ZDliMS0wNGNjLTRk/ZWUtYjZlYy04OTRi/ODk1OTRiZGRmYTdh/MWZiYzIyYzExYjNl/NTNfZmFyLmpwZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Enoura Observatory in Odawara, Japan",
+   "note": "Despite the name, there is no telescope here, only terraced grounds and a tea room shaped by Hiroshi Sugimoto's eye. It asks you to look down at the earth instead of up at the heavens, which is a rather lovely reversal.",
+   "url": "https://www.atlasobscura.com/places/enoura-observatory",
+   "image": "https://img.atlasobscura.com/7rBt-3lnd1uPDIhBcrRQiu3kkQrKchCqzUdLrvfOwL8/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iMGMw/YmM1Ni03ZDc2LTQ1/ZGMtOTFmNS1kMmY1/YzYxMGI2M2NmZjZi/NDg2MjZlNWVlMDAx/MDRfSU1HXzE5MDAu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Maquette for the Leeds Brick Man in Leeds, England",
+   "note": "This two-meter clay figure is the ghost of a giant that never rose: a 120-foot brick man meant to stand over a Leeds wasteland. The ambition survives in miniature, quietly waiting for a skyline that never arrived.",
+   "url": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
+   "image": "https://img.atlasobscura.com/VI32ji-xjQJeBztUW0YbokTIjCaeGyrLg9BPG6OaST0/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zMGE0/MDc0ZC03ZTI3LTRk/ZjctYWQyMy01MjQx/MTM3YWY3MDE3ODYy/ZDYzOWYyYWVlYzdj/YjVfSU1HXzUxMTEu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+   "note": "Gothic arches rising out of Vietnamese rice fields make this seminary feel like a European dream that wandered off the map. Its hidden printing house, tucked beneath the star trees, may be the most curious chapter of all.",
+   "url": "https://www.atlasobscura.com/places/lang-song-seminary",
+   "image": "https://img.atlasobscura.com/srsICC_86XU4u8N_HknF3uDKJsPhI-a6wdtMZE0CorA/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xY2Iw/YTRkMy04YzZlLTQ2/YzYtOTFiYi1iMDMw/Zjk1MmZlNzY2MTdm/MGEzMGQyOGQ5OTNm/YTJfcGhvdG9fMjAy/Ni0wOS0yN18xNy0w/NC0yMy5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Archaeologists in Egypt Unearthed a 3,200-Year-Old Burial Shaft and Three Sarcophagi Linked to the Royal Family of Ramses II",
+   "note": "The tombs discovered in Saqqara belong to one of the 19th-Dynasty pharaoh's wives and his son, prince Khaemwaset, who is considered to be the world's first Egyptologist for his work restoring older royal monuments",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/jPWC6Ow0QeQhACRpm8uL5ohKqGA=/fit-in/1600x0/filters:focal(640x430:641x431)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/87/e4/87e485b3-42ea-4d00-acff-cd401a0dacea/969735378_1601302075364666_3935581678210319307_n.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+   "note": "Researchers created a special substance that, within seconds of being exposed to room-temperature carbon dioxide, can turn into plastic. The resulting material is held together with strong but reversible molecular bonds, so it can be broken down and remade relatively easily",
+   "url": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/iQiDBlLXs1nJNaEm0WdjW2LRObs=/fit-in/1600x0/filters:focal(3061x2026:3062x2027)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/1e/1c1e8d4b-0f11-442c-861e-54e37f417967/plastic.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "As He Ascended to the Presidency, John F. Kennedy Carried This Crocodile Hermès Briefcase Everywhere. His 'Constant Companion' Could Fetch Over $2 Million at Auction",
+   "note": "The briefcase is thought to have been bought for Kennedy in the 1930s by his father, who served as ambassador to the United Kingdom. For decades, it held the young politician's speeches, memos and confidential documents",
+   "url": "https://www.smithsonianmag.com/smart-news/as-he-ascended-to-the-presidency-john-f-kennedy-carried-this-crocodile-hermes-briefcase-everywhere-his-constant-companion-could-fetch-over-2-million-at-auction-180990101/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/YucHcExeCdI73IRXGp2ICvXRCNU=/fit-in/1600x0/filters:focal(960x672:961x673)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dd/19/dd19856c-e7e3-441b-a4b1-5e2846622466/2027_nyr_25185_0024_000president_john_f_kennedys_shiny_black_-5ff5329948761b3fcd926d0c991140c9.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Ten Most Significant Science Stories of 2026",
+   "note": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery",
+   "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/tWq7C_naJlXpDXa4tpbQN16S2CA=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/56/d3/56d36a63-2fc3-4c11-a0db-c644101ba830/smithmag-2026sciencestories-v2.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "This fish’s cells can be turned into tiny lasers",
+   "note": "The natural world has long inspired laser physicists. To emit a focused beam, neon tetra fish’s cells just need a dye and a power boost.",
+   "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The CrossFit Ideology",
+   "note": "Behind the high-intensity workouts lies a philosophy of self-improvement rooted in neoliberal ideas about individual success.",
+   "url": "https://daily.jstor.org/the-crossfit-ideology/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/the_crossfit_ideology_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Energize",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
+   "note": "\"I find natural environments particularly conducive to this process of letting go of thoughts and expectations, or what I think of as self-emptying,\" Hu says.",
+   "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/hu-9.jpg",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Calm Down",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
+   "note": "\"I see glass as an extension of the digital screen,\" says Carson Teal.",
+   "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/teal-960x1280.gif",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
+   "note": "Some of the shots were created by leaving a camera running continuously for more than a week.",
+   "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
+   "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/dormoy-4.gif",
+   "source": "Colossal",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Area Man Buys Paper",
+   "note": "A former disinformation reporter now runs a spoof newspaper and a mock conspiracy hub, which raises a delicious question: what happens to someone who spent years chasing lies once he starts telling them on purpose? Pour a cup of tea and find out how he justifies the joke.",
+   "url": "https://longreads.com/2026/12/22/area-man-buys-paper/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Calgary Flames goalie Devin Cooley traded a puck for some Kierkegaard.",
+   "note": "A Calgary Flames goalie trades a puck for a volume of Kierkegaard, an exchange so unexpected it makes you wonder what else passes between players in a locker room. It's a charming bit of hockey-adjacent philosophy for a slow afternoon.",
+   "url": "https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/kierkegaard-cooley-nhl.jpg",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Demographic Crisis Comes for Colleges",
+   "note": "Even the big, brand-name schools are feeling the chill as the pool of incoming students shrinks, and the ivy-covered gates no longer look as secure as they once did. It's a sober, clear-eyed look at what a demographic reckoning means for campuses that assumed they were safe.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "An Ode to Piglet",
+   "note": "A. A. Milne's timid little pig has quietly taught a century of children that fear is no disgrace, and this ode considers why the trembling Piglet has become such a comfort. Read it for the warmth of an old friend who has always been allowed to be scared.",
+   "url": "https://www.theatlantic.com/books/2026/12/winnie-the-pooh-100th-anniversary-piglet-bravery/689868/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Colorful Science Behind a Peacock’s Shimmer",
+   "note": "A peacock's dazzling shimmer comes not from pigment alone but from nanoscale layers stacked with remarkable precision, turning a showy bird into a lesson in physics. Settle in to see how perfect order produces such luminous color.",
+   "url": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2510820205.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "There is a transformative power in learning how to pause",
+   "note": "A therapist considers the small gap between impulse and action, and how a single held breath can reshape the way we treat one another. It's a gentle argument for learning to wait, and a quiet reminder of how much room a pause can make.",
+   "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+   "image": "https://images.aeonmedia.co/images/37324c3f-23cf-4e3b-aa93-fde5b0610c41/sz-caitlin-venerussi-wlysmppqtws-unsplash.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "How to Poach Pears",
+   "note": "Tender, jewel-toned pears gently poached until fragrant, a lovely and easy way to turn a basket of market fruit into a cozy seasonal treat.",
+   "url": "https://www.davidlebovitz.com/how-to-make-poached-pears/",
+   "image": "",
+   "source": "David Lebovitz",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "10 Festive New Year’s Eve Cocktails to Make at Home",
+   "note": "Ten festive New Year's Eve cocktails that promise a little sparkle for the countdown, so your glass can match the moment.",
+   "url": "https://www.thekitchn.com/cocktail-recipes-new-years-eve-23862392?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "playful",
+    "Energize"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The Year Prices Became Laughably Absurd",
+   "note": "A wry look at how the cost of everyday life became so outlandish that even Lucille Bluth would need a moment to recover.",
+   "url": "https://www.eater.com/dining-out/1011924/why-are-restaurants-so-expensive-now",
+   "image": "https://platform.eater.com/wp-content/uploads/sites/2/2026/12/AbsurdPrices_Final.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "source": "Eater",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "playful",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Phở Bắc (Northern Vietnamese-Style Pho)",
+   "note": "A deeply comforting bowl of northern-style pho, whose long-simmered beef broth and charred aromatics make it a worthy weekend project.",
+   "url": "https://www.saveur.com/article/recipes/pho-bac/",
+   "image": "https://www.saveur.com/uploads/2013/10/photo-heami-lee_food-styling-thu-buser_2026-04-29-Savuer_PhoBac-376-scaled.jpg?auto=webp&width=1600&height=2000",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-23",
+   "ampm": "morning",
+   "edition": "2026-12-23-morning.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
   {
    "section": "music",
    "title": "Joy Oladokun considers the weight of hope on her latest album",
