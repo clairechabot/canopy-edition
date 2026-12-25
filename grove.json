@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:09:39.288436+01:00",
+ "generated_at": "2026-12-25T06:58:26.956223+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,640 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Handel's 'Messiah' now has a Spanish version meant to reach more people",
+   "note": "A centuries-old hymn stepping into a new tongue, like an old family recipe finally passed down in the language of the neighborhood kitchen.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6077483/handels-messiah-now-has-a-spanish-version-meant-to-reach-more-people",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "wonder",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Top 40 Pop Songs Of 2026",
+   "note": "A glossy year-end rearview of the charts, humming with the bright, familiar buzz of songs you've heard through every store speaker and car window.",
+   "url": "https://www.youtube.com/embed/4D6qatXG5-A",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/best-top-pop-songs-2026.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "DJ Sabrina The Teenage DJ Releases New Album Mystic",
+   "note": "A sprawling, sun-bleached turntable marathon that feels like a late-night DJ set stretching past the point of sleep.",
+   "url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Screenshot-2026-12-24-at-2.40.15-PM.png?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Dijon Shares Comp Of Unfinished Songs Featuring Mk.gee, Andrew Sarlo, & More",
+   "note": "A peek into a songwriter's cluttered studio floor, where half-finished ideas glow like unfinished sketches pinned to the wall.",
+   "url": "https://www.youtube.com/embed/9ZrAYxWPN6c",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/a3032783435_10.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "BEST OF BLUES: December 2026",
+   "note": "A cozy holiday-season crate-dig through blues reissues, warm and gritty like a whiskey glass set down beside a crackling fireplace.",
+   "url": "https://nodepression.org/best-of-blues-december-2026/",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Big-mama-Thornton-and-The-Chicago-Blues-Band.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Blue Nile’s Robert Bell Dies at 74",
+   "note": "A quiet, bittersweet farewell to a Glasgow-born sound, drifting like rain on a window during a long, reflective winter evening.",
+   "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+   "image": "https://media.pitchfork.com/photos/6b2abf94b2d54d934073450c/master/pass/GettyImages-1327644938.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+   "note": "A bittersweet tribute to a sample-crate sorcerer whose jazzy, funky grooves still spin like warm vinyl in a crowded, sweaty basement.",
+   "url": "https://junglebrothers.bandcamp.com/album/bushcamp-volume-1",
+   "image": "https://media.pitchfork.com/photos/6b2d97289593ca232e5e184d/master/pass/GettyImages-1574907169.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
+   "note": "A sprawling, giddy three-hour mixtape rush, like skipping through a friend's endless playlist of unfiltered bedroom-party energy.",
+   "url": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
+   "image": "https://media.pitchfork.com/photos/6b2d5002a6ec2832f9c7888c/master/pass/dj-sabrina-new-album.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Zakk Wylde to Perform National Anthem at Seahawks-Rams Christmas Day Game",
+   "note": "A festive, roaring stadium moment where a shredding guitar hero's anthem hangs in the cold Christmas air before kickoff.",
+   "url": "https://consequence.net/2026/12/zakk-wylde-national-anthem-seahawks-rams-christmas-day-game/",
+   "image": "https://consequence.net/wp-content/uploads/2020/03/Zakk-Wylde.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Shane MacGowan: The Drunk Poet Who Saved Christmas",
+   "note": "A boozy, affectionate holiday toast to a ragged Irish poet, like sharing a pint and a sing-along by a crackling fire.",
+   "url": "https://www.youtube.com/embed/j9jbdgZidu8",
+   "image": "https://consequence.net/wp-content/uploads/2023/11/shane-macgowan-the-pogues-fairy-tale-of-new-york-Photo-by-Tim-RoneyGetty-Images.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
+   "note": "A wry, mournful tug-of-war over legacy, where fans' grief bumps up against the stubborn gray of official bureaucracy.",
+   "url": "https://consequence.net/2026/12/birmingham-airport-rejects-ozzy-osbourne-renaming/",
+   "image": "https://consequence.net/wp-content/uploads/2025/07/Untitled-3_81854a.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "VOX: Catherine Russell, Judi Silvano, Mavis Staples, Diane Schuur Share Seasoned Vocal Wisdom",
+   "note": "A warm, unhurried conversation with four seasoned voices, glowing like a late-evening lamp in a wood-paneled jazz lounge.",
+   "url": "https://www.jazztimes.com/blog/vox-catherine-russell-judi-silvano-mavis-staples-diane-schuur-share-seasoned-vocal-wisdom/",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/4b556af3-b82f-4645-b751-71227e369c41-scaled.jpg",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Spiders Getting Increasingly More Heinous | Lindsay Nikole",
+   "note": "Lindsay Nikole builds a 'spider iceberg' that moves from charming peacock spiders toward increasingly unsettling species, including the cordyceps spider that looks like zombie fungus and the Goliath bird-eater, the largest spider on record. It also makes a useful distinction, since camel spiders and whip spiders aren't true spiders but still earn a spot on the list. The pacing and humor make it a good pick if you want a half hour of spider facts without a dry lecture.",
+   "url": "https://www.youtube.com/watch?v=sd8i4Q6PFZI",
+   "image": "https://img.youtube.com/vi/sd8i4Q6PFZI/mqdefault.jpg",
+   "source": "Lindsay Nikole",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Historians LOVE Monty Python's Historical Epics",
+   "note": "Historians Honor Cargill and Eleanor Janega sit down to assess how accurately Monty Python's Life of Brian and The Holy Grail portray their historical settings. The premise gives you a real historian's take on what the films get right, what they get wrong, and why the comedy still works. At 92 minutes it's a long conversation, so it suits a relaxed evening more than a quick break.",
+   "url": "https://www.youtube.com/watch?v=OOO4h8pr81k",
+   "image": "https://img.youtube.com/vi/OOO4h8pr81k/mqdefault.jpg",
+   "source": "History Hit",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Year Of The Five Emperors: Rome's Bloody Civil War After Commodus!",
+   "note": "Tristan Hughes and Dr. Simon Elliott cover the Year of the Five Emperors, the chaotic succession fight that followed Commodus's assassination on New Year's Eve 192 CE. The episode focuses on the rapid turnover of emperors and the ambitions and ruthlessness of the men who competed for the throne. It's a clear, narrative-driven introduction to a period of Roman history that is often overlooked.",
+   "url": "https://www.youtube.com/watch?v=SkVwfKDpkU4",
+   "image": "https://img.youtube.com/vi/SkVwfKDpkU4/mqdefault.jpg",
+   "source": "The Ancients",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Maths of Christmas -  Sarah Hart",
+   "note": "Sarah Hart's Gresham College lecture starts with a practical question, why some holly leaves are prickly and others aren't, and uses it to lead into curvature. The chapter list shows a clear path from flat circles to bumpy surfaces, with the North Pole as an example of positive curvature and saddle shapes as negative curvature. It's a long lecture, but the chapters make it easy to jump in wherever your interest is.",
+   "url": "https://www.youtube.com/watch?v=AYH6j369oxo",
+   "image": "https://img.youtube.com/vi/AYH6j369oxo/mqdefault.jpg",
+   "source": "Gresham College",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Large Language Models explained briefly",
+   "note": "At under eight minutes, 3Blue1Brown gives a compact overview of how large language models work, covering chatbots, pretraining, and transformers. It was originally made for an exhibit at the Computer History Museum, so it's aimed at a general audience rather than engineers. If you want the basic mental model before diving into anything more technical, this is the quickest place to get it.",
+   "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+   "image": "https://img.youtube.com/vi/LPZh9BOjkQs/mqdefault.jpg",
+   "source": "3Blue1Brown",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Is All Quiet on the Western Front a Good Anti-War Movie?",
+   "note": "This 20-minute video takes on a direct question: is All Quiet on the Western Front actually an effective anti-war film? Rather than simply praising the movie, it weighs the film's choices against what an anti-war message needs to land. It's a focused piece of film analysis that will sharpen how you think about war movies more broadly.",
+   "url": "https://www.youtube.com/watch?v=6BlEOLy4MlE",
+   "image": "https://img.youtube.com/vi/6BlEOLy4MlE/mqdefault.jpg",
+   "source": "Like Stories of Old",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Biggest Myth About Disabled Parents",
+   "note": "Jessica Kellgren-Fozard, who is herself a disabled parent, goes after a common assumption about disabled parenting using her own experience rather than abstract advocacy. She describes things about parenting with a disability that she says she never expected, which gives the myth-busting a personal, grounded angle. The video is a sponsored segment for a 3D printer, which is worth knowing, but the core material is her firsthand account.",
+   "url": "https://www.youtube.com/watch?v=Q2UKncgz-vc",
+   "image": "https://img.youtube.com/vi/Q2UKncgz-vc/mqdefault.jpg",
+   "source": "Jessica Kellgren-Fozard",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Don't Start Seeds Until You Know This!",
+   "note": "Mind & Soil focuses on what to sort out before sowing, with the video centered on grow lights and lighting setup for indoor seed starting. The product links point to specific lights, so you can see the gear in use rather than just hear a general recommendation. At under ten minutes, it's a quick check before you spend money on seed-starting equipment.",
+   "url": "https://www.youtube.com/watch?v=lt15IRG7-gE",
+   "image": "https://img.youtube.com/vi/lt15IRG7-gE/mqdefault.jpg",
+   "source": "Gardening Experiments with Mind & Soil",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Burning Question Baffling Gardeners this Year",
+   "note": "GrowVeg addresses a frustrating and common puzzle: why chilli peppers come out either blisteringly hot or disappointingly mild from one season to the next. The video explains the likely causes behind the inconsistency instead of leaving gardeners to guess. At ten minutes, it's a practical watch for anyone who has been surprised by their chilli harvest.",
+   "url": "https://www.youtube.com/watch?v=iMAFshJo8C8",
+   "image": "https://img.youtube.com/vi/iMAFshJo8C8/mqdefault.jpg",
+   "source": "GrowVeg",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I Rode Japan's Insane Fireplace Train",
+   "note": "Abroad in Japan rides one of the rural lines and looks at the trouble facing Japan's countryside train services, which is a different story from the famous big-city network. The video balances the reputation of Japanese trains with the practical reality of running them in low-population areas. It's a good watch whether you're planning a trip off the usual routes or just curious about how rural transport holds up.",
+   "url": "https://www.youtube.com/watch?v=7FQ-1j0UmYg",
+   "image": "https://img.youtube.com/vi/7FQ-1j0UmYg/mqdefault.jpg",
+   "source": "Abroad in Japan",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+   "note": "A gardener who turned coding skills into an app for finding old trees worth seeking out is a lovely example of someone sharing their love of green things with others. It nudges people outside to notice and visit the ancient giants already growing near them.",
+   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Harlington-Yew-of-London-credit-Ethan-Doyle-White-CC-BY-SA-4.0.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "wonder",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
+   "note": "Researchers observing tigers behaving in ways that surprised them is a reminder of how much we still have to learn about wild animals, and how patient fieldwork can overturn long-held assumptions. Discoveries like this deepen our respect for the species and for the wild places they depend on.",
+   "url": "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/06/WP-Heather-TOP-SPLASH-2026-06-05T163253.460.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+   "note": "Packaging that breaks down as easily as an orange peel, made from seaweed, offers a practical way to cut the plastic that lingers in soil and oceans. It shows that materials drawn from the sea can replace waste that would otherwise pile up for generations.",
+   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+   "note": "Only 94 churches in the entire United States carry the minor basilica designation, and Notre Dame's Sacred Heart is one of them, a Gothic-revival jewel rising improbably from the cornfields of Indiana. It is a rare honor for a building that sits at the heart of a university rather than a cathedral city.",
+   "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+   "image": "https://img.atlasobscura.com/qBtso8Y1Osw4FmbH_L-38wYdrBWF-EE0bdQNiY0mAu0/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iODBk/NmViNC00ZTkzLTRh/ODQtOTU5Ni01NjBl/MTM4NGMwOTM4ODdk/N2M0MDA2MGNjMDlj/ZmVfSU1HXzU5OTAu/SlBH.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Cordero Coat of Arms in Madrid, Spain",
+   "note": "Many visitors take this carved stone emblem above a busy Madrid corner for the city's official crest, thanks to its heraldic bears. It actually commemorates Santiago Alonso Cordero, a 19th-century León businessman whom almost nobody remembers today, which makes it a lovely little puzzle hiding in plain sight.",
+   "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+   "image": "https://img.atlasobscura.com/B6kyfGTdiUM6nphbYg78p6k0sY2o0Sm1yUsN1uxifME/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wNTEz/M2JhNi1hZWQ4LTQ5/YTAtYjM0Ni0xYWM0/ZWQzNTQwNzcwMjVj/ZTQ4ZjNkYzViZGU2/YzZfSU1HXzA3MTcg/Mi5qcGVn.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Revolution in Tbilisi, Georgia",
+   "note": "Tbilisi has tucked an entire venue inside a bridge, where the river rushes beneath the city and a punk show or flickering television installation hums just overhead. There is something deliciously subterranean about a place where the whole city passes above your head while you listen.",
+   "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
+   "image": "https://img.atlasobscura.com/OpEM48LqNKJafNj5OBUOqNwtTXYHnQKUiPTWkC5MBNM/rt:fit/w:600/c:2358:1572:nowe:837:614/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80YTdm/M2ZhNS05MTQ0LTQy/ZjctYjNkYS0xOTM0/NWY0MmEyNjBjZDZl/ZTFhNTJjOGVkN2Qz/N2FfMTAtZW50cmFu/Y2UuanBn.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Monument to Human Rights in Paris, France",
+   "note": "Across from the Eiffel Tower stands a dense, almost secretive bronze-and-stone monument crowded with figures, diagrams, and texts in many languages, and somewhere in its clutter an acrobat is mid-backflip. It rewards the patient visitor who wanders close enough to read it, as if it were built to be decoded rather than admired from afar.",
+   "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+   "image": "https://img.atlasobscura.com/CPMAeqgc9S2nSMu90nvvG4njmAhQ9RgX2xm9Dr4TnFE/rt:fit/w:600/c:3072:2048:nowe:0:1736/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82MThj/NjZhOS05Y2M5LTQ3/YTAtODczMS01NmEw/NTZkODM2ZmM5MWU3/NWIzNWI3Mzc1OGJl/NjJfUFhMXzIwMjYw/ODI4XzEwNTUwNDY0/My5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Pancreatic cancer research leapt forward in 2026",
+   "note": "The approval of daraxonrasib marks a rare turn in a disease that has long resisted progress, and the vaccine work suggests the field is learning new tricks. For a cancer once notoriously hard to treat, 2026 may be the year the tide quietly began to shift.",
+   "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Our Most Popular Stories of 2026",
+   "note": "This year's most-read JSTOR Daily pieces wander from the philosophy of hatred to vanished public toilets, the strange origins of robots, and kudzu's surprisingly ambitious promises. Taken together, they make a delightfully odd cabinet of curiosities for anyone who has ever wondered where the everyday world came from.",
+   "url": "https://daily.jstor.org/our-most-popular-stories-of-2026/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/08/where_did_all_the_public_bathrooms_go_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+   "note": "A biologist describes what it was like to work with Anthropic on the Claude conjectures, and the surprise that the project has been, in her words, \"very AI-light for us.\" It's a sharp look at how an outsider's expectations of machine collaboration can quietly unravel.",
+   "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2471021995.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Afterimages",
+   "note": "Lindokuhle Sobekwa points his camera at his own family and township, borrowing the lens of apartheid-era documentary photography to ask how a nation's history settles into private rooms and everyday gestures. Bongani Kona's essay makes those images feel like inheritance rather than archive.",
+   "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+   "image": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=jpeg",
+   "source": "Psyche",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "Calm Down",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Bad Santa",
+   "note": "In 1983 a stockbroker accepts a ride home from a Santa Claus after the company holiday party, and the night goes somewhere no one planned. It's a wry, slightly unsettling story that rewards a quiet half-hour and a cup of something warm.",
+   "url": "https://longreads.com/2026/12/24/santa-claus-stockbroker-kidnapping-pittsburgh/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Our Favorite Lit Hub Stories from 2026",
+   "note": "Lit Hub's year-end gathering of essays, interviews, excerpts, and poems offers a generous sampler of what the publication thought was best in 2026. Think of it as a well-stocked bookshelf you can browse at your own pace, with the editors' pride perhaps earned.",
+   "url": "https://lithub.com/our-favorite-lit-hub-stories-from-2026/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/staff-favorite-stories-2026-copy.jpg",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
+   "note": "The Christmas wars have returned, and this Atlantic piece wonders whether we might find a little perspective in the fact that we've moved on from coffee cups to bigger battles. It's a wry, well-timed reminder that the holiday arguments are as dependable as the eggnog.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Winter Bed",
+   "note": "This short poem lingers on the winter bed, that particular refuge of cold sheets warming slowly into comfort. Brief and tender, it's a fine thing to read with the lamp on and the weather outside.",
+   "url": "https://www.theatlantic.com/books/2026/12/poem-katie-peterson-winter-bed/689735/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "cozy",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Black Bean Soup",
+   "note": "Ideal for a chilly evening, this creamy black bean soup, with its caramelized onions, smoky paprika and bright hit of lemon, is a comforting bowl that's easy to love and even easier to make.",
+   "url": "https://www.101cookbooks.com/black-bean-soup/",
+   "image": "https://images.101cookbooks.com/BLACK-BEAN-SOUP-h.jpg?w=680",
+   "source": "101 Cookbooks",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "This Under-$20 Sparkling Wine for Mimosas Is Better Than Champagne or Prosecco",
+   "note": "Here's a bubbly tip worth bookmarking: a sub-$20 sparkling wine that holds its own in mimosas, proof that your brunch budget doesn't need to be stretched to the breaking point.",
+   "url": "https://www.thekitchn.com/papet-del-mas-cava-brut-wine-review-23862594?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Egusi Stew With Fufu and Grilled Prawns",
+   "note": "This Saveur take on egusi stew, with its shrimp stock and fermented locust bean building layers of deep umami, is a richly textured dish well worth a slow, savoury read.",
+   "url": "https://www.saveur.com/recipes/egusi-stew-fufu-grilled-prawns/",
+   "image": "https://www.saveur.com/uploads/2026/12/chswf2026-BintuAtelier_AfricanRoots-Cooper-42-scaled.jpg?auto=webp&width=1600&height=2000",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-25",
+   "ampm": "morning",
+   "edition": "2026-12-25-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
   {
    "section": "music",
    "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
