@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:31:03.906456+01:00",
+ "generated_at": "2026-12-27T06:58:46.110038+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,403 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+   "note": "A late-night, genre-sprawling dump of stray treasures that feels like raiding a pop star's hard drive at 3 a.m.",
+   "url": "https://www.youtube.com/embed/TTRCk8UROwU",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/3000x3000bb-100.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
+   "note": "A bittersweet send-off that lingers like the last echo of a dub-inflected breakbeat fading out in an empty club.",
+   "url": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Greg-Roberts.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
+   "note": "Twenty tracks of forgotten chapters unspooling like a shoebox of polaroids, each era glowing with its own distinct color.",
+   "url": "https://consequence.net/2026/12/doja-cat-girljunk-mixtape-unreleased-material/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Doja-Cat.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "playful",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Beats Headphones Are Still Up to 50% Off After Christmas",
+   "note": "A thrifty post-holiday bargain hunt that makes the sales rack feel like a little win to celebrate with a fresh pair of headphones.",
+   "url": "https://consequence.net/2026/12/beats-headphones-holiday-deals-2026/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/best-holiday-beats-deals.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Weird Stories from The Titanic You May Not Have Heard Of",
+   "note": "Kaz Rowe moves past the familiar Titanic disaster story to focus on the ship's notable passengers and the odd, lesser-known anecdotes tied to them. The format is a personal, conversational tour rather than a dry timeline. It suits anyone who already knows the basic story and wants new details.",
+   "url": "https://www.youtube.com/watch?v=pKuLQrFVmBo",
+   "image": "https://img.youtube.com/vi/pKuLQrFVmBo/mqdefault.jpg",
+   "source": "Kaz Rowe",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Serial Killer Iceberg",
+   "note": "Wendigoon's nearly four-and-a-half-hour deep dive traces the 'serial killer iceberg' meme back to its origins and examines the real cases behind its entries. The length is substantial, so it's best saved for a long stretch of focus. Viewers interested in true crime and internet culture will find it thorough.",
+   "url": "https://www.youtube.com/watch?v=CkcFtBIgjQE",
+   "image": "https://img.youtube.com/vi/CkcFtBIgjQE/mqdefault.jpg",
+   "source": "Wendigoon",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What Was Mecca Like Before Islam?",
+   "note": "ReligionForBreakfast draws on recent historical scholarship to describe what Mecca was like before Islam, covering its population, trade networks, and pilgrimage traditions. The emphasis on current research helps separate evidence-based history from popular assumptions. It's a well-paced, 28-minute primer for anyone curious about the city's pre-Islamic context.",
+   "url": "https://www.youtube.com/watch?v=OiSJ4Lq3ysI",
+   "image": "https://img.youtube.com/vi/OiSJ4Lq3ysI/mqdefault.jpg",
+   "source": "ReligionForBreakfast",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Installing the Bayeux Tapestry completely straight for the first time | Bayeux to Britain Ep3",
+   "note": "The final episode of the British Museum's Bayeux to Britain series follows the 19-hour process of installing the Bayeux Tapestry in one room, with British and French teams working against a tight schedule. It's a rare behind-the-scenes look at the logistics of handling a nearly 1,000-year-old object, and the careful damage check at the end gives the payoff real tension.",
+   "url": "https://www.youtube.com/watch?v=CtKdcs1_hWo",
+   "image": "https://img.youtube.com/vi/CtKdcs1_hWo/mqdefault.jpg",
+   "source": "The British Museum",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Navier-Stokes Equation, Built From Scratch",
+   "note": "Physics Explained builds the Navier-Stokes equation step by step from first principles, aiming to show why it looks so intimidating and what each term actually means. The approach rewards patient viewers willing to follow the derivation rather than just memorize the result. At over 40 minutes, it's a serious but accessible way into one of physics' most famous equations.",
+   "url": "https://www.youtube.com/watch?v=eQ-fl8PdSrU",
+   "image": "https://img.youtube.com/vi/eQ-fl8PdSrU/mqdefault.jpg",
+   "source": "Physics Explained",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why Nothing Feels Exciting Anymore",
+   "note": "Johnny Harris asks why so many people feel bored and disconnected from things that used to excite them, and he backs the question with a full list of sources linked in the description. The 38-minute runtime rewards viewers who want a researched argument rather than a quick take on attention spans. It's a useful watch if you've been feeling flat and want a framework for why.",
+   "url": "https://www.youtube.com/watch?v=8uoJNv9ufjM",
+   "image": "https://img.youtube.com/vi/8uoJNv9ufjM/mqdefault.jpg",
+   "source": "Johnny Harris",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "Energize"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "dressing as all my different \"Aesthetics\" (whoops it's a lot)",
+   "note": "Rachel Maksy recreates a range of online 'aesthetic' styles using clothes she already owns instead of buying anything new. The lighthearted, self-deprecating tone keeps the nearly 23-minute runtime moving. It's a fun, low-pressure watch for anyone curious about how far a closet can stretch.",
+   "url": "https://www.youtube.com/watch?v=C0DJ4qh40nU",
+   "image": "https://img.youtube.com/vi/C0DJ4qh40nU/mqdefault.jpg",
+   "source": "Rachel Maksy",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "playful",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Ranking Every 2023 Historical Drama on Costume Accuracy",
+   "note": "Bernadette Banner ranks 2023 historical dramas by how accurate their costumes are, with citations available on her site and guest reviewers joining the discussion. Her bingo card of common costume mistakes gives the ranking a playful framework. Anyone who enjoys spotting anachronisms on screen will get plenty out of this two-hour review.",
+   "url": "https://www.youtube.com/watch?v=nKaIXvtJr_4",
+   "image": "https://img.youtube.com/vi/nKaIXvtJr_4/mqdefault.jpg",
+   "source": "Bernadette Banner",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Stop Wasting Money on Chicken",
+   "note": "TriggTube makes a concrete money-saving case: buying a whole chicken and breaking it down is said to be about 56% cheaper than buying boneless skinless cuts. The video walks through nine recipes built on that approach, and the linked grocery list and homemade stock recipe make it easy to act on right away. It's a practical watch if you want to cut your grocery bill without eating less.",
+   "url": "https://www.youtube.com/watch?v=Dw9vRSVUZgs",
+   "image": "https://img.youtube.com/vi/Dw9vRSVUZgs/mqdefault.jpg",
+   "source": "TriggTube",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "cozy",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Vogue Williams Tries MMA | Fierce Girls clip",
+   "note": "Vogue Williams spends time as a sparring partner for MMA fighter Catherine Costigan as she prepares for a major bout, offering a close look at the training behind the fight. The clip focuses on the women's work in a male-dominated sport rather than on spectacle alone. At under six minutes, it's a short, focused preview of the full Fierce Girls episode.",
+   "url": "https://www.youtube.com/watch?v=Dbgkc1VmfOo",
+   "image": "https://img.youtube.com/vi/Dbgkc1VmfOo/mqdefault.jpg",
+   "source": "DOKBOX",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "Energize",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+   "note": "Families earning $100,000 or less in Wisconsin can now send their children to the University of Wisconsin-Madison without paying tuition, which takes a real financial burden off households that might otherwise have been shut out of a strong public university. It's a practical step toward making higher education reachable for more kids, regardless of their parents' bank balance.",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/University-of-Wisconsin-Madison-campus-by-Taylor-Wolfram-and-UW–Madison-cropped.jpeg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable",
+   "note": "A dad's playful list of his toddler's restaurant 'complaints' is the kind of small, unguarded moment that reminds us how much fun parenting can be. Watching a little one invent a whole pretend business is a sweet reminder of imagination at its most unselfconscious.",
+   "url": "https://www.upworthy.com/dad-shares-his-toddler-restaurant-complaints-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_7d8ad8.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "These Are the Best Nature Photos of 2026",
+   "note": "A year's worth of the world's most striking nature photography, gathered into one unhurried scroll. Settle in with a cup of tea and let the images do the talking, since, as the snippet suggests, nothing quite beats the real thing.",
+   "url": "https://nautil.us/these-are-the-best-nature-photos-of-2026-1287892/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Best_Nature_Photography_Header.jpeg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Muggles Who Never Left Hogwarts",
+   "note": "What happens when fans stop watching Hogwarts from the outside and start wandering its corridors with the help of AI? This piece asks whether that kind of roaming is a lovely new form of devotion or a quiet overstep into a world that was never really ours to remake.",
+   "url": "https://longreads.com/2026/12/24/harry-potter-ai-fandom/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "What’s Up With All the Eve Babitz References on “The Lowdown”?",
+   "note": "Why does a Tulsa crime drama keep reaching for Eve Babitz, and what does that choice reveal about its self-styled \"truthstorian\" protagonist? Pour yourself something cold and settle in to see how the references fold into the show's larger themes of myth, memory, and the stories we tell about ourselves.",
+   "url": "https://lithub.com/whats-up-with-all-the-eve-babitz-references-on-the-lowdown/",
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/12/lowdown.jpg",
+   "source": "Literary Hub",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Christianity Is Becoming a Minority Religion",
+   "note": "If Christianity is slipping from its long position as the American default, is the faith actually losing something essential, or shedding what was never really its core? This essay makes a patient, unexpectedly hopeful case that a smaller, more deliberate church might be a healthier one.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "<em>Pitchfork</em> Still Matters",
+   "note": "Why do so many music lovers still bristle with anticipation at a Pitchfork score, even when they disagree with it? This piece looks at the strange, enduring power of a review site's purple praise and red-hot pans, and what that power says about how we still want critics to tell us what to hear.",
+   "url": "https://www.theatlantic.com/magazine/2027/01/pitchfork-music-criticism/689410/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms",
+   "note": "If you assumed El Niño was the whole story behind 2026's record heat and storms, this piece argues otherwise, tracing how warming oceans swell sea levels and sharpen storms, as California learned the hard way. It's a clear-eyed, quietly alarming read that rewards a focused half-hour.",
+   "url": "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_4212413877.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Salted Caramel Cream Cheese Swirl Brownies",
+   "note": "Gooey salted caramel and tangy cream cheese swirled through a fudgy brownie batter make this a comforting bake worth tucking into your weekend baking plans.",
+   "url": "https://www.davidlebovitz.com/salted-caramel-cream-cheese-swirl-brownie-recipe/",
+   "image": "",
+   "source": "David Lebovitz",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "cozy",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "I Never Use Tomato Paste When I Make Spaghetti Sauce — I Stir in 2 Tablespoons of This for Better Flavor",
+   "note": "A small, unexpected trick for stirring up a richer, deeper spaghetti sauce, proving that even the most overlooked pantry staple has a story worth reading.",
+   "url": "https://www.thekitchn.com/tomato-paste-alternative-23854414?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "Everything You Need to Know About Serving Caviar",
+   "note": "A lovely guide to the art of caviar, from the pairings that suit its briny charm to the little tricks for coaxing open those delicate tins.",
+   "url": "https://www.saveur.com/food/how-to-eat-caviar/",
+   "image": "https://www.saveur.com/uploads/2021/12/photo-scott-semler_food-styling-jason-schreiber_prop-styling-maggie-dimarco_.20261013_Saveur_Holiday_05-Caviar-Blinis_0196.jpg?auto=webp",
+   "source": "Saveur",
+   "genre": "",
+   "date": "2026-12-27",
+   "ampm": "morning",
+   "edition": "2026-12-27-morning.html",
+   "moods": [
+    "Romantic",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "How CMAT blends country, rock and traditional Irish music on 'Euro Country'",
