@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:58:50.073950+01:00",
+ "generated_at": "2026-12-28T17:28:55.341471+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,530 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Power pop gets its due with new releases from the Nerves and Cal Everett",
+   "note": "Jangly guitars and bittersweet ambition collide, like a late-'70s Sunset Strip dawn remembered through the haze of regret.",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6088774/ken-tucker-year-end-music-2026",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "8 World Cafe sessions we loved in 2026",
+   "note": "A cozy year-end scrapbook of intimate studio moments, perfect for a slow reflective evening with a warm mug and a favorite playlist.",
+   "url": "https://www.npr.org/sections/world-cafe/2026/12/28/nx-s1-6080200/top-world-cafe-sessions-of-2026",
+   "image": "",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Mitch Murray, “The Night Chicago Died” & “Billy, Don’t Be A Hero” Songwriter, Dead At 86",
+   "note": "A bittersweet farewell to the craftsman behind dramatic story-songs, carrying the wistful weight of a jukebox playing its last hero's ballad.",
+   "url": "https://www.youtube.com/embed/qN-8oFU3yIg",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Mitch-Murray.jpeg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Bing Crosby Breaks Billboard Record With 69-Year Gap Between #1 Albums",
+   "note": "A nostalgic chart curiosity that feels like a fireside Christmas memory resurfacing decades later, warm and quietly astonishing.",
+   "url": "https://stereogum.com/2655312/bing-crosby-breaks-billboard-record-with-69-year-gap-between-1-albums/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Bing-Crosby.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "cozy",
+    "wonder"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Alternative Number Ones: Eve 6’s “Inside Out”",
+   "note": "A nostalgic trip back to 1990s alt-rock radio, where jangly sing-along hooks spill out of car speakers on a sun-faded summer drive.",
+   "url": "https://www.youtube.com/embed/T8Xb_7YDroQ",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Eve-6-Inside-Out.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Tom Petty and The Heartbreakers’ Radiant Warmth and Sonic Influence Still Resonate 50 Years Later",
+   "note": "Sun-warmed heartland rock that glows with the easy, unhurried confidence of a long highway drive with the windows down.",
+   "url": "https://www.youtube.com/embed/deGImSZfF04",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/JBP_141010_TomPetty-TheHeartbreakers_020.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "cozy",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
+   "note": "A loose, backstage-after-hours hangout where festival-weary songwriters swap stories over sweaty cups and bruised, honest creativity.",
+   "url": "https://www.youtube.com/embed/E-HRvmxSOss",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/matt-hansen-nine-days-story-of-a-girl-interview-podcast-kyle-meredith-with-interview-bourbon-and-beyond.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Bing Crosby Has the No. 1 Album in America",
+   "note": "A surprising, feel-good chart comeback that drops a crackling vintage holiday glow into the middle of an ordinary Billboard Monday.",
+   "url": "https://consequence.net/2026/12/bing-crosby-ultimate-christmas-no-1-album/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Bing-Crosby-Ultimate-Christmas-CD.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
+   "note": "A simmering, gossip-soaked pop feud that crackles like a late-night group chat spiraling into dramatic, icy tension.",
+   "url": "https://consequence.net/2026/12/lana-del-rey-leaked-ethel-cain-diss-track-reignites-feud/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Ethel-and-Lana.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Augustus: The Rise of Rome's First Emperor",
+   "note": "This 67-minute deep dive follows Octavian, who was 19 when he avenged Julius Caesar's assassination, through his rise to become Augustus. The central tension is how he dismantled the Republic while persuading people he was restoring it. It's a long but tightly focused look at political maneuvering, best saved for an uninterrupted evening.",
+   "url": "https://www.youtube.com/watch?v=pf4cqHUU_dM",
+   "image": "https://img.youtube.com/vi/pf4cqHUU_dM/mqdefault.jpg",
+   "source": "The Ancients",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Historian Debunks WW2's BIGGEST Myths",
+   "note": "Historian Dan Snow takes on popular WWII claims, from whether Hitler escaped to South America to whether kamikaze pilots volunteered. Timestamped chapters on the Maginot Line and the French surrender let you jump straight to the myths you care about. It's a fast, evidence-driven corrective to some of the most persistent misconceptions.",
+   "url": "https://www.youtube.com/watch?v=lpHmWFOeX3o",
+   "image": "https://img.youtube.com/vi/lpHmWFOeX3o/mqdefault.jpg",
+   "source": "History Hit",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What History is NOT - Sathnam Sanghera",
+   "note": "Sathnam Sanghera's public history lecture asks what history is and isn't, using myths like the idea that history is fixed and that statues and street names don't count as history. He works through specific cases, including Edward Colston and Robert Clive, which gives the abstract argument concrete weight. The chapter list makes it easy to dip into the sections most relevant to you.",
+   "url": "https://www.youtube.com/watch?v=tBYIsGY_HSk",
+   "image": "https://img.youtube.com/vi/tBYIsGY_HSk/mqdefault.jpg",
+   "source": "Gresham College",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Getting Dressed as a Shakespearean Boy Player",
+   "note": "Historic Royal Palaces shows how a modern performer gets dressed as a boy player, the apprentices who played women's roles in Shakespeare's company. The video explains the practical reality that costumes, often second-hand, were the main expense for theatre companies because sets were minimal. It's a tangible look at Elizabethan and Jacobean stagecraft.",
+   "url": "https://www.youtube.com/watch?v=5B1n3pp0YMs",
+   "image": "https://img.youtube.com/vi/5B1n3pp0YMs/mqdefault.jpg",
+   "source": "Historic Royal Palaces",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "5 Crops You MUST Start in January (+ How to Check Seeds)",
+   "note": "This GrowVeg video names five crops to sow in January, a useful timing list for anyone itching to start seeds during a cold, dreary month. It also explains how to check whether your saved seeds are still viable before you commit space and money. The advice is practical and specific rather than general gardening chatter.",
+   "url": "https://www.youtube.com/watch?v=fSESCt--z0I",
+   "image": "https://img.youtube.com/vi/fSESCt--z0I/mqdefault.jpg",
+   "source": "GrowVeg",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Inspire",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Tap vs. Sewage Water: What's best for watering your seedlings?",
+   "note": "This 10-minute experiment directly compares tap water and sewage water as irrigation for seedlings, a question many home growers wonder about but rarely see tested. The channel's experiment format means you get a side-by-side result rather than opinion. It's a short watch if you're deciding what to water your starts with.",
+   "url": "https://www.youtube.com/watch?v=HQQKhEs99yQ",
+   "image": "https://img.youtube.com/vi/HQQKhEs99yQ/mqdefault.jpg",
+   "source": "Gardening Experiments with Mind & Soil",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Coolest Discoveries of 2026 | Lindsay Nikole",
+   "note": "Lindsay Nikole rounds up the year's biggest natural-history finds, including a new cat, a new penguin, a scorpion as long as a door frame, and a 23-foot snake. It also covers two animals thought extinct that were found alive in a rainforest. It's a light, visual watch if you want a quick dose of wonder.",
+   "url": "https://www.youtube.com/watch?v=NUpeuqTLVTE",
+   "image": "https://img.youtube.com/vi/NUpeuqTLVTE/mqdefault.jpg",
+   "source": "Lindsay Nikole",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The 10 Best Movies of 2022",
+   "note": "A 31-minute year-end ranking from a channel that analyzes how stories work, as the linked Nebula course suggests. The description doesn't say what criteria the picks are judged on, so it's worth watching to see whether the list is argued on craft or just on popularity.",
+   "url": "https://www.youtube.com/watch?v=sGEZ-0CiP_I",
+   "image": "https://img.youtube.com/vi/sGEZ-0CiP_I/mqdefault.jpg",
+   "source": "Like Stories of Old",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "We're trying something new...",
+   "note": "This five-minute video from Veritasium introduces a new companion channel for science stories that don't fit the main channel's format. It's a short announcement that explains the reasoning behind the change. Watch it if you follow Veritasium and want to know what's coming next.",
+   "url": "https://www.youtube.com/watch?v=ONAuUyml0yI",
+   "image": "https://img.youtube.com/vi/ONAuUyml0yI/mqdefault.jpg",
+   "source": "Veritasium",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What Really Happened This Christmas",
+   "note": "Jessica Kellgren-Fozard's Christmas vlog covers the holiday season as a disabled parent of twins, along with the family's big life updates. It's a personal, unhurried look at ordinary family life behind the scenes. It suits a slow, cosy watch with a warm drink.",
+   "url": "https://www.youtube.com/watch?v=5pNcUS05fmI",
+   "image": "https://img.youtube.com/vi/5pNcUS05fmI/mqdefault.jpg",
+   "source": "Jessica Kellgren-Fozard",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+   "note": "A 99-year-old World War II Navy veteran earning a degree from the University of Central Florida shows that it is never too late to pursue learning. His perseverance is a reminder that curiosity and ambition do not expire with age.",
+   "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Inspire",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Entire graduating class shows up at their kindergarten teacher’s house for a surprise thanks",
+   "note": "A whole graduating class returning to thank their kindergarten teacher suggests that a single caring educator can stay with a child for decades. It is a quiet reminder that early kindness tends to be remembered long after the lessons themselves have faded.",
+   "url": "https://www.upworthy.com/entire-graduating-class-surprises-kindergarten-teacher-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/05/graduation.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "How Niger restored 5 million hectares without planting a single tree",
+   "note": "Farmers in Niger brought back around five million hectares of degraded land by regenerating native trees from roots and stumps, using methods that cost little and need no nurseries. It shows that restoring land can rely on patience and local knowledge as much as on large-scale planting.",
+   "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/10-9.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Four Tree Island in Portsmouth, New Hampshire",
+   "note": "Barely three acres, and no longer really an island at all, which makes it the sort of place that quietly rewards anyone willing to ask how it came to be so. Sometimes the most interesting landforms are the ones that have simply stopped behaving like what they were.",
+   "url": "https://www.atlasobscura.com/places/four-tree-island",
+   "image": "https://img.atlasobscura.com/rzc47Y3ps7KqD-7LOfEZZVKm6hr8aAOVrH_F6PcRk9U/rt:fit/w:600/c:2701:1800:nowe:323:1035/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81OTEy/ODBkMi0wODM5LTRl/MTQtODVkZi0zNzE4/OTQ3OGFhNDY3OTUw/NTkyODVjM2EyMzE5/M2JfSU1HXzc3MTMu/anBlZw.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
+   "note": "Somewhere in a London archive, a young Shakespeare was apparently being sued over a debt while the city was dying of plague, and it took an algorithm to notice him there. It is a humbling reminder that the Bard was once just a man trying to stay solvent.",
+   "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/vUK9UgfKaz9foJ1ZPk2uRBdkbSs=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/df/84df22f3-43fa-4cc0-b894-1df45b92b5ef/shakespeare.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+   "note": "A lock of Jefferson's hair and a Covid climate mystery share a year's worth of readers, which says something lovely about curiosity's refusal to stay in its lane. Pull up a chair; the most-read stories are usually the ones that surprised someone first.",
+   "url": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/RJfk16ZIjsm_7zrtP3aJaWTT9TA=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ee/2b/ee2bd2c2-47b9-4c93-b8f2-d1a3ffb510a5/2026-top-ten-3.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With \"South Park\"",
+   "note": "Two kids from Colorado somehow built a cartoon that still feels like a mischievous neighbor leaning over the fence, and now their paper-cutout childhood has its own gallery. It is hard not to wonder what the teenage versions of these two would make of the fuss.",
+   "url": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/iDR54fKD27caDCXrnfTV5VFF-ew=/fit-in/1600x0/filters:focal(4320x2880:4321x2881)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/0a/cf0ad589-fa58-407b-8030-5abfb74eed57/south_park_-_early_south_park_merch_1.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "playful",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "In 2026, AI agents got better at doing tasks? What comes next?",
+   "note": "The AI agents of 2026 apparently managed both dazzling feats and frankly peculiar mistakes, which makes the question of what comes next feel less like a forecast and more like a shrug with a raised eyebrow. The bizarre results are often where the real lessons hide.",
+   "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "How Children’s Books Celebrated Destruction",
+   "note": "Those cheerful bulldozers in postwar picture books were smiling at neighborhoods being erased, and the children reading them were learning to see demolition as a happy ending. It is a quietly unsettling reminder that the friendliest illustrations can carry the heaviest omissions.",
+   "url": "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/how_childrens_books_celebrated_destruction_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "The Trap on Madison Avenue",
+   "note": "A network of smooth-talking salespeople on Madison Avenue is quietly separating elderly New Yorkers from their savings, one beauty product at a time. It's a sharp, unsettling look at how charm becomes a trap, and at the people who are supposed to be looking out for the customer.",
+   "url": "https://longreads.com/2026/12/28/the-trap-on-madison-avenue/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+   "note": "Set the Kennedy myth beside the current administration's attack on Cuba and see what the comparison reveals about the man in the office. It's a pointed, clear-eyed reckoning with what a president's choices say about his character, best read with a cup of something strong.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/trump-jfk-cuba/689984/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Hottest Thing a Single Person Can Do",
+   "note": "The title promises something sizzling, but the question underneath is a serious one: what can a single person actually do about a warming world? Pour yourself something cool and see whether the answer is more practical, and more personal, than the headline suggests.",
+   "url": "https://www.theatlantic.com/family/2026/11/book-dating-events-apps/689576/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "A Booker Prize Winner Confronts His Greatest Fear: Contentment",
+   "note": "M. John Harrison spent six decades writing unsettling fiction fueled by anger, and now the literary establishment has come calling. The essay asks what happens to a writer whose engine has always been rage when he finally feels at ease, and whether contentment might be the scarier subject.",
+   "url": "https://longreads.com/2026/12/28/m-john-harrison-nyt/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Get Ready for Heat Like Human Civilization Has Never Known",
+   "note": "Heat unlike anything human civilization has known is coming, yet this piece lingers on a hopeful wrinkle: the pace of climate change may be slowing. It's a sobering, clear-eyed read that holds dread and a small glimmer of relief in the same hand.",
+   "url": "https://www.theatlantic.com/science/2026/12/el-nino-2027-heat/689931/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "I Love an AI Song. So What?",
+   "note": "And it’s not because I’m a sucker for slop.",
+   "url": "https://www.theatlantic.com/culture/2026/12/ai-music-2026-two-shell/689969/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-28",
+   "ampm": "evening",
+   "edition": "2026-12-28-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "Computerwife – “Strength” & “Film Scan”",
