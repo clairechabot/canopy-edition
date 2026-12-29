@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:14:17.582336+01:00",
+ "generated_at": "2026-12-29T16:17:51.307457+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,477 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "In Memoriam 2026: The Musicians We Lost",
+   "note": "A quiet, bittersweet hush settles over this roll call of the voices music lost in 2026, where every name feels like a chord that still hangs in the air.",
+   "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3711x2087+0+952/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F1d%2F684c73a04e989930a6f6af706649%2Fgettyimages-1285151317.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+   "note": "Defiant warmth radiates from this tribute to a man refusing to let ALS dim his light, like a brass-band second line marching through grief toward joy.",
+   "url": "https://www.youtube.com/embed/rkIflqthSVw",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4076x2293+0+31/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2F55cfdf364b51b73a6f911b35a47c%2F2-20261028-af-0299.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "ALBUM REVIEW: Swamp Dogg Is Funny, Funky, and Frank While Contemplating the Afterlife on New LP",
+   "note": "Wry, sly, and soulful, this review hits like a cackling wink from the back porch, where funk grooves and existential musings share a shot of whiskey.",
+   "url": "https://www.youtube.com/embed/PtnZorRgmQw",
+   "image": "https://storage.ghost.io/c/18/d0/18d08e58-3b1b-4720-ae25-a31b44e69d4b/content/images/2026/12/Swamp-Dogg-Contemplates-The-Afterlife_S-Curve-Records_Cover.jpg",
+   "source": "No Depression",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
+   "note": "A hazy, mourning ache drifts through this obituary, like dream-pop guitar reverb fading out over an empty room.",
+   "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Suki-Mazzy-Starr.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "A Modder Made Godzilla a Playable Character in GTA 6",
+   "note": "Giddy, irreverent gaming mischief, the kind of playful chaos that makes you grin at the thought of a kaiju stomping through Vice City.",
+   "url": "https://www.youtube.com/embed/T2jcZs6V8v8",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/godzilla-gta-6-grand-theft-auto-vi-mod.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "playful",
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+   "note": "Fervent, sweat-soaked devotion to Rush's precision, with a reverent glance at Neil Peart's memory tucked beside the drum kit like a talisman.",
+   "url": "https://www.youtube.com/embed/WOjZmXySKhM",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Screenshot-62.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Energize",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Candice Hoyes Conjures New Worlds from Black Archives on One of the Year’s Most Powerful Jazz Vocal Albums",
+   "note": "Lush, luminous, and deeply reflective, this jazz vocal record glows like late-summer sunlight filtering through an archive of Black musical history.",
+   "url": "https://www.jazztimes.com/features/profiles/candice-hoyes-conjures-new-worlds-from-black-archives-on-one-of-the-years-most-powerful-jazz-vocal-albums/",
+   "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/10-scaled.webp",
+   "source": "JazzTimes",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "wonder",
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I Grew Tomatoes and Potatoes on the Same Plant",
+   "note": "Jacques grafts a tomato onto a potato plant to make a real \"pomato,\" then follows it from nursing the hybrid to harvest. The video closes the loop by turning the harvest into homemade ketchup and fries, so you see whether the graft actually produced anything usable. It's a concrete plant-science experiment with a satisfying payoff.",
+   "url": "https://www.youtube.com/watch?v=GfKTi_tIJL0",
+   "image": "https://img.youtube.com/vi/GfKTi_tIJL0/mqdefault.jpg",
+   "source": "Epic Gardening",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "How did the Byzantines Celebrate Christmas?",
+   "note": "Max Miller reconstructs how Byzantines celebrated Christmas, pairing the historical sources with a period-inspired recipe he cooks on camera. The food-history angle makes the medieval customs feel tangible rather than abstract. It's a tight 23 minutes for anyone who enjoys seeing history translated into a kitchen.",
+   "url": "https://www.youtube.com/watch?v=pCGpygxRz8c",
+   "image": "https://img.youtube.com/vi/pCGpygxRz8c/mqdefault.jpg",
+   "source": "Tasting History with Max Miller",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "We Bought Another Château! (Clickbait)",
+   "note": "The title is openly labeled as clickbait, so go in expecting a candid look at buying another château rather than a dramatic reveal. The channel's ongoing restoration of a French château is the real draw, with the purchase as the next chapter. Skip it if you want a polished renovation tutorial, since this is more of an ongoing diary.",
+   "url": "https://www.youtube.com/watch?v=sbpYjKGWWW0",
+   "image": "https://img.youtube.com/vi/sbpYjKGWWW0/mqdefault.jpg",
+   "source": "How To Renovate A Chateau",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "How Fascists, Founders and Revolutionaries Used the Ancient World - An Examination",
+   "note": "The essay opens with Washington resigning his command in 1783 and traces how that gesture echoes Cincinnatus, the Roman farmer Livy describes. It then follows how the ancient story has been retold for 2,400 years, with each retelling revealing what its tellers feared. It's a long, focused look at how political movements borrow Roman history for their own purposes.",
+   "url": "https://www.youtube.com/watch?v=X2CtTJKMThw",
+   "image": "https://img.youtube.com/vi/X2CtTJKMThw/mqdefault.jpg",
+   "source": "Classic Masterworks",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "THG Podcast: Counterfactuals - The Teutons",
+   "note": "This counterfactual episode asks what might have happened had the Teutonic Knights and the state they built in Prussia and the Baltics taken a different course. It covers forgotten crusades and crusaders that rarely get airtime in general history. At roughly an hour, it suits listeners who want to dig into a single medieval power in depth.",
+   "url": "https://www.youtube.com/watch?v=DZLT_vY_n9c",
+   "image": "https://img.youtube.com/vi/DZLT_vY_n9c/mqdefault.jpg",
+   "source": "The History Guy: History Deserves to Be Remembered",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "S2 Ep6: Scenes of Undressing Should Be Avoided",
+   "note": "Żebrowska walks through the actual rules of the 1929 Hays Code, the document that shaped how kisses, undressing, and innuendo appeared on screen. Rather than relying on the familiar stereotype, she examines the text itself. It's a useful primary-source-driven look at how censorship rules directly changed filmmaking.",
+   "url": "https://www.youtube.com/watch?v=uox5Dgn18Ag",
+   "image": "https://img.youtube.com/vi/uox5Dgn18Ag/mqdefault.jpg",
+   "source": "Karolina Żebrowska",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "This fancy computer runs Wall Street",
+   "note": "Dan Toomey investigates the mysterious network of expensive computers that runs Wall Street, using interviews with finance people to explain what's actually happening under the hood. The focus on infrastructure rather than trading strategy makes an opaque part of finance easy to picture. At about 13 minutes, it's a quick, well-reported primer.",
+   "url": "https://www.youtube.com/watch?v=KP6g_3iZDro",
+   "image": "https://img.youtube.com/vi/KP6g_3iZDro/mqdefault.jpg",
+   "source": "Good Work",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why can't you travel faster than light?",
+   "note": "At under three minutes, this FloatHeadPhysics video offers a compact answer to why nothing with mass can exceed the speed of light. It's a good pick if you want a quick refresher on relativity before committing to a longer physics video. The short runtime makes it easy to watch in one sitting.",
+   "url": "https://www.youtube.com/watch?v=xaxmvmRy0EU",
+   "image": "https://img.youtube.com/vi/xaxmvmRy0EU/mqdefault.jpg",
+   "source": "FloatHeadPhysics",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Marques Brownlee Explores His Impact on the Internet",
+   "note": "WIRED compiles web data about Marques Brownlee and presents it to him, and his reactions to his own digital footprint drive the video. He also digs through his channel and his Google presence, touching on interviews with Tim Cook, Mark Zuckerberg, and Elon Musk. It's an entertaining look at how one creator's reach is measured and what it feels like to see it laid out.",
+   "url": "https://www.youtube.com/watch?v=3jkwf42jIBo",
+   "image": "https://img.youtube.com/vi/3jkwf42jIBo/mqdefault.jpg",
+   "source": "WIRED",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What Robert Caro learned about power after studying it for 50 years",
+   "note": "Dwarkesh Patel's hour-long conversation draws out what Robert Caro, after five decades of studying power, actually concluded about how it works. The episode comes with a full transcript if you'd rather skim than watch. It's a rare chance to hear a master biographer reflect on his own method and lessons.",
+   "url": "https://www.youtube.com/watch?v=f0J_EeW42Lo",
+   "image": "https://img.youtube.com/vi/f0J_EeW42Lo/mqdefault.jpg",
+   "source": "Dwarkesh Patel",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+   "note": "Simple, affordable incubators are keeping premature babies warm and alive in places where high-tech neonatal equipment has long been out of reach. Thousands of families now have children who would otherwise have been lost, which is a reminder that good design can close very real gaps.",
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "8th grader’s award-winning experiment finally reveals if a dog’s mouth is cleaner than a human’s",
+   "note": "A curious eighth grader took a question most of us have wondered about and tested it carefully enough to earn an award. It is a lovely example of how patient, hands-on curiosity can turn an everyday puzzle into real science.",
+   "url": "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/01/origin_495d66.png?w=874&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "A wireless eye implant is helping people with macular degeneration read again",
+   "note": "A wireless implant placed behind the eye is giving some people with macular degeneration the ability to read again, something many had given up on. It shows how far vision science has come for a condition that once offered little hope.",
+   "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "wonder"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
+   "note": "A batik workshop now hums inside a 400-year-old estate that once belonged to a branch of Thomas Jefferson's family tree, which is the sort of inheritance nobody expects to find in the Caribbean. Long before the colonial ledgers, the land already held a Carib village and petroglyphs that quietly insist the story began earlier.",
+   "url": "https://www.atlasobscura.com/places/romney-manor",
+   "image": "https://img.atlasobscura.com/FY3_9QObqga3rWuboQ9fid9ikrROjPtPXQWP1cSa1Cc/rt:fit/w:600/c:1815:1210:nowe:437:1639/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83ZWQw/OGVkNS0xMDAwLTRi/ZGMtYjBkNy1hNjY2/MWYwMDRmNDg3Y2Uz/MTJlZDZlYjk3NzZj/ZGFfMTAwMDEzNzAy/Mi5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "wonder",
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+   "note": "Seven decades after she went down in dense fog, the S.S. Jacob Luckenbach is still leaking into the Pacific, and the birds are paying the bill. There is something quietly unsettling about a wreck that keeps its own unfinished business.",
+   "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/Uez4oGRqcNLwjPBEIldajUqjMps=/fit-in/1600x0/filters:focal(3000x2000:3001x2001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/81/2c/812ca732-56bc-4935-ac17-4e53ab126cbf/owcn_oiled_american_loon_credit_owcn.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
+   "note": "A hymn composer and the president-elect's cousin were among the ninety lost when a bridge gave way over the Ashtabula River, and the wreckage became a turning point for railroad safety. Some of the most consequential reforms in American transport arrived by way of a single, dreadful December afternoon.",
+   "url": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/davzhdy_rA5C6GHWrpTn1xoQfwo=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/13/b7/13b74e64-1c91-43c6-9745-09ffd88bf94d/ashtabula.png",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Masculinity of Debt",
+   "note": "In a Turkish coal town, a loan can be worn as a badge of honor rather than hidden like a secret. It is a reminder that what we feel shame about is less fixed than we assume, and often depends on who is watching.",
+   "url": "https://daily.jstor.org/the-masculinity-of-debt/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/the_masculinity_of_debt_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "The Artisan Cheese Movement Was Born in California. Will It Die Here?",
+   "note": "A cheese shop's story becomes a sobering inquiry into what happens when the rebels who built a craft are bought up by the giants they once opposed. Pull up a chair and ask yourself whether a movement can survive its own success.",
+   "url": "https://longreads.com/2026/12/29/artisan-cheesemakers-california/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Island That Beckons to Cranks and Scientists Alike",
+   "note": "A writer spends time on a remote island where the eccentric and the scientific keep company, and the result is a meditation on what people go looking for when they seek the edge of the map. It's a quiet, curious walk to the end of the world, and it rewards a slow afternoon.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/easter-island-collapse-mystery/689925/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Life After <em>Uncle Tom’s Cabin</em>",
+   "note": "Stowe's famous novel made her a household name, but this essay asks what she did next, when she came to doubt the very form that had made her powerful. It's a thoughtful look at a writer wrestling with the limits of her own best-known achievement.",
+   "url": "https://www.theatlantic.com/magazine/2027/02/levine-after-uncle-toms-cabin-review/689836/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment",
+   "note": "Your wrist-worn tracker may be nudging you toward the wrong goal, trading the feeling of being well for a sequence of glowing numbers. This piece asks whether chasing the score has quietly eroded your own sense of what healthy looks like.",
+   "url": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2611033483.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere",
+   "note": "Astronomers have caught a distant star in the act of stripping a planet's atmosphere away, a sight no one had recorded before. It's a rare glimpse of cosmic violence unfolding in real time, and a welcome reminder of how much the universe is still willing to surprise us.",
+   "url": "https://nautil.us/hubble-spots-a-host-star-dramatically-stripping-away-a-planets-atmosphere-1287950/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/siphon_header.jpeg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Wild Turkeys Have Taken Over American Cities",
+   "note": "Wild turkeys have wandered out of the woods and into the parking lots, parks, and porches of American cities, and their everyday habits keep running into ours. This essay considers why these birds make such unlikely neighbors and what their urban takeover says about the ground we share.",
+   "url": "https://www.theatlantic.com/science/2026/11/wild-turkeys-cities-suburbs-mayhem/689475/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-29",
+   "ampm": "evening",
+   "edition": "2026-12-29-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "Dating – “kindofwhitetiger”",
