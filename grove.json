@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:17:51.307457+01:00",
+ "generated_at": "2026-12-30T06:59:42.152062+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,509 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "SZA Shares “Low” Video With Travis Scott",
+   "note": "A slow-burn R&B confession that pairs SZA's smoky vulnerability with Travis Scott's hazy swagger, best played late with the lights down low.",
+   "url": "https://www.youtube.com/embed/4kdaKZnRtLQ",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SZA.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Romantic",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Stream R.A.P. Ferreira’s New Album Playboy In Braille",
+   "note": "A tactile, hand-stitched hip-hop record that feels like reading poetry by touch, for listeners who lean in close to catch every raised detail.",
+   "url": "https://stereogum.com/2668138/stream-r-a-p-ferreiras-new-album-playboy-in-braille/music/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/a3208928246_1x1_700.avif?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+   "note": "A sleek, high-octane race of a video that sends SZA and Travis Scott tearing through the year's final stretch like headlights on an empty highway.",
+   "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+   "image": "https://media.pitchfork.com/photos/6b33f31fb69be957da1ec405/master/pass/IMG_2999.jpg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Spider-Man: Brand New Day Extended Cut Drops on Netflix",
+   "note": "A fan-bait homecoming for Spider-Man devotees, the kind of extended cut you queue up on a rainy night to relive the web-slinging all over again.",
+   "url": "https://consequence.net/2026/12/spider-man-brand-new-day-extended-cut-netflix/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/spider-man-brand-new-day-extended-cut-arrives-on-netflix-us.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Disney Teases New Carousel of Progress Voiced By Bryan Cranston",
+   "note": "A wistful, nostalgic nod to Disney's old-school dreams, with Bryan Cranston's warm narration promising a gentle, retro-tinged trip through the years.",
+   "url": "https://consequence.net/2026/12/disney-new-carousel-of-progress-bryan-cranston/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Bryan-Cranston-Carousel-of-Progress.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "King Crimson Unveil New Mix of “The Court of the Crimson King” Combining 1969 Studio and 2018 Live Versions",
+   "note": "A haunting collision of past and present, where the 1969 studio ghost of \"The Court of the Crimson King\" drifts into the 2018 live fire like a storm rolling over a cathedral.",
+   "url": "https://www.youtube.com/embed/c6RFQZqYtRc",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Screenshot-64.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Carbonara Is Easier Than You Think",
+   "note": "TriggTube promises a creamy carbonara sauce in under 15 minutes, which is a tighter timeline than most recipes around. The video is under 12 minutes and includes a link for sourcing guanciale, the traditional cured pork, so you know what to buy before you start. Useful if you want a fast, reliable version of a dish people usually save for special occasions.",
+   "url": "https://www.youtube.com/watch?v=_89et5_2uc4",
+   "image": "https://img.youtube.com/vi/_89et5_2uc4/mqdefault.jpg",
+   "source": "TriggTube",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "MYTH BUSTED! Everyone Was Dirty & No One Washed \"Back Then\" (Ft. Historian Hilary Davidson)",
+   "note": "Bernadette Banner and historian Hilary Davidson set out to test the popular idea that people in earlier centuries never washed. Davidson's work on Regency-era dress and Jane Austen's wardrobe gives the discussion real material to work from, such as clothing, linens, and how people actually cleaned themselves. It's a myth-busting watch that corrects a claim many of us have repeated without checking.",
+   "url": "https://www.youtube.com/watch?v=EZGxuNre8XU",
+   "image": "https://img.youtube.com/vi/EZGxuNre8XU/mqdefault.jpg",
+   "source": "Bernadette Banner",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why does this vase have eyes?",
+   "note": "In two minutes, British Museum curator David Saunders explains why a roughly 2,500-year-old Chalcidian storage jar has eyes painted on it. He ties the object to an episode from the Odyssey, so you get a clear link between a museum piece and the story it illustrates. It's a quick, concrete lesson in how to read ancient imagery.",
+   "url": "https://www.youtube.com/watch?v=FqjXuDgpvSs",
+   "image": "https://img.youtube.com/vi/FqjXuDgpvSs/mqdefault.jpg",
+   "source": "The British Museum",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Medieval History You Should Know If You Watch Werwulf",
+   "note": "Kaz Rowe connects the medieval history behind Werwulf, the Netflix series that premiered over Christmas, to the events and setting the show draws on. At nearly 47 minutes, it's a long, research-driven companion for anyone who finished the show and wants to know what's real and what's invented. Good for history-minded viewers who like seeing fiction checked against the record.",
+   "url": "https://www.youtube.com/watch?v=g1QaKABISR8",
+   "image": "https://img.youtube.com/vi/g1QaKABISR8/mqdefault.jpg",
+   "source": "Kaz Rowe",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The $16 TRILLION Race to Mine the Ocean",
+   "note": "Johnny Harris examines the race to mine polymetallic nodules on the ocean floor, which he argues could be worth trillions. At 55 minutes, the piece covers the economics, the geopolitics, and the environmental trade-offs, and he links his full source list for anyone who wants to verify the numbers. A pairing with Howtown's video on deep-sea creatures is recommended if you want the ecological side in more detail.",
+   "url": "https://www.youtube.com/watch?v=TacQgNeoPMM",
+   "image": "https://img.youtube.com/vi/TacQgNeoPMM/mqdefault.jpg",
+   "source": "Johnny Harris",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Alan Turing's relationships at Bletchley Park | Codebreaker clip",
+   "note": "This three-and-a-half-minute clip from the Channel 4 docu-drama Codebreaker focuses on Alan Turing's relationships during his work at Bletchley Park. It frames his conviction for \"gross indecency\" in 1952 as something that overshadowed his scientific contributions, which the clip presents as foundational to three fields. A short, focused entry point if you want to see how the drama handles his life.",
+   "url": "https://www.youtube.com/watch?v=QpcVffUsfXo",
+   "image": "https://img.youtube.com/vi/QpcVffUsfXo/mqdefault.jpg",
+   "source": "DOKBOX",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The New Horrors of the Cryptid Iceberg",
+   "note": "Wendigoon's 35-minute tour of the \"cryptid iceberg\" moves past the familiar monsters into stranger, more disturbing entries from internet folklore and horror. The creator frames the material as historically and artistically significant, which gives the deep dive more weight than a typical creepypasta roundup. A companion podcast episode on the Goatman legend is linked for anyone who wants to keep going.",
+   "url": "https://www.youtube.com/watch?v=H7nMAyBB_-0",
+   "image": "https://img.youtube.com/vi/H7nMAyBB_-0/mqdefault.jpg",
+   "source": "Wendigoon",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Brain Remembers How It Was Built",
+   "note": "Artem Kirsanov takes on a developmental question: do neurons born at the same time end up wiring together? He's a neuroscience PhD student, so the 30-minute explainer should give you the mechanism behind the claim, not just the headline. It's a good pick if you want a rigorous, visual take on how early brain structure shapes later learning.",
+   "url": "https://www.youtube.com/watch?v=9CInK8_yy5k",
+   "image": "https://img.youtube.com/vi/9CInK8_yy5k/mqdefault.jpg",
+   "source": "Artem Kirsanov",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "From Space to String Theory: My Journey Through Physics (250K Q&A Special)",
+   "note": "To mark 250,000 subscribers, the Physics Explained creator steps in front of the camera for the first time and answers audience questions about his path into physics. He also talks about where the channel is heading next, and he's launched a membership tier for viewers who want to support it. Worth a look if you've followed the channel's explainers and want to know who's behind them.",
+   "url": "https://www.youtube.com/watch?v=8Ul1NXsEqBs",
+   "image": "https://img.youtube.com/vi/8Ul1NXsEqBs/mqdefault.jpg",
+   "source": "Physics Explained",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "A Medieval Loft Makeover! (ft. Faelight Forge)",
+   "note": "Rachel Maksy turns a blank photography studio loft into a fantasy-themed space with the team at Faelight Forge. The 31-minute video follows the full makeover, from the empty starting point to the finished set, so you can see how the design decisions were made. It's a good pick if you enjoy hands-on creative transformations and playful collaborations.",
+   "url": "https://www.youtube.com/watch?v=aFN14SZiKBI",
+   "image": "https://img.youtube.com/vi/aFN14SZiKBI/mqdefault.jpg",
+   "source": "Rachel Maksy",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+   "note": "A Giants outfielder is donating his hits to children with disabilities, turning ordinary game moments into real support for families who need it. It is a simple, practical way for a professional athlete to share what he has with the community around him.",
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it",
+   "note": "Researchers have found that dogs respond to the high-pitched, sing-song way people talk to puppies, which shows how closely our pets tune in to us. It is a small, delightful reminder of the everyday connection between people and animals.",
+   "url": "https://www.upworthy.com/turns-out-dogs-love-baby-talk-after-all-and-weve-got-science-to-prove-it/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/dog-baby-talk.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Cheer Up!",
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+   "note": "A UN report suggests that protecting nature could generate roughly $20 trillion a year by 2070, showing that environmental care and economic sense can point in the same direction. The figure gives policymakers a concrete reason to invest in healthy ecosystems now.",
+   "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
+   "note": "Fifty feet above Pearl Alley, a briefcase-carrying figure has been striding toward a rooftop edge for years while most of Columbus never thinks to look up. The 'fur' is really UV-resistant artificial greenery stretched over welded steel, which is somehow more unsettling.",
+   "url": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
+   "image": "https://img.atlasobscura.com/q8bCrLJmaMgzK-8dM66njXzMuJTVFM4gsfWs3G-_iqU/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wMTU2/MGY2Yy0yOWE0LTQ3/ZjUtYjQxNC02OTli/ZDVkNzk5OGQ0ZWU4/NWU3MmNlNzE0OTdj/ZjlfMTAwMDAyNjc1/OS5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+   "note": "Albinism is the likely culprit, but the real marvel is the patience: seven years of researchers following one animal from cub to adult. Somewhere in Sichuan, a very pale panda has been quietly defying the odds of the bamboo forest.",
+   "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/Z1AJhk8xxLs2aTxLaGmcqM57dhU=/fit-in/1600x0/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "wonder",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+   "note": "Come January, Karloff's monster and Lugosi's count return to the public domain, free of their copyright crypts. It's a little eerie to think these century-old fiends can finally be summoned by anyone, with no licensing fee and no questions asked.",
+   "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/poKrk_RgrkJ7c54tb-enirUv5fE=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6f/f4/6ff4102e-59f1-4150-a211-208f5cb0dece/smithmag-publicdomain-2026.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
+   "note": "Somewhere in a catalog of 270 machine-generated hunches sits a clue about why sharks smell the way they do and why hippos carry unusual antibodies. The more unsettling question is who gets to decide which of these ideas are worth chasing.",
+   "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/_xz2uLjqPOwaYntwHI2sZXOQAog=/fit-in/1600x0/filters:focal(2736x1824:2737x1825)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/39/87/3987f781-4468-4ea9-8c83-2dd94888ca02/pexels-shootkin-41735695.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "These 2026 findings are preliminary, but could have huge impacts",
+   "note": "Dinosaur blood, a hunt for dark matter, and a mathematical proof running hot: this is the sort of list that makes you hold your breath a little. Preliminary is the operative word, but most great discoveries began as a whisper someone refused to dismiss.",
+   "url": "https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings",
+   "image": "",
+   "source": "Science News",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "A New Age of Sail",
+   "note": "A writer crosses the Atlantic on a wind-powered cargo ship, and the rough passage becomes a way to ask whether the oldest form of ocean freight can carry the future. Settle in for a voyage that is as much about patience as it is about weather.",
+   "url": "https://www.theatlantic.com/magazine/2027/01/neoliner-origin-wind-powered-cargo-ship/689402/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Calm Down",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Hunt for the Next WNBA Commissioner",
+   "note": "The WNBA is looking for a new commissioner, one of the most coveted open posts in sports, and the essay asks what kind of leader a fast-growing league really needs. It is a good half-hour for anyone who has wondered who gets to steer the game next.",
+   "url": "https://www.theatlantic.com/culture/2026/12/wnba-next-commissioner/689970/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
+   "note": "A tiny nematode discards much of its DNA as its embryos develop, which unsettles the assumption that a body's genetic blueprint stays whole from start to finish. Read it for the small, strange creature and the larger question of what we thought we knew about inheritance.",
+   "url": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/whole_adult_merged.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Secrets of Dragon Inn",
+   "note": "A writer recalls her parents' restaurant, Dragon Inn, as more than a place to eat: it was the room where a family found its way back to itself. Pour a cup of tea and let the memories of kitchen, counter, and regulars carry you through.",
+   "url": "https://longreads.com/2026/12/29/victoria-chang-chinese-restaurant-immigration-family/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "cozy",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "An Anthropologist on a New Way to Slow Down and Change How We Live",
+   "note": "In conversation with anthropologist Vincent Ialenti, the discussion turns to deep time, the habit of thinking in centuries rather than quarterly returns, and what that might mean for how we live now. It is an unhurried talk that makes a rushed world seem briefly, pleasantly optional.",
+   "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2782194987.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Trump Promises Regime Change Without the Hard Parts",
+   "note": "The Atlantic examines the odd gap at the center of the president's Cuba plan: a promise of regime change that seems to skip the difficult parts entirely. It is a sharp, clear-eyed read for anyone wondering how a bold ambition can be so light on the hard work.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "James Beard’s Amazing Persimmon Bread Recipe",
+   "note": "There's something cozy about a loaf of James Beard's persimmon bread cooling on the counter, so tuck this one into your baking plans for a wintry afternoon, since it's a lovely, easygoing way to make the most of an underappreciated fruit.",
+   "url": "https://www.davidlebovitz.com/persimmon-bread/",
+   "image": "",
+   "source": "David Lebovitz",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "food",
+   "title": "The Very Best Cookware Our Editors Tested (and Now Swear By) in 2026",
+   "note": "Our editors have put a year's worth of pans, gadgets, and viral kitchen fads through their paces, so this is a handy guide to the cookware actually worth bringing home in 2026.",
+   "url": "https://www.thekitchn.com/best-cookware-we-tested-2026-23857815?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main",
+   "image": "",
+   "source": "The Kitchn",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "morning",
+   "edition": "2026-12-30-morning.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "In Memoriam 2026: The Musicians We Lost",
