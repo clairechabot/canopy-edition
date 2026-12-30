@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:59:42.152062+01:00",
+ "generated_at": "2026-12-30T15:35:37.787653+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,349 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "The musicians we lost in 2026",
+   "note": "A quiet, bittersweet Morning Edition sendoff that gathers a year's worth of lost voices into one long, reflective exhale.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-5664056/the-musicians-we-lost-in-2026",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Mazzy Star’s Suki Ewers Dead At 66",
+   "note": "A hushed, aching obituary that feels like dusk settling over Mazzy Star's dreamy, smoke-drenched melodies.",
+   "url": "https://stereogum.com/2659752/mazzy-stars-suki-ewers-dead-at-66/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/492246490_1416371272657637_2840047642338831874_n.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Calm Down",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The 200 Most Anticipated Albums Of 2027",
+   "note": "Pure forward-looking anticipation, like flipping through a glossy crate of records you can't wait to drop the needle on.",
+   "url": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/IMG_3676.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Energize",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Political Music Without Language :: Catching Up With Horse Lords",
+   "note": "Restless, joyful energy crackles through this conversation, as urgent and kinetic as Horse Lords' frenzied, revolutionary instrumentals.",
+   "url": "https://aquariumdrunkard.com/2026/12/30/political-music-without-language-catching-up-with-horse-lords/",
+   "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/HL.jpg",
+   "source": "Aquarium Drunkard",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Energize"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]",
+   "note": "A nostalgic rush of late-night remote-control channel surfing, where Yo! MTV Raps and Headbangers Ball come roaring back to life.",
+   "url": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/",
+   "image": "https://consequence.net/wp-content/uploads/2026/01/mtv-rewind-fan-site.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "playful",
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Do Atheists Become More Religious After a Near-Death Experience?",
+   "note": "At just under two and a half minutes, this is a quick look at whether near-death experiences push people toward religious belief, a question the channel's historical and sociological framing makes worth a few minutes. Because it's so short, it works as a fast primer you can finish before your coffee cools.",
+   "url": "https://www.youtube.com/watch?v=xm-72tgRbrM",
+   "image": "https://img.youtube.com/vi/xm-72tgRbrM/mqdefault.jpg",
+   "source": "ReligionForBreakfast",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "A BREAKDOWN of ALL Symbols, Themes, & the Ending of Werwulf EXPLAINED",
+   "note": "Lucas Blue spends about 23 minutes unpacking the symbols, themes, and ending of Robert Eggers' *Werwulf*, with a focus on guilt, regret, and childhood trauma. If you finished the film with questions about what the ending meant, this video offers a structured reading rather than a plot recap. It's most rewarding if you've already seen the movie, since it discusses the ending in detail.",
+   "url": "https://www.youtube.com/watch?v=uNiS5mK4gCU",
+   "image": "https://img.youtube.com/vi/uNiS5mK4gCU/mqdefault.jpg",
+   "source": "Lucas Blue",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Is Camilla Actually The Queen?",
+   "note": "J. Draper takes on the question of whether Camilla is actually the Queen, which is a useful way to untangle how royal titles work in practice. The nine-minute runtime keeps it tight, and it's a good pick if you've ever been unsure what 'Queen Consort' means and why it matters.",
+   "url": "https://www.youtube.com/watch?v=2zltvJEnXv8",
+   "image": "https://img.youtube.com/vi/2zltvJEnXv8/mqdefault.jpg",
+   "source": "J. Draper",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "BJT biasing issues",
+   "note": "This lecture-style walkthrough focuses on how the emitter resistor stabilizes the quiescent operating point of common BJT circuits and why that matters. It also explains thermal runaway and the link between collector current and temperature, which is the part most students find confusing. It's a solid companion to the channel's BJT working-principle video if you're studying for an exam or debugging a real amplifier.",
+   "url": "https://www.youtube.com/watch?v=VTAJBT2EyJU",
+   "image": "https://img.youtube.com/vi/VTAJBT2EyJU/mqdefault.jpg",
+   "source": "Computer&Electronics",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "The Rise And Fall Of Buca di Beppo",
+   "note": "This episode traces how Buca di Beppo went from a family-night staple with oversized portions and quirky decor to a struggling chain with an uncertain future. The fourteen-minute runtime gives the business story room to show the specific missteps, not just the headline decline. It's a good watch if you're interested in restaurant economics or simply remember eating there as a kid.",
+   "url": "https://www.youtube.com/watch?v=md6MM8qYZ4E",
+   "image": "https://img.youtube.com/vi/md6MM8qYZ4E/mqdefault.jpg",
+   "source": "Weird History Food",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+   "note": "Deforestation in two of Brazil's most important ecosystems has dropped to its lowest recorded level, a rare sign that conservation enforcement and monitoring are paying off where it counts. For anyone who cares about forests and the wildlife and climate they shelter, that is a genuinely meaningful step in the right direction.",
+   "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "wonder"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Mary Tyler Moore’s ‘brazen’ housewife fashion on ‘The Dick Van Dyke Show’ challenged ’60s norms",
+   "note": "A look back at how Mary Tyler Moore's costumes quietly pushed against the rigid expectations placed on 1960s television wives shows how small creative choices can chip away at old assumptions. It is a pleasant reminder that culture often shifts through details like a hemline or a pair of slacks.",
+   "url": "https://www.upworthy.com/mary-tyler-moores-brazen-housewife-fashion-on-the-dick-van-dyke-show-challenged-60s-norms/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/mary-tyler-moore-dick-van-dyke-show.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+   "note": "WasteBar is turning discarded cigarette butts, one of the most common forms of litter, into a local currency that rewards people for cleaning them up. It is a practical, inventive way to keep toxic waste out of Dutch streets and waterways while giving people a tangible reason to take part.",
+   "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/10-11.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+   "note": "For over a century, the names on the labels were European, but the knowledge behind the specimens belonged to Indigenous collectors whose contributions were quietly filed away. Now the archive is finally being asked who really did the looking.",
+   "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/GMnQVaaamODdlL2HjXFeE1R5F5M=/fit-in/1600x0/filters:focal(523x374:524x375)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/b0/a8b07029-7e6d-46e6-afdc-f461e96a7d1a/pigfootedbandicoot.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
+   "note": "Today's laboratory curiosities are often tomorrow's gadgets, and a single quiet discovery about nature can quietly rearrange how we live. It's a pleasant thought to carry into the new year.",
+   "url": "https://www.smithsonianmag.com/innovation/six-scientific-discoveries-from-2026-that-could-lead-to-new-inventions-180990103/",
+   "image": "https://th-thumbnailer.cdn-si-edu.com/SLixdCbjKYCtPTQBeHLEpuxd5Go=/fit-in/1600x0/filters:focal(800x602:801x603)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5f/95/5f95ca30-3d9d-4893-b10f-4b47313cb3e7/dionaea_muscipula_pt_20240516_063394.jpg",
+   "source": "Smithsonian",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Why Medieval Christians Celebrated Christ’s Circumcision",
+   "note": "Medieval Europe once venerated a foreskin as a precious relic, and nobody seemed embarrassed to say so. The theology behind this strange devotion turns out to be far more intricate than its reputation suggests.",
+   "url": "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2026/12/why_medieval_christians_celebrated_christs_circumcision_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Doulas at the Threshold",
+   "note": "A doula who has spent years at the bedside argues that the fight over childbirth is really a tug-of-war between safety and sovereignty, and that each side sees only half the risk. It's a thoughtful, unhurried look at what we lose when we decide the outcome is only about one of them.",
+   "url": "https://longreads.com/2026/12/30/doulas-birth-pregnancy/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+   "note": "Imagine being asked to supervise a digital copy of yourself, one that does your job a little faster and a little differently. This piece asks what that arrangement will feel like for workers, and whether anyone is truly ready for the handoff.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The World’s Biggest Climate Conference Just Fell Apart",
+   "note": "For the first time in nearly two decades, delegates at the UN climate summit could not agree on a final deal, and the piece follows the fallout. It's a sobering read for anyone wondering whether the world's collective promises still mean much.",
+   "url": "https://www.theatlantic.com/science/2026/11/cop31/689530/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "How Scientists Turned a Fish into a Laser",
+   "note": "It turns out a fish can be coaxed into lasing with far less fuss than you'd expect, and the science behind it is quietly delightful. Settle in for a clear-eyed tour of how researchers pulled a sparkle of light out of something so unlikely.",
+   "url": "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Neonsalmler_Paracheirodon_innesi.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "wonder",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "You’ve Called Us a Broken and Wasted Generation. Here’s My Response.",
+   "note": "A young writer answers the older generations who have labeled Gen Z broken and wasted, asking what those critics gain by casting the young as the problem to be diagnosed. It's a pointed, personal reply that questions who the real patient might be.",
+   "url": "https://longreads.com/2026/12/30/generation-z-identified-patient/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Zombie-Ant Fungus Victims Tend to Linger in “Graveyards”",
+   "note": "Zombie-ant fungus is grim enough, but a ten-month census reveals its victims lingering in what researchers call graveyards, with remarkable staying power. The piece is a lovely, slightly eerie dip into the patient ecology of decay.",
+   "url": "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Ophiocordyceps-llyodii.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-30",
+   "ampm": "evening",
+   "edition": "2026-12-30-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "SZA Shares “Low” Video With Travis Scott",
