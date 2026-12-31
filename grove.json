@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:58:37.488218+01:00",
+ "generated_at": "2026-12-31T15:46:51.163314+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,399 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+   "note": "A quiet, reverent farewell to the jazz and blues greats we lost this year, where every name feels like a candle dimming in a smoky club after last call.",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "source": "NPR Music",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Ninajirachi Cancels Rest Of US Tour Due To Visa Issues",
+   "note": "A frustrating red-tape roadblock that leaves a tour stranded mid-route, the kind of news that makes you picture empty venues and a sudden, unwanted stretch of free time.",
+   "url": "https://stereogum.com/2680968/ninajirachi-cancels-rest-of-us-tour-due-to-visa-issues/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Ninajirachi.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Coachella Drops Love Spells After Assault Allegations",
+   "note": "A sobering festival-season gut punch where glitter and pop-up fun collide with serious allegations, leaving the mood heavy and conflicted.",
+   "url": "https://stereogum.com/2676401/coachella-drops-love-spells-after-assault-allegations/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/lovespells.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Journey Bandmates End Nine-Year Feud Thanks To Their Wives, God, And ChatGPT",
+   "note": "A wryly absurd reunion story where a long-simmering rock feud melts into sheepish, unexpectedly tender group-chat energy.",
+   "url": "https://www.youtube.com/embed/4KuIEMMPwkY",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-2307222759.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "playful",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Joyce Carol Oates Calls Seth Rogen “Thoroughly Unattractive,” Regrets It After Rogen’s Mom Speaks Out",
+   "note": "A petty, cringe-tinged social media spat that feels like watching two bruised egos tussle over a dinner table long after the food's gone cold.",
+   "url": "https://consequence.net/2026/12/joyce-carol-oates-seth-rogen-mom/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/the-studio-seth-rogen.jpg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Neil Young Plots “Canada United Tour”",
+   "note": "A hopeful, open-road stir of nostalgia, as a legendary rocker sketches a loose trek across his homeland with the wind of the prairies in its sails.",
+   "url": "https://consequence.net/2026/12/neil-young-plots-canada-united-tour/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Neil-Young.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Energize",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Patti Smith: Year of Horses Coming to Theaters in February 2027",
+   "note": "A moody, reflective preview that feels like the hush before the lights dim, promising a raw, intimate night with Patti Smith's wild poetry on the big screen.",
+   "url": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Patti-Smith-Year-of-Horses.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Romantic",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "WW2 Expert Answers Nazi Questions",
+   "note": "Historian Dr Jennifer Howe takes on audience questions about Nazi Germany, and the timestamped chapters make it easy to jump to specific ones, such as whether Hitler founded the party, whether the Nazis were socialist, and how many Germans joined. Her answers focus on how the regime actually rose to power and how ordinary Germans related to it, which addresses common misconceptions directly. It's a clear, well-sourced primer for anyone who has wondered about these questions but never had a historian to ask.",
+   "url": "https://www.youtube.com/watch?v=C7dSEWgdMTw",
+   "image": "https://img.youtube.com/vi/C7dSEWgdMTw/mqdefault.jpg",
+   "source": "History Hit",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Who Were The Bronze Age Mycenaeans?",
+   "note": "Tristan Hughes and archaeologist Dr Steve Kershaw separate the Mycenaean world from the Homeric legend, asking how much of the Trojan War story, including whether Agamemnon was a real king, is grounded in evidence. The episode covers their fortresses, palaces, and the undeciphered Linear B writing system. At 66 minutes, it's a deep dive best suited to viewers who want more than a surface overview of Bronze Age Greece.",
+   "url": "https://www.youtube.com/watch?v=WQSMlJqX9Lc",
+   "image": "https://img.youtube.com/vi/WQSMlJqX9Lc/mqdefault.jpg",
+   "source": "The Ancients",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Why You Should STOP Trying to Find Your Personal Style",
+   "note": "Jessica Kellgren-Fozard argues against the idea of a single fixed personal style, using her own mismatch with her wife, a vintage-loving femme lesbian whose partner has no interest in that aesthetic, as the test case. It's a useful reframe for anyone who feels stuck trying to define themselves through clothes. At 40 minutes, it's a long, reflective essay rather than a quick style tip list.",
+   "url": "https://www.youtube.com/watch?v=Svlbi0KgYek",
+   "image": "https://img.youtube.com/vi/Svlbi0KgYek/mqdefault.jpg",
+   "source": "Jessica Kellgren-Fozard",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "curious"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "6 Surprising Plants You Need to Start in November",
+   "note": "GrowVeg makes the case that November is a surprisingly good time to start certain crops, aimed at gardeners who assume they need a big plot and lots of sun. The six plant picks are the concrete payoff, so you can decide quickly whether it's relevant to your space. At just over 18 minutes, it's a practical watch if you're planning winter sowing.",
+   "url": "https://www.youtube.com/watch?v=llny7tvk4gI",
+   "image": "https://img.youtube.com/vi/llny7tvk4gI/mqdefault.jpg",
+   "source": "GrowVeg",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Crafty / Creative",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+   "note": "Forests and other plant life have been quietly soaking up a growing share of the carbon we emit, which is a reminder that nature is still doing some of the heavy lifting in the climate fight. Knowing that the planet's green systems are pulling harder than they were a century ago gives real grounds for hope, even as the work of cutting emissions goes on.",
+   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "wonder",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Foster puppies take field trips to an assisted living home for snuggles. It’s an adorable win-win.",
+   "note": "Foster puppies get socialised and loved while older residents in assisted living get companionship and something to look forward to, so both groups benefit from the same visit. It is a simple, low-cost idea that shows how a small kindness can connect two generations who rarely meet.",
+   "url": "https://www.upworthy.com/foster-puppies-take-field-trips-to-an-assisted-living-home-for-snuggles-it-s-an-adorable-win-win-ex1/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/09/origin-34869.png?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "The Year in Cheer",
+   "note": "A year-end roundup of good news is a useful antidote to the constant stream of bad headlines, reminding readers that plenty of people are working on problems and making progress. Looking back over a year of small wins makes it easier to believe that the next one can bring more.",
+   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/still_v3-1024x576.png",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Scotland becomes first UK nation to mandate swift bricks in all new homes",
+   "note": "Swifts have declined sharply across Britain partly because modern buildings leave them nowhere to nest, so requiring built-in swift bricks in every new home is a practical fix that works with construction rather than against it. Making the measure mandatory for all new housing means these birds will have homes for years to come.",
+   "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/12-4.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Cocktails and Screams in Orlando, Florida",
+   "note": "A bar built in a former carpenter's shop that occasionally doubled as overflow storage for the local morgue, which is the sort of provenance that makes a cocktail feel like it has a second, quieter guest list. The décor, one suspects, has never once been described as restful.",
+   "url": "https://www.atlasobscura.com/places/cocktails-and-screams",
+   "image": "https://img.atlasobscura.com/LZu7ZlZHlhyIwVQLmD_tiOT3dV0A4wirgXeLFFYDoAg/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hNWQx/MmI3Yi1lYWU0LTQx/ZjAtOTkwNS0wYTBk/YWQyNmVmYWExNDlm/MDg4ZmEwZWNjMmRm/YWRfSU1HXzgzMzEu/SlBH.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Mornington Crescent Tube Station in London, England",
+   "note": "A London station whose name is famous only because a radio panel show has spent nearly five decades playing a game with no rules, which is a rather delightful way for a place to become a punchline and a landmark at once. Somewhere beneath the platforms, the joke has outlasted nearly everything above ground.",
+   "url": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
+   "image": "https://img.atlasobscura.com/OunBIFIF6Ant7DzsCwVcedvQ3nmNc_hcvbHjO1uHBcE/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yOTY2/MjdmNC1hNWYyLTRi/Y2ItYmU1MS1hZjFm/NmYxNTc4ZTgzNmJh/MmMxODUwYzY3YjI4/OWVfMDAwMy5qcGc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "North Clear Creek Falls in Creede, Colorado",
+   "note": "Twenty-seven million years ago, volcanic ash fused into the stone that now holds back this 100-foot plunge, so the falls are literally pouring over the aftermath of an ancient eruption. Water, it turns out, is patient enough to carve a very dramatic exit.",
+   "url": "https://www.atlasobscura.com/places/north-clear-creek-falls",
+   "image": "https://img.atlasobscura.com/JN1Cs8nWEqRG7XolfTo0HFwhJNBECayrDapDpf4eSvk/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hYWRh/NGE3ZC03YmU5LTQy/MTItOWFkYy1lMTMw/NjRlZDBhODgxZjc5/N2Y0MTQ4N2Y1NjEx/Y2NfRUJDNTJDREQt/MzU1Ri00MzBBLUIx/OTQtQzUzNzdGRTJB/NTAyLmpwZWc.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Comfort Station One in St. Petersburg, Florida",
+   "note": "St. Petersburg's first public restroom has been quietly doing its duty since 1927, designed by the same architect behind the Vinoy Hotel, which makes it the most elegantly understated sort of civic infrastructure. It is rare for a comfort station to be the best-dressed building on its block.",
+   "url": "https://www.atlasobscura.com/places/comfort-station-one",
+   "image": "https://img.atlasobscura.com/lsMHep-rVgvsowaODlfEibEC93LMVaPqGWy-CwWWRN4/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82NDVm/NWJiZS01YTI4LTQy/M2QtYWY0Yy03NGNh/MGI2ODg5MTgyODMy/OTQ1MjZjNGMyMjAz/NThfSU1HXzYzMzMu/SlBH.jpg",
+   "source": "Atlas Obscura",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Male Birds With Cheating Mates Spy on Their Neighbors More",
+   "note": "It turns out a bird whose mate may be straying doesn't just guard the home front; he keeps a wary eye on the neighbors' fence lines too. This piece traces the surprisingly human logic of suspicion in the treetops, and it's a pleasant way to spend a quiet afternoon.",
+   "url": "https://nautil.us/male-birds-with-cheating-mates-spy-on-their-neighbors-more-1288085/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/D8G7D2390.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "cozy",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Bard of the Rio Grande",
+   "note": "Keith Bowden has walked the Rio Grande's banks long enough to have faced down bears, mountain lions, and more than one near-catastrophe, and this profile asks what a life spent in close company with a river really amounts to. Now that the water he loves is in danger, the stakes feel personal in the best and most unsettling way.",
+   "url": "https://longreads.com/2026/12/31/profile-adventurer-of-the-rio-grande/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Russia Is Fighting Dirty—With America’s Help",
+   "note": "Air defenses are supposed to be the shield that keeps a country alive, so it's unsettling to learn how much of Russia's protection has been compromised, and by whom. This reporting lays out how domestic politics in Washington has reached all the way to the skies over Ukraine and Russia.",
+   "url": "https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "curious"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Lost World of Aquaterra",
+   "note": "Beneath the sea lies a landscape where people once walked, hunted, and made their homes, now drowned and largely forgotten. This piece takes you down to the sunken world of Aquaterra and asks what we lose when most of our past is underwater, waiting for someone patient enough to look.",
+   "url": "https://www.theatlantic.com/magazine/2026/12/aquaterra-ancient-human-migration/689029/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Embracing Okra",
+   "note": "Okra is one of those humble vegetables that carries far more history than its slender pods suggest, and this essay shows how it became a family staple in more ways than one. It's a warm, unhurried reminder that the things we cook can also hold the people who taught us to cook them.",
+   "url": "https://longreads.com/2026/12/31/okra-family-father/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "cozy",
+    "Romantic"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The Surprising Thing About the New <em>Harry Potter </em>Series",
+   "note": "Adapting Harry Potter has meant retelling a story millions already know by heart, so it's a fair question whether HBO's series has anything new to offer. This essay argues that the show tries something more ambitious than the films did: not just reproducing the magic, but finding a fresh emotional center for it.",
+   "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2026-12-31",
+   "ampm": "evening",
+   "edition": "2026-12-31-evening.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
   {
    "section": "music",
    "title": "The Darkness’ Justin Hawkins Readies Debut Solo Album",
