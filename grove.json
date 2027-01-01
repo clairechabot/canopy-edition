@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:59:02.966884+01:00",
+ "generated_at": "2027-01-01T16:13:06.262257+01:00",
  "moods": [
   "cozy",
   "curious",
@@ -43,6 +43,387 @@
   }
  ],
  "items": [
+  {
+   "section": "music",
+   "title": "Chappell Roan Reflects On “Maybe The Worst Year Of My Life,” Says New Album Is 80% Written",
+   "note": "A candid, bruised look back at a brutal year, with Chappell Roan's pop theatricality giving way to the quiet resolve of someone already writing their way out.",
+   "url": "https://stereogum.com/2687356/chappell-roan-reflects-on-maybe-the-worst-year-of-my-life-says-new-album-is-80-written/news/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2027/01/unnamed-2027-01-01T092511.066.png?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Geese Are So Sick Of Talking About The Psyop Thing",
+   "note": "Dry, weary, and faintly exasperated, like a band politely shrugging off a conspiracy theory that refuses to die.",
+   "url": "https://www.youtube.com/embed/w5pTyt6Cul4",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Geese.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Our 100 Most Cursed Headlines Of 2026",
+   "note": "A gleefully chaotic scroll through the year's strangest headlines, the kind of read that makes you laugh out loud and then quietly wonder how we got here.",
+   "url": "https://stereogum.com/2676861/our-100-most-cursed-headlines-of-2026/lists/year-in-review/2026-in-review/",
+   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Most-Cursed-Headlines-2026.jpg?w=564",
+   "source": "Stereogum",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "playful",
+    "curious"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Otto Benson Drops New Batch of Pocket Loops",
+   "note": "Hazy, unhurried ambient downtempo that feels like drifting through a late-night city with the streetlights blurring past the window.",
+   "url": "https://wnoadiarwb.bandcamp.com/track/horrors-unseen",
+   "image": "https://media.pitchfork.com/photos/6b36645416aadd1c7d2f410f/master/pass/otto-b-press-pic.jpeg",
+   "source": "Pitchfork",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Calm Down",
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Consequence Turns 20",
+   "note": "A reflective, grateful toast to two decades of independent media, with the warm nostalgia of looking back at a long road while still eyeing the horizon.",
+   "url": "https://consequence.net/2027/01/consequence-turns-20/",
+   "image": "https://consequence.net/wp-content/uploads/2027/01/consequence-logo-dark-1200x675-1.png",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "cozy"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Journey Play New Year’s Rockin’ Eve, First Gig Since Deen Castronovo’s Passing",
+   "note": "A bittersweet New Year's Eve send-off where arena-sized classic rock anthems carry the weight of grief and the defiant joy of a band still standing.",
+   "url": "https://consequence.net/2027/01/journey-new-years-rockin-eve/",
+   "image": "https://consequence.net/wp-content/uploads/2027/01/Journey.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Energize",
+    "Cheer Up!"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve",
+   "note": "A fizzy, cross-generational New Year's fireworks moment, as Billy Corgan's brooding Chicago rock meets Frank Iero's punk-tinged energy under the winter lake sky.",
+   "url": "https://consequence.net/2027/01/smashing-pumpkins-frank-iero-new-years-rockin-eve/",
+   "image": "https://consequence.net/wp-content/uploads/2026/12/Smashing-Pumpkins.jpeg?quality=80",
+   "source": "Consequence",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Energize",
+    "playful"
+   ]
+  },
+  {
+   "section": "music",
+   "title": "Luthier on Luthier: Kevin Ryan",
+   "note": "A patient, workshop-warm conversation where the hum of the shop, the smell of spruce, and the lessons of failure settle around you like sawdust on a bench.",
+   "url": "https://www.fretboardjournal.com/podcasts/luthier-on-luthier-kevin-ryan/?utm_source=rss&utm_medium=rss&utm_campaign=luthier-on-luthier-kevin-ryan",
+   "image": "https://images.fretboardjournal.com/wp-content/uploads/2026/12/31150612/624928613_18500629249072326_2496728372348694932_n.jpg",
+   "source": "Fretboard Journal",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "cozy",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Pot-au-Feu & Wine: Inside WW2 French Rations",
+   "note": "Max Miller reconstructs a French wartime ration meal, pot-au-feu stretched with wine, from period sources, so you see how ordinary people actually ate under scarcity rather than a sanitized version of history. The half-hour runtime is spent on the food and its context, with the accompanying recipe available for anyone who wants to cook it.",
+   "url": "https://www.youtube.com/watch?v=sFXu6sCTWCw",
+   "image": "https://img.youtube.com/vi/sFXu6sCTWCw/mqdefault.jpg",
+   "source": "Tasting History with Max Miller",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "Hans Zimmer Answers Film Music Questions",
+   "note": "Hans Zimmer fields viewer questions on specific scoring choices, including how he built the sandy texture of the Dune score and how the Interstellar music came together. Expect concrete technical and creative detail from a composer speaking plainly, not a generic career retrospective.",
+   "url": "https://www.youtube.com/watch?v=qSt4laiK2nc",
+   "image": "https://img.youtube.com/vi/qSt4laiK2nc/mqdefault.jpg",
+   "source": "WIRED",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "Crafty / Creative"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "What will computer chips look like in 2045?",
+   "note": "Dwarkesh Patel spent two days inside Intel's most advanced fab and pressed its technical leadership on where chips are headed by 2045. The animated explainers on gate-all-around transistors, backside power, CFET, and hybrid bonding make hard-to-picture manufacturing concepts easy to follow, at the cost of a long 69-minute runtime.",
+   "url": "https://www.youtube.com/watch?v=frYSOKvNiiE",
+   "image": "https://img.youtube.com/vi/frYSOKvNiiE/mqdefault.jpg",
+   "source": "Dwarkesh Patel",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "videos",
+   "title": "I finally understood the Twin's Paradox from Einstein's relativity! (My mind is blown)",
+   "note": "FloatHeadPhysics builds the twin's paradox from the ground up, starting with why the usual explanation fails and then working through Einstein's clock synchronization and the relativity of simultaneity with an explicit equation. The chapter markers let you jump straight to the resolution if you already know the setup and want only the final argument.",
+   "url": "https://www.youtube.com/watch?v=3V00tAfcHCI",
+   "image": "https://img.youtube.com/vi/3V00tAfcHCI/mqdefault.jpg",
+   "source": "FloatHeadPhysics",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "wonder"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+   "note": "A self-taught teenager spending his own time learning to fix a 136-year-old organ shows how much patience and curiosity still survive in young people. It also means a small town keeps a piece of its shared musical heritage alive for the people who gather there.",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg",
+   "source": "Good News Network",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "cozy"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Researchers are blowing people’s minds after sharing the ideal shower length",
+   "note": "Research that gives people a simple, practical answer about something they do every day is a welcome change from alarming headlines. A modest, evidence-based tweak to a routine can make ordinary life feel a little more considered.",
+   "url": "https://www.upworthy.com/researchers-are-blowing-peoples-minds-after-sharing-the-ideal-shower-length/",
+   "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/shower-length.jpg?w=1200&quality=82",
+   "source": "Upworthy",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "playful"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Why Teens Are Becoming Doulas",
+   "note": "Young people training to support women through pregnancy and birth point to a generation that takes care and community seriously. Doulas help families feel less alone at some of life's most vulnerable moments.",
+   "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+   "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/shutterstock_2467620415-scaled.jpg",
+   "source": "Reasons to be Cheerful",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Cheer Up!",
+    "Inspire"
+   ]
+  },
+  {
+   "section": "good_news",
+   "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
+   "note": "Stronger climate science is giving courts clearer ways to connect specific emissions to specific harms, which could hold polluters accountable. It is encouraging to see evidence being turned into real leverage for communities affected by a warming planet.",
+   "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
+   "image": "https://www.optimistdaily.com/wp-content/uploads/8-11.png",
+   "source": "The Optimist Daily",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Inspire",
+    "Energize"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "Happy Public Domain Day 2027!",
+   "note": "Every January, a quiet harvest ripens as old copyrights lapse and works drift free into the commons, like letters finally unsealed after a long wait. Consider it the one holiday where the past is allowed to wander off and be borrowed by anyone.",
+   "url": "https://publicdomainreview.org/blog/2027/01/public-domain-day-2027",
+   "image": "https://pdr-assets.b-cdn.net/blog/2027/public-domain-in-2027.jpg",
+   "source": "The Public Domain Review",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "discovery",
+   "title": "The Entangled World of Mangroves",
+   "note": "Mangroves stand with one foot in the sea and one on land, a botanical diplomat that has been negotiating the boundary for millennia. Their tangled roots hold more than soil: they shelter entire communities and the histories that grew up among them.",
+   "url": "https://daily.jstor.org/the-entangled-world-of-mangroves/",
+   "image": "https://daily.jstor.org/wp-content/uploads/2027/01/the_entangled_world_of_mangroves_1050x700.jpg",
+   "source": "JSTOR Daily",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "wonder",
+    "curious"
+   ]
+  },
+  {
+   "section": "featured_read",
+   "title": "Five Theories for When Babies First Become Aware",
+   "note": "Is a newborn an \"infant zombie,\" a mind born with a bang, or a passenger on a rollercoaster? Pour a cup of tea and sit with five competing theories of when awareness first switches on, and you may find yourself quietly reconsidering your own first memories.",
+   "url": "https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_208251796.jpg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "curious",
+    "cozy"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Searching for Mr England",
+   "note": "When a \"hunk shortage\" nearly left the Mr England judges without a winner, the contest became a small, funny mirror for bigger questions about what we now expect of men. It's a wry, affectionate look at a pageant that struggled to find its man, and it's well worth a lazy afternoon.",
+   "url": "https://longreads.com/2027/01/01/male-pageant-england/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Photographs Do Not Exist Anymore",
+   "note": "After trying to cull 50,000 photos from his iPhone, the writer found himself asking what a photograph even is anymore. It's a thoughtful, slightly melancholy meditation on memory, abundance, and the strange weight of pictures we never look at again.",
+   "url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Romantic",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Seven Books That Won’t Improve You",
+   "note": "These seven unconventional picks are offered not to make you a better person but to delight you, which is a refreshing premise for a reading list. Settle in with a cup of something warm and let a few beautifully odd books lead you somewhere unexpected.",
+   "url": "https://www.theatlantic.com/books/2027/01/anti-resolution-reading-list-2027-new-year/689971/?utm_source=feed",
+   "image": "",
+   "source": "The Atlantic",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "cozy",
+    "playful"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "Tour the World with the Winners of the International Landscape Photographer of the Year Competition",
+   "note": "Landscape photographs from around the globe, each one chosen from a field of extraordinary work, make it nearly impossible to name a favorite. Take your time with this gallery, letting each frame pull you a little further from your own corner of the world.",
+   "url": "https://nautil.us/tour-the-world-with-the-winners-of-the-international-landscape-photographer-of-the-year-competition-1288099/",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/landscape_photography_header.jpeg",
+   "source": "Nautilus",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "wonder",
+    "Calm Down"
+   ]
+  },
+  {
+   "section": "reads",
+   "title": "The New Autodidacts",
+   "note": "In an age when a MasterClass subscription can stand in for a university, what does it mean to teach yourself? This essay considers the new autodidacts with curiosity rather than cynicism, and it's a generous invitation to think about learning as a lifelong companion.",
+   "url": "https://longreads.com/2027/01/01/autodidacts-yale-review/",
+   "image": "",
+   "source": "Longreads",
+   "genre": "",
+   "date": "2027-01-01",
+   "ampm": "evening",
+   "edition": "2027-01-01-evening.html",
+   "moods": [
+    "Inspire",
+    "curious"
+   ]
+  },
   {
    "section": "music",
    "title": "British indie label that brought the world the Smiths and the Strokes turned 50",
